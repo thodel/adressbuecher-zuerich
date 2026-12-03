@@ -196,7 +196,7 @@ class Band1901(unittest.TestCase):
 
 
 class Regeln2026_11(unittest.TestCase):
-    """Regeln vom 27.11.2026: Allianzname aus «— -Name», Firmen mit «&», Zeilentrennstrich, Gewerbe-Verband."""
+    """Regeln vom 27.11. und 3.12.2026: Allianzname aus «— -Name», Firmen mit «&», Zeilentrennstrich, Telefon und Gewerbe-Verband."""
 
     def test_alliance_from_printed_line(self):
         from convert import DASH_ALLIANCE
@@ -218,6 +218,23 @@ class Regeln2026_11(unittest.TestCase):
         self.assertEqual(OCC_HYPHEN.sub("", "Schilder-malerei"), "Schildermalerei")
         for keep in ("Spinnerei-und Weberei-Requisiten", "gros u. mi-gros", "chemisch-technischer Produkte"):
             self.assertEqual(OCC_HYPHEN.sub("", keep), keep)
+
+    def test_zickzack_ist_telefon_stern_ist_verband(self):
+        """Am Seitenbild: 1906 S. 526 (Seilaz hat beide Zeichen), 1905 S. 606, 1907 S. 566, 1901 S. 648."""
+        from convert import signs
+        for text, want in (("☎Biedermann & Strauss, II Dianastrasse 9.", (True, False)), ("§Lüssi, Friedr., III Zweierstr. 132.", (True, False)),
+                           ("*Salm, Joh., I Schoffelg. 4.", (False, True)), ("§*Seilaz, Léon, I Börsenstr. 25.", (True, True)),
+                           ("⁑Vogel, Th.", (True, False)), ("‡Privatklinik Dr. H. Häberlin", (True, False)), ("☎— -Müller, H.", (True, False)),
+                           ("*‡Frick, J., V Zürichbergstr.", (False, True)), ("Hefti, Georg, I ob. Mühleg. 21.", (False, False))):
+            self.assertEqual(signs(text), want, text)
+
+    def test_trennstrich_in_der_strasse(self):
+        from convert import clean_street
+        for read, printed in (("Limmat-strasse", "Limmatstrasse"), ("Klosbach strasse", "Klosbachstrasse"), ("Bach-tobelstr", "Bachtobelstr"),
+                              ("alte Beckenhofstrasse", "alte Beckenhofstrasse"), ("ob. Zäune", "ob. Zäune"), ("Escher-Wyss-Platz", "Escher-Wyss-Platz")):
+            self.assertEqual(clean_street(read, "3")[0], printed)
+        from convert import kreis_from_text
+        self.assertEqual(kreis_from_text("1916", "H. Specker's Wwe. A.-G., 1 Kut-telgasse 19.", "Kuttelgasse"), ("1", "19"))
 
     def test_gewerbe_verband_only_in_berufe_1901_1917(self):
         from convert import GEWERBE_BERUFE, PHONE_NO

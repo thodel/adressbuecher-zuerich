@@ -126,10 +126,22 @@ ALLIANCE_PAREN = re.compile(r"^[\s—–*☎§-]*(?:[^,(]+,\s*)?[^,(]*?\(([A-ZÄ
 # Zürich hat erst seit 1880 ein Telefonnetz; 1875 steht vor «Siehe Inserat» eine Hand, die das Modell
 # als ☎ liest.
 PHONE_FROM = 1880
-# Berufsregister 1901–1917: das Zeichen vor dem Namen ist die Mitgliedschaft im Gewerbe-Verband, nicht das Telefon
-# (Fusszeile auf jeder Berufe-Seite, am Bild geprüft 1901–1917; 1918 ohne Fusszeile). Im Einwohnerteil ist es
-# das Telefon: alle Einträge mit gedruckter Telefonnummer tragen es (1905: 103 von 103, 1906: 191, 1908: 334).
+# Berufsregister 1901–1917: zwei Zeichen vor dem Namen. Die Zickzacklinie ist das Telefon wie im Einwohnerteil; der Stern mit v
+# ist der Gewerbe-Verband (Fusszeile «Die mit *v Bezeichneten sind Mitglieder des Gewerbe-Verband Zürich»). Am Bild geprüft
+# 03.12.2026 in allen Bänden 1901–1917 mit Berufsregister. Das Modell schreibt die Zickzacklinie als ☎ oder §, allein auch als ⁑ oder ‡,
+# den Stern mit v als *. Ein Stern ohne v steht für andere Berufsverbände (Anwälte, Coiffeure) und ist davon nicht zu trennen.
+# Vom 27.11. bis 3.12.2026 galt hier auch die Zickzacklinie als Gewerbe-Verband; das war falsch.
 GEWERBE_BERUFE = (1901, 1917)
+LINE_BREAK = re.compile(r"(?<=[a-zäöüß])(?:-\s*(?=[a-zäöü]{2})|\s+(?=(?:strasse|str|gasse|g)\b))")
+SIGNS = re.compile(r'^[^A-Za-zÄÖÜÉäöü0-9„"«(]*')
+
+
+def signs(text: str) -> tuple[bool, bool]:
+    """(Telefon, Verband) aus den Zeichen vor dem Namen im Berufsregister 1901–1917."""
+    z = re.sub(r"[\s—–-]", "", SIGNS.match(text).group(0))
+    return bool(re.search("[☎§]", z)) or z in ("⁑", "‡"), "*" in z
+
+
 PHONE_NO = re.compile(r"\bTel(?:eph(?:on)?)?\.?\s*(?:-?\s*Nr\.?)?\s*\d")
 
 # Ab 1930 steht der Kreis als eingekreiste Ziffer vor der Strasse («③ Badenerstrasse 437»). Das Modell schrieb
@@ -200,6 +212,8 @@ def clean_street(street: str, number: str, kreis: bool = True, kreis_rx: str = K
         street = re.sub(rf"^(?:{kreis_rx})\s+(?=[A-ZÄÖÜa-zäöü])", "", street.strip())
     for _ in range(2):  # «… R T 180»: erst die Telefonnummer, dann das R.
         street = re.sub(r"\s*(?:\bH\.|☎.*|\bT\s?\d+.*|\bR\.?\s*$|\bR?\s?T\.?\s*$)", "", street).strip(" ,.")
+    # Trennung am Zeilenende: «Limmat-strasse», «Klosbach strasse»
+    street = LINE_BREAK.sub("", street)
     number = number.strip(" ,.")
     if number:
         street = re.sub(rf"[\s,]+{re.escape(number)}\s*$", "", street)
@@ -214,6 +228,7 @@ def kreis_from_text(volume: str, text: str, street: str) -> tuple[str, str]:
     """1900/1914: («Kreis», «Hausnummer») aus «… 4 Lagerstrasse 24.» im gedruckten Text; leer, wenn nicht zu finden."""
     if volume not in KREIS or not street:
         return "", ""
+    text = LINE_BREAK.sub("", text)                    # wie in clean_street: «1 Kut-telgasse 19»
     head = rf"(?:^|[\s,.;])({KREIS[volume]})\s+{re.escape(street[:5])}"
     m = re.search(head + r"[^,;\d]*\s(\d+(?:\s?[a-z](?![\w.]))?)", text)  # mit Hausnummer («12 a», nicht «1 u.»)
     if m:
@@ -345,12 +360,11 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
         else:
             phone = int(volume[:4]) >= PHONE_FROM and bool(r["phone"].strip() or "☎" in r["text"] or r["text"].lstrip().startswith("§"))
             if sec == "berufe" and GEWERBE_BERUFE[0] <= int(volume) <= GEWERBE_BERUFE[1]:
-                # Im Berufsregister steht dasselbe Zeichen für den Gewerbe-Verband (Fusszeile «Die mit ⌇ Bezeichneten
-                # sind Mitglieder des Gewerbe-Verband Zürich»). Telefon nur, wo eine Nummer gedruckt ist.
-                if phone:
+                zigzag, member = signs(r["text"])
+                if member:
                     flags.append("gewerbeverband")
-                    stats["Gewerbe-Verband statt Telefon"] += 1
-                phone = bool(PHONE_NO.search(r["text"]))
+                    stats["Gewerbe-Verband"] += 1
+                phone = zigzag or bool(PHONE_NO.search(r["text"]))
         firm = bool(FIRM.search(f"{surname} {r['forename']} {r['text'][:60]}")) and not WIDOW.search(r["text"])
         out.append({
             "entry_id": f"{volume}-{sec}-{page:03d}-{seq:03d}", "volume": volume, "page": page,

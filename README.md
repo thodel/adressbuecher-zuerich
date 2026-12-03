@@ -128,14 +128,19 @@ prüft Strasse, Hausnummer und Familienname.
 
 ### Telefon und Gewerbe-Verband (1901–1917)
 
-Vor vielen Einträgen steht ein kleines Zickzack-Zeichen, das das Modell als ☎ oder § liest. Im **Berufsregister**
-ist es die Mitgliedschaft im Gewerbe-Verband: jede Berufe-Seite von 1901 bis 1917 hat die Fusszeile «Die mit ‡
-Bezeichneten sind Mitglieder des Gewerbe-Verband Zürich» (am Bild geprüft 1901, 1902, 1904–1911, 1913–1917; 1918 und
-1919 ohne Fusszeile). `convert.py` setzt dort `qa_flags` «gewerbeverband» und `phone_flag` nur, wenn eine Nummer
-gedruckt ist («Telephon Nr. 824»). Im **Einwohnerteil** ist dasselbe Zeichen das Telefon: 1905 tragen es 129 von 173
-Ärzten und 95 von 131 Anwälten, aber 22 von 154 Schreinermeistern und keiner von 373 Taglöhnern, und jeder Eintrag mit
-gedruckter Telefonnummer hat es. Frühere Stichproben (1903, 1904) und Hinweise in diesem README hatten das Zeichen
-auch im Einwohnerteil als Gewerbe-Verband gewertet; das war falsch.
+Vor den Namen stehen zwei Zeichen. Die senkrechte **Zickzacklinie** ist das **Telefon**, im Einwohnerteil wie im Berufsregister. Der **Stern mit
+kleinem v** steht nur im Berufsregister und bedeutet Mitgliedschaft im Gewerbe-Verband; nur ihn erklärt die Fusszeile («Die mit *v Bezeichneten
+sind Mitglieder des „Gewerbe-Verband Zürich“»). Manche Einträge haben beide. Geprüft am Seitenbild am 3.12.2026 in allen Bänden 1901–1917 mit
+Berufsregister. Das Modell schreibt die Zickzacklinie als ☎ oder §, den Stern als *. `convert.py` setzt danach `phone_flag` und `qa_flags`
+«gewerbeverband».
+
+**Berichtigung:** Vom 27.11. bis 3.12.2026 zählte im Berufsregister auch die Zickzacklinie als Gewerbe-Verband. `phone_flag` fehlte dort, und
+«gewerbeverband» stand bei viel zu vielen Einträgen. Stichproben, die das Telefon im Berufsregister als Fehler zählten (1903, 1904), waren zu streng.
+
+**Grenze:** Ein Stern ohne v steht in einzelnen Rubriken für andere Verbände (Anwälte, Coiffeure). Das Modell unterscheidet die beiden Sterne nicht;
+«gewerbeverband» kann dort falsch sein.
+
+Seit 3.12.2026 fällt auch der Trennstrich vom Zeilenende in der Strasse weg («Limmat-strasse» → «Limmatstrasse»).
 
 Weitere Regeln seit 27.11.2026 für alle Bände: der Allianzname bei «— -Meunier» kommt aus der gedruckten Zeile, wenn das
 Modell den des Haupteintrags weitertrug (1918: 843 Zeilen); Firmen mit «&» werden nicht mehr gekürzt («Birkenbeil &
