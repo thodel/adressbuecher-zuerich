@@ -2,8 +2,9 @@
 
     python3 zh_weekly.py            # vom cron täglich um 01:15 gestartet (siehe crontab.txt)
     python3 zh_weekly.py --status   # Stand ausgeben
-    python3 zh_weekly.py --years 1900-1920   # nur diese Jahrgänge, aufsteigend, ohne Wochenbudget
-                                             # (seit 18.11.2026 so im cron, stündlich; immer nur ein Band)
+    python3 zh_weekly.py --years 1877-1899   # nur diese Jahrgänge, aufsteigend, ohne Wochenbudget (im cron, stündlich;
+                                             # 18.11.–3.12.2026 stand hier 1900-1920). Mit --years endet der Lauf nach einem
+                                             # Band, damit Bern und die Basler Häuserverzeichnisse dazwischenkommen
 
 Je Kalenderwoche (Montag–Sonntag) liest der Lauf je Strom höchstens 10 Bände (queue.csv:
 Strom A ab 1900 sofort, Strom B vor 1900 ab 15.12.2026). Je Band:
@@ -27,6 +28,7 @@ import json
 import os
 import subprocess
 import sys
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -36,10 +38,12 @@ SHARE = Path("/mnt/wbkolleg_dh_1/tei/adressbuch_qwen")
 STATE = HERE / "state.json"
 LOG = HERE / "weekly.log"
 PER_WEEK = 10
-YEARS: tuple[int, int] | None = None            # --years 1900-1920: nur diese Jahrgänge, ohne Wochenbudget
+YEARS: tuple[int, int] | None = None            # --years 1877-1899: nur diese Jahrgänge, ohne Wochenbudget
 UA = {"User-Agent": "adressbuecher-zuerich (Universitaet Bern, DH)"}
 TZ = dt.timezone(dt.timedelta(hours=1))         # MEZ; die Woche zählt nach Schweizer Datum
-OTHERS = "run_qwen.py|be_weekly.py"             # solange einer davon läuft, wartet Zürich
+# Solange einer davon läuft, wartet Zürich. Basel steht mit Namen da: Zwischen zwei Bänden ordnet bs_weekly.py Seiten zu, ohne dass
+# run_qwen.py läuft, und bs_nachlese.py --wait liest nach dem letzten Band nach.
+OTHERS = "run_qwen.py|be_weekly.py|bs_weekly.py|bs_nachlese.py"
 
 
 def log(msg: str) -> None:
@@ -120,6 +124,23 @@ def run(cmd: list[str], logfile: Path) -> int:
         return subprocess.run(cmd, cwd=WORK, stdout=f, stderr=subprocess.STDOUT).returncode
 
 
+class Unreachable(Exception):
+    """GPU-Dienst war während des Bandes weg: Band nicht als gelesen oder fehlerhaft führen."""
+
+
+def transient(e: BaseException) -> bool:
+    """Server- oder Netzfehler (wie in be_weekly.py): Der Lauf endet, cron startet ihn zur nächsten Stunde wieder."""
+    if isinstance(e, urllib.error.HTTPError):
+        return e.code >= 500 or e.code == 429
+    return isinstance(e, (Unreachable, urllib.error.URLError, TimeoutError, ConnectionError))
+
+
+def check(what: str, missing: int, total: int) -> None:
+    """Bis 10 % ohne Ergebnis sind übliche schwierige Seiten; mehr heisst, dass der Dienst ausfiel."""
+    if missing > 0.1 * total:
+        raise Unreachable(f"{what}: {missing} von {total} Seiten ohne Ergebnis")
+
+
 def process(q: dict, st: dict) -> None:
     year = q["year"]
     d = HERE / year
@@ -130,6 +151,10 @@ def process(q: dict, st: dict) -> None:
     rows = pages_table(year, q["manifest"], d)
     log(f"{year}: Manifest {len(rows)} Seiten; ordne Seiten zu")
     run([sys.executable, str(HERE / "zh_classify.py"), "--pages", str(d / "iiif_pages.csv"), "--out", str(d / "classify.csv")], d / "run.log")
+    if not (d / "classify.csv").exists():
+        raise Unreachable("Zuordnung abgebrochen")
+    with open(d / "classify.csv", encoding="utf-8") as f:
+        check("Zuordnung", len(rows) - sum(1 for r in csv.DictReader(f) if r["part"]), len(rows))
     secs, fraktur = sections(d / "classify.csv")
     s.update(sections=secs, pages=len(rows))
     if "einwohner" not in secs:
@@ -143,7 +168,7 @@ def process(q: dict, st: dict) -> None:
     log(f"{year}: Teile {secs}, hole Bilder ({width} px)")
     if run([sys.executable, "fetch_iiif.py", "--volume", year, "--width", str(width), "--pages", ranges,
             "--table", str(d / "iiif_pages.csv"), "--out", str(out / "pages")], d / "run.log"):
-        s["status"] = "fehler: Bilder"; save_state(st); log(f"{year}: Bilder nicht vollständig"); return
+        raise Unreachable("Bilder nicht vollständig")
     for p in (1, 2):
         todo = [str(f) for f in sorted((out / "pages").glob("*.jpeg"))
                 if '"ended": true' not in ((out / "results" / f"{f.stem}_x2.json").read_text()
@@ -151,6 +176,8 @@ def process(q: dict, st: dict) -> None:
         log(f"{year}: Durchgang {p}, {len(todo)} Seiten")
         if todo:
             run([sys.executable, "run_qwen.py", "--workers", "4", "--upscale", "2", "--out", str(out / "results"), *todo], out / "run.log")
+    pages = list((out / "pages").glob("*.jpeg"))
+    check("Lesung", sum(not (out / "results" / f"{f.stem}_x2.jsonl").exists() for f in pages), len(pages))
     run([sys.executable, "collect.py", str(out / "results"), "--volume", vol, "--out", str(out / "entries.csv")], d / "run.log")
     n = sum(1 for _ in open(out / "entries.csv", encoding="utf-8")) - 1 if (out / "entries.csv").exists() else 0
     subprocess.run(["rsync", "-rt", "--exclude", "pages/", f"{out}/", str(SHARE / "full" / vol) + "/"], check=False)
@@ -214,9 +241,15 @@ def main() -> None:
             return
         try:
             process(nxt, st)
-        except Exception as e:                            # Band als Fehler markieren, nächster Tag versucht den nächsten
+        except Exception as e:
+            if transient(e):
+                st.pop(nxt["year"], None); save_state(st)
+                log(f"{nxt['year']}: {e!r}; nächster Versuch mit dem nächsten Lauf"); return
+            # Band als Fehler markieren, nächster Tag versucht den nächsten
             st.setdefault(nxt["year"], {})["status"] = f"fehler: {type(e).__name__}"
             save_state(st); log(f"{nxt['year']}: {e!r}")
+        if YEARS:
+            return
 
 
 if __name__ == "__main__":

@@ -19,11 +19,20 @@ zwei Stunden, damit jeder gelesene Band gleich danach eingearbeitet wird. Die ü
 Strom A (ab 1921) und Strom B warten, bis das Fenster abgearbeitet ist; dann den cron auf den
 Wochenlauf ohne `--years` zurückstellen.
 
+**Seit 3.12.2026: 1877–1899.** Das Fenster 1900–1920 ist gelesen. Auf Tobias' Wunsch kommen jetzt die 22 Bände 1877–1899 (1885 liegt vor),
+ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
+- **Reihenfolge:** Zürich beginnt erst, wenn Basel fertig ist (`bs_weekly.py` und die Nachlese `bs_nachlese.py`), und wartet, solange Bern
+  oder ein anderer Lesedurchgang läuft. Nach jedem Band endet der Lauf, damit Bern und die Basler Häuserverzeichnisse dazwischenkommen.
+- **Ausfall:** Ist der GPU-Dienst oder die ZB weg, bleibt der Band offen und wird beim nächsten Lauf fortgesetzt (gelesene Seiten zählen).
+- **Schrift:** An 16 der 22 Bände je eine Seite angesehen (3.12.2026): alle Antiqua.
+- **1912:** Die Berufe-Seiten 818–828 sind am 3.12.2026 nachgelesen (1 486 Einträge); der Band ist bereit zur Übernahme.
+- Danach warten noch die Bände von Strom A ab 1921; dafür den cron auf den Wochenlauf ohne `--years` zurückstellen.
+
 ## Ablauf
 
 **1. Lesen auf tei** (`zh_weekly.py`, `zh_classify.py`; Kopie in `tei:/home/dh/adressbuch_qwen/weekly/`).
-- Der cron startet `zh_weekly.py` täglich um 01:15 (`crontab.txt`). Je Kalenderwoche nimmt der
-  Lauf je Strom höchstens 10 Bände.
+- Der cron startet `zh_weekly.py` stündlich (`crontab.txt`). Ohne `--years` nimmt der Lauf je Kalenderwoche und Strom
+  höchstens 10 Bände.
 - Er wartet, solange ein anderer Lesedurchgang läuft, und hält an, wenn auf `/` weniger als 3 GB
   frei sind.
 - Je Band:

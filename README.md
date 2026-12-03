@@ -124,7 +124,7 @@ prüft Strasse, Hausnummer und Familienname.
 - **1905, 1906 und 1908** sind gelesen, aber nicht übernommen. Auch mit den Regeln vom 27.11.2026 (unten) ergab eine
   neue Ziehung (Seed 19052, 19062, 19082) nur 15, 14 und 15 von 20 Einträgen in allen Feldern richtig
   (`data/review/regeln_2026-11-27/`); es bleiben Lesefehler («Schreinerstrasse» für «Schreinergasse», «Glaserrei»).
-  **1912** fehlen auf tei die Berufe-Seiten 818–828.
+  **1912** fehlten auf tei die Berufe-Seiten 818–828; sie sind seit 3.12.2026 gelesen, der Band ist noch zu prüfen.
 
 ### Telefon und Gewerbe-Verband (1901–1917)
 
