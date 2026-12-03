@@ -6,33 +6,36 @@ Telefonbüchern und den anderen Adressbüchern verknüpft werden.
 
 | Band | Seiten | Einwohner | Berufsregister | Teile (Seiten im PDF) |
 |---|---:|---:|---:|---|
-| 1859, D. Hintermeister (Fraktur) | 454 | 4 506 | 3 652 | Einwohner 77–263, Berufe 265–394 |
-| 1867, D. Hintermeister, 2. Aufl. (Fraktur) | 232 | 5 981 | 6 730 | Einwohner 61–151, Berufe 152–222 |
-| 1875, Orell Füssli | 418 | 15 507 | 4 237 | Einwohner 9–222, Berufe 225–272 |
-| 1885, Orell Füssli | 574 | 27 347 | 7 411 | Einwohner 15–320, Berufe 335–415 |
-| 1900 | 768 | 60 671 | – | Einwohner 33–534 (kein Berufsregister im Band) |
-| 1901 | 1 084 | 62 835 | 11 952 | Einwohner 33–570, Berufe 577–689 |
-| 1902 | 1 062 | 55 419 | 12 510 | Einwohner 33–528, Berufe 537–653 |
-| 1903 | 748 | 48 434 | – | Einwohner 33–457 (kein Berufsregister im Band) |
-| 1904 | 1 028 | 47 210 | 13 454 | Einwohner 33–469, Berufe 479–605 |
-| 1907 | 1 154 | 51 718 | 14 672 | Einwohner 37–526, Berufe 535–680 |
-| 1909 | 1 237 | 54 173 | 15 607 | Einwohner 37–562, Berufe 573–726 |
-| 1910 | 1 308 | 58 340 | 16 026 | Einwohner 37–602, Berufe 613–773 |
-| 1911 | 1 364 | 60 524 | 16 597 | Einwohner 37–625, Berufe 637–808 |
-| 1913 | 1 332 | 63 302 | 16 737 | Einwohner 33–640, Berufe 649–832 |
-| 1914 | 1 377 | 64 390 | 17 347 | Einwohner 33–652, Berufe 661–854 |
-| 1915 | 1 443 | 66 357 | 19 306 | Einwohner 33–674, Berufe 687–908 |
-| 1916 | 1 390 | 64 573 | 16 765 | Einwohner 33–659, Berufe 669–862 |
-| 1917 | 1 422 | 64 579 | 17 913 | Einwohner 25–664, Berufe 673–882 |
-| 1918 | 1 486 | 67 655 | 17 652 | Einwohner 31–700, Berufe 709–922 |
-| 1919 | 1 216 | 66 786 | 17 713 | Einwohner 33–700, Berufe 709–926 |
-| 1920 | 1 482 | 69 068 | 19 157 | Einwohner 31–716, Berufe 717–953 |
-| 1922 | 1 480 | 69 675 | 18 606 | Einwohner 23–726, Berufe 727–956 |
-| 1925 | 1 698 | 84 186 | 17 436 | Einwohner 33–910, Berufe 911–1132 |
-| 1930 | 1 964 | 93 341 | 18 903 | Einwohner 42–1072, Berufe 1073–1308 |
-| 1935 | 2 000 | 137 840 | 21 889 | Einwohner 35–1190, Berufe 1191–1444 |
-| 1940 | 2 184 | 156 715 | 20 010 | Einwohner 30–1313, Berufe 1319–1532 |
-| 1945 | 2 290 | 167 766 | 20 198 | Einwohner 29–1395, Berufe 1399–1623 |
+| 1859, D. Hintermeister (Fraktur) | 454 | 4 508 | 3 652 | Einwohner 77–263, Berufe 265–394 |
+| 1867, D. Hintermeister, 2. Aufl. (Fraktur) | 232 | 5 984 | 6 738 | Einwohner 61–151, Berufe 152–222 |
+| 1875, Orell Füssli | 418 | 15 511 | 4 247 | Einwohner 9–222, Berufe 225–272 |
+| 1885, Orell Füssli | 574 | 27 360 | 7 424 | Einwohner 15–320, Berufe 335–415 |
+| 1900 | 768 | 60 729 | – | Einwohner 33–534 (kein Berufsregister im Band) |
+| 1901 | 1 084 | 62 915 | 12 041 | Einwohner 33–570, Berufe 577–689 |
+| 1902 | 1 062 | 55 493 | 12 632 | Einwohner 33–528, Berufe 537–653 |
+| 1903 | 748 | 48 515 | – | Einwohner 33–457 (kein Berufsregister im Band) |
+| 1904 | 1 028 | 47 317 | 13 585 | Einwohner 33–469, Berufe 479–605 |
+| 1905 | 1 082 | 50 109 | 14 275 | Einwohner 35–493, Berufe 503–636 (Gemini) |
+| 1906 | 1 096 | 49 390 | 14 674 | Einwohner 35–492, Berufe 501–640 (Gemini) |
+| 1907 | 1 154 | 51 836 | 14 865 | Einwohner 37–526, Berufe 535–680 |
+| 1908 | 1 186 | 54 244 | 15 577 | Einwohner 37–540, Berufe 549–698 (Gemini) |
+| 1909 | 1 237 | 54 349 | 15 871 | Einwohner 37–562, Berufe 573–726 |
+| 1910 | 1 308 | 58 544 | 16 308 | Einwohner 37–602, Berufe 613–773 |
+| 1911 | 1 364 | 60 739 | 16 913 | Einwohner 37–625, Berufe 637–808 |
+| 1913 | 1 332 | 63 551 | 17 057 | Einwohner 33–640, Berufe 649–832 |
+| 1914 | 1 377 | 64 665 | 17 767 | Einwohner 33–652, Berufe 661–854 |
+| 1915 | 1 443 | 66 639 | 19 712 | Einwohner 33–674, Berufe 687–908 |
+| 1916 | 1 390 | 64 865 | 17 062 | Einwohner 33–659, Berufe 669–862 |
+| 1917 | 1 422 | 64 894 | 18 224 | Einwohner 25–664, Berufe 673–882 |
+| 1918 | 1 486 | 68 029 | 17 970 | Einwohner 31–700, Berufe 709–922 |
+| 1919 | 1 216 | 67 171 | 18 019 | Einwohner 33–700, Berufe 709–926 |
+| 1920 | 1 482 | 69 488 | 19 548 | Einwohner 31–716, Berufe 717–953 |
+| 1922 | 1 480 | 70 104 | 18 943 | Einwohner 23–726, Berufe 727–956 |
+| 1925 | 1 698 | 84 541 | 17 707 | Einwohner 33–910, Berufe 911–1132 |
+| 1930 | 1 964 | 93 779 | 19 212 | Einwohner 42–1072, Berufe 1073–1308 |
+| 1935 | 2 000 | 138 397 | 22 257 | Einwohner 35–1190, Berufe 1191–1444 |
+| 1940 | 2 184 | 157 094 | 20 372 | Einwohner 30–1313, Berufe 1319–1532 |
+| 1945 | 2 290 | 168 224 | 20 618 | Einwohner 29–1395, Berufe 1399–1623 |
 
 «Vernetzte Schweiz» übernimmt die Bände 1867–1914 (1901–1903 seit dem Wochenlauf, `scripts/weekly/`); 1859 und 1920–1945 liegen ausserhalb ihres Zeitfensters (1860–1914).
 
@@ -59,14 +62,14 @@ Leer, wenn nichts dasteht oder der Eintrag ausserhalb der Stadt liegt (dann steh
 - `data/csv/00_volumes.csv`: die Bände mit Prüfsumme des PDFs.
 - `data/csv/10_authority_links.csv`: leer. Normdaten (Wikidata, HLS, GND) verknüpft «Vernetzte
   Schweiz» über die Personen, nicht dieses Repo.
-- `data/qwen/<Jahr>/`: die Lesung, wie sie vom Modell kam (`entries.csv`, je Seite `pages.csv`).
+- `data/qwen/<Jahr>/`: die Lesung, wie sie vom Modell kam (`entries.csv`, je Seite `pages.csv`); `data/gemini/<Jahr>/` ebenso für 1905, 1906 und 1908.
 
-`python3 scripts/convert.py` erzeugt `data/csv/` aus `data/qwen/`; `python3 -m unittest discover -s tests`
+`python3 scripts/convert.py` erzeugt `data/csv/` aus `data/qwen/` und `data/gemini/`; `python3 -m unittest discover -s tests`
 prüft Strasse, Hausnummer und Familienname.
 
 ## Wie gelesen
 
-- **Modell:** `qwen3.8-27b` auf GPUStack der Universität Bern, Seitenbild 2× vergrössert,
+- **Modell** (ohne 1905, 1906 und 1908, siehe dort): `qwen3.8-27b` auf GPUStack der Universität Bern, Seitenbild 2× vergrössert,
   Ausgabe als JSON-Zeilen (Familienname, Allianzname, Vorname, Beruf, Strasse, Hausnummer, Kreis
   bzw. Gemeinde, Telefon). Seiten, deren Ausgabe abbrach, wurden ein zweites Mal gelesen.
 - **1867:** dasselbe Modell, auf tei; Seitenbilder 1600 px breit von der ZB (IIIF), ohne Vergrösserung.
@@ -121,10 +124,16 @@ prüft Strasse, Hausnummer und Familienname.
 - **1917:** wie 1916 (Kreis 1–8 vor der Strasse, Antiqua). Einwohner S. 25–664 (Spaltenseite 1 bis 640, «Zwink»; darunter Zierleiste), Berufsregister S. 673–882 (Spaltenseite 3 bis 212, «Zuschneide-Schulen»; darunter Inserat). S. 665–672 sind Inseratseiten; der Wochenlauf hatte das Berufsregister bis S. 888 gezählt, S. 883–886 sind Inserate, ab S. 887 beginnt das Häuserverzeichnis. Liegt ausserhalb des Zeitfensters von Vernetzte Schweiz (1860–1914).
 - **1918:** wie 1917 (Kreis 1–8 vor der Strasse, Antiqua). Einwohner S. 31–700 (Spaltenseite 1 bis 668, «Zwink»; darunter Zierleiste), Berufsregister S. 709–922 (Spaltenseite 3 bis 216, «Zuschneide-Schulen»; darunter Zierleiste). S. 701–708 sind Inseratseiten. Liegt ausserhalb des Zeitfensters von Vernetzte Schweiz (1860–1914).
 - **1919:** wie 1918 (Kreis 1–8 vor der Strasse, Antiqua). Einwohner S. 33–700 (Spaltenseite 1 bis 668, «Zwink»; darunter Inserat), Berufsregister S. 709–926 (Spaltenseite 3 bis 220, «Zuschneide-Schulen»). S. 701–708 sind Inseratseiten, S. 927 Inserat. Liegt ausserhalb des Zeitfensters von Vernetzte Schweiz (1860–1914).
-- **1905, 1906 und 1908** sind gelesen, aber nicht übernommen. Auch mit den Regeln vom 27.11.2026 (unten) ergab eine
-  neue Ziehung (Seed 19052, 19062, 19082) nur 15, 14 und 15 von 20 Einträgen in allen Feldern richtig
-  (`data/review/regeln_2026-11-27/`); es bleiben Lesefehler («Schreinerstrasse» für «Schreinergasse», «Glaserrei»).
-  **1912** fehlten auf tei die Berufe-Seiten 818–828; sie sind seit 3.12.2026 gelesen, der Band ist noch zu prüfen.
+- **1905, 1906 und 1908:** gelesen mit `gemini-3.8-flash` (Google, 3.12.2026), weil die Lesung mit qwen dreimal unter 80 % blieb (zuletzt 15, 14 und
+  15 von 20 richtig, `data/review/regeln_2026-11-27/`). Alle 1 845 Seiten endeten sauber; Kosten 23.72 $ im Stapelbetrieb, dazu 0.70 $ für die Probe.
+  Text und Felder kommen von Gemini (`data/gemini/<Jahr>/`), Telefon und Gewerbe-Verband von der qwen-Lesung, weil Gemini die Zeichen vor dem Namen
+  unzuverlässig liest (`scripts/gemini/`: `stapel.py` liest, `verbinden.py` verbindet). `parse_method` nennt beide Modelle.
+  Stichprobe am Seitenbild, je 30 gezogene Einträge, in allen Feldern richtig: **1905** 26 von 26, **1906** 22 von 25, **1908** 26 von 27
+  (`data/review/weekly_<Jahr>.csv`; die übrigen lagen ausserhalb des Bildausschnitts und zählen nicht). Fehler: «Tesoireri» für «Tesorieri»,
+  «Freierg.» für «Preierg.», zweimal ein Zusatz («(Post)», Stockwerk «I.») in der Hausnummer. Das Telefonzeichen war nicht bei jedem Eintrag zu sehen.
+  1905: Einwohner S. 35–493, Berufe S. 503–636; 1906: S. 35–492 und 501–640; 1908: S. 37–540 und 549–698.
+- **1912** ist mit qwen gelesen (Berufe S. 818–828 am 3.12.2026 nachgelesen), aber nicht übernommen: 14 von 20 richtig, in einer zweiten Ziehung
+  mindestens 7 von 30 falsch, auch mit der Regel für «Part.» unten (höchstens 77 %, Schwelle 80 %). Es bleiben Lesefehler («Brütisch» für «Brütsch») und falsch übernommene Überschriften.
 
 ### Telefon und Gewerbe-Verband (1901–1917)
 
@@ -141,6 +150,10 @@ Berufsregister. Das Modell schreibt die Zickzacklinie als ☎ oder §, den Stern
 «gewerbeverband» kann dort falsch sein.
 
 Seit 3.12.2026 fällt auch der Trennstrich vom Zeilenende in der Strasse weg («Limmat-strasse» → «Limmatstrasse»).
+
+Ebenfalls seit 3.12.2026: «Part.» und kurze Berufe («Wirtin»), die das Modell bei Frauen in den Stand zog («geb. Kappeler, Witwe, Part.»), stehen jetzt
+im Beruf (gut 61 000 Einträge). Firmen und Anstalten mit mehr als vier Wörtern im Namen («Genossenschaft für Spengler-, Installations- & Dachdeckerarbeiten»)
+fielen bisher weg und sind jetzt mit `entry_type = firma` dabei (je Band 100 bis 900), wenn eine Strasse dasteht.
 
 Weitere Regeln seit 27.11.2026 für alle Bände: der Allianzname bei «— -Meunier» kommt aus der gedruckten Zeile, wenn das
 Modell den des Haupteintrags weitertrug (1918: 843 Zeilen); Firmen mit «&» werden nicht mehr gekürzt («Birkenbeil &
@@ -172,9 +185,10 @@ Wintsch»; «— & Schermuly» war der Vorname); der Zeilentrennstrich im Beruf 
 
 ## Lücken
 
-- **1914:** 11 Seiten des Einwohnerverzeichnisses (S. 62, 70, 97, 120, 353, 374, 397, 413, 477, 532, 587)
-  brechen in der Lesung vor dem Seitenende ab, auch im zweiten Versuch mit doppeltem Tokenbudget an derselben
-  Stelle; es fehlen dort die letzten Einträge der Seite.
+Seiten, deren Lesung ohne Schlusszeile endete, hat `collect.py` **ganz** verworfen; es fehlen alle ihre Einträge, nicht nur die letzten (bis 3.12.2026 stand
+hier das Gegenteil). In den Bänden 1901–1940 sind es 277 Seiten, rund 30 000 Einträge. Die abgebrochenen Lesungen liegen auf tei. 1905, 1906 und 1908 haben keine Lücke.
+
+- **1914:** 11 Seiten des Einwohnerverzeichnisses (S. 62, 70, 97, 120, 353, 374, 397, 413, 477, 532, 587), auch im zweiten Versuch mit doppeltem Tokenbudget.
 - **1901:** ebenso 13 Seiten (S. 35, 49, 93, 121, 316, 321, 372, 381, 429, 504, 578, 615, 645);
   **1902:** 14 Seiten (S. 49, 97, 117, 147, 154, 282, 339, 348, 370, 375, 417, 475, 481, 516); **1903:** 4 Seiten (S. 49, 183, 276, 336); **1904:** 14 Seiten (S. 61, 103, 129, 139, 157, 259, 267, 305, 321, 401, 409, 426, 482, 593); **1907:** 12 Seiten (S. 53, 113, 168, 217, 250, 266, 341, 416, 473, 519, 601, 632); **1909:** 14 Seiten (S. 48, 53, 62, 85, 87, 171, 197, 369, 401, 405, 469, 491, 501, 515); **1910:** 17 Seiten (S. 68, 77, 129, 181, 210, 213, 271, 337, 382, 389, 453, 468, 479, 550, 583, 591, 663); **1911:** 17 Seiten (S. 68, 81, 101, 181, 216, 258, 324, 327, 338, 407, 437, 443, 549, 562, 568, 581, 605); **1913:** 7 Seiten (S. 53, 90, 186, 257, 305, 662, 816); **1915:** 15 Seiten (S. 65, 100, 108, 125, 132, 187, 293, 318, 442, 444, 459, 474, 614, 631, 661); **1916:** 14 Seiten (S. 79, 81, 119, 145, 161, 283, 305, 327, 340, 369, 465, 499, 561, 779); **1917:** 19 Seiten (S. 91, 137, 185, 230, 231, 293, 333, 365, 393, 428, 429, 430, 435, 437, 465, 484, 489, 493, 606); **1918:** 19 Seiten (S. 41, 94, 115, 156, 168, 191, 220, 304, 325, 351, 628, 655, 775, 780, 790, 803, 871, 886, 904); **1919:** 25 Seiten (S. 56, 121, 191, 240, 254, 259, 273, 369, 438, 454, 513, 567, 571, 577, 609, 626, 756, 791, 793, 822, 843, 849, 858, 881, 923);
   **1920:** 8 Seiten (S. 316, 711, 715, 720, 797, 870, 877, 885); **1922:** 15 Seiten (S. 45, 117, 193,
@@ -195,8 +209,7 @@ Wintsch»; «— & Schermuly» war der Vorname); der Zeilentrennstrich im Beruf 
   «Oberstraf», «Auferfchl.» für Aussersihl).
 - **1859:** Fraktur; die Lesung ist nicht geprüft. Hausnummern sind die alten Nummern mit «g» (Grosse
   Stadt) und «k» (Kleine Stadt).
-- Zeilen ohne bestimmbaren Familiennamen fehlen: lange Firmennamen (mehr als vier Wörter vor dem ersten
-  Komma), Inseratverweise, Bruchstücke (1914: 887 Zeilen, meist Genossenschaften und Ämter).
+- Zeilen ohne bestimmbaren Familiennamen fehlen: Inseratverweise, Bruchstücke und lange Firmennamen ohne Strasse (je Band 1 bis 312 Zeilen).
 
 ## Nicht übernommen
 

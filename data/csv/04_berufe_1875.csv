@@ -433,6 +433,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-230-043,1875,230,berufe,43,43,person,,0,Walder,,,,Heinrich,,,,,,,1,,Strehlgasse,19,,Handel.,"qwen3.8-27b, Bild 2x",high,,"Walder, Heinrich, Strehlgasse 19 Zürich.",Zürich,,Zürich
 1875-berufe-230-044,1875,230,berufe,44,44,person,,0,Weber,,,,Elisabetha,,"Wittwe, geb. Sigg",,,,,1,,Augustinergasse,32,,Handel.,"qwen3.8-27b, Bild 2x",high,,"Weber, Elisabetha, geb. Sigg, Wittwe, Augustinergasse 32 Zürich.",Zürich,dehyphen,Zürich
 1875-berufe-230-045,1875,230,berufe,45,45,person,,0,Baumwollspinnerei Bülach,,,,,,,,,,,1,,Rennweg,46,,Baumwollzwirnereien und -Spinnereien.,"qwen3.8-27b, Bild 2x",high,,"Baumwollspinnerei Bülach, Rennweg 46 Z.",Zürich,,Zürich
+1875-berufe-230-046,1875,230,berufe,46,46,firma,,0,Baumwollspinnerei- und Zwirnerei Nieder- Uster,,,,,,,,,,,1,,Thalgasse,11,,Baumwollzwirnereien und -Spinnereien.,"qwen3.8-27b, Bild 2x",high,,"Baumwollspinnerei- und Zwirnerei Nieder- Uster, Thalgasse 11 Zürich.",Zürich,,Zürich
 1875-berufe-230-047,1875,230,berufe,47,47,person,,0,Billetter,,,,C. G,,,,,,,1,,Seefeldstrasse,113,,Baumwollzwirnereien und -Spinnereien.,"qwen3.8-27b, Bild 2x",high,,"Billetter, C. G., Seefeldstrasse 113 R.",Zürich,,Riesbach
 1875-berufe-230-048,1875,230,berufe,48,48,person,,0,Bindschedler,,,,F. R,,,,,,,1,,Thalstr,4,,Baumwollzwirnereien und -Spinnereien.,"qwen3.8-27b, Bild 2x",high,,"Bindschedler, F. R., Thalstr. 4 Ho.",Zürich,,Hottingen
 1875-berufe-230-049,1875,230,berufe,49,49,person,,0,Martin,,,,G. Jul,,,,,,,1,,U. Plattenstrasse,13,,Baumwollzwirnereien und -Spinnereien.,"qwen3.8-27b, Bild 2x",high,,"Martin, G. Jul., U. Plattenstrasse 13 Fluntern.",Zürich,,Fluntern
@@ -546,6 +547,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-231-070,1875,231,berufe,70,70,person,,0,Schläpfer,,Tanner,,Carl,,,,,,,1,,Centralhof,,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Schläpfer-Tanner, Carl, Centralhof Zürich.",Zürich,,Zürich
 1875-berufe-231-071,1875,231,berufe,71,71,person,,0,Spiess,,Schulthess,,Albert,,,,,,,1,,Hirschengr,5,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Spiess-Schulthess, Albert, Hirschengr. 5 Z.",Zürich,,Zürich
 1875-berufe-231-072,1875,231,berufe,72,72,person,,0,Stahel,,Pfister,,Caroline,,Wittwe,,,,,1,,Kirchgasse,32,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Stahel-Pfister, Caroline, Wittwe, Kirchgasse 32 Zürich.",Zürich,,Zürich
+1875-berufe-231-073,1875,231,berufe,73,73,firma,,0,"Suter, S. & Isler, E.",,,,,,,,,,,1,,Kirchg,22,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Suter, S. & Isler, E., Kirchg. 22 Zürich.",Zürich,,Zürich
 1875-berufe-231-074,1875,231,berufe,74,74,person,,0,Teuffenauer,,,,Elisabetha,,gesch. Jehli,,,,,1,,Schlüsselgasse,20,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Teuffenauer, Elisabetha, gesch. Jehli, Schlüsselgasse 20 Zürich.",Zürich,,Zürich
 1875-berufe-231-075,1875,231,berufe,75,75,person,,0,Tewes,,,,Geschw,,,,,,,1,,Niederdorfstrasse,71,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Tewes, Geschw., Niederdorfstrasse 71 Z.",Zürich,,Zürich
 1875-berufe-231-076,1875,231,berufe,76,76,person,,0,Tritschler,,,,Maria,,"geb. Freudel, Wittwe",,,,,1,,Steingasse,6,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Tritschler, Maria, geb. Freudel, Wittwe, Steingasse 6 Zürich.",Zürich,,Zürich
@@ -600,6 +602,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-232-034,1875,232,berufe,34,34,person,,0,Turka,,,,Vincent,,,,,,,1,,Kuttelgasse,13,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Turka, Vincent, Kuttelgasse 13 Zürich.",Zürich,,Zürich
 1875-berufe-232-035,1875,232,berufe,35,35,person,,0,Ulrich,,,,Gottfried,,,,,,,1,,Plattenstrasse,1,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Ulrich, Gottfried, Plattenstrasse 1 Fluntern.",Zürich,,Fluntern
 1875-berufe-232-036,1875,232,berufe,36,36,person,,0,Vorbrodt,,Carpentier,,C,,,,,,,1,,Kirchgasse,16,,Buchbindereien.,"qwen3.8-27b, Bild 2x",medium,,"Vorbrodt-Carpentier, C., Kirchgasse 16 Z.",Zürich,surname_split,Zürich
+1875-berufe-232-037,1875,232,berufe,37,37,firma,,0,"Waser, I. H., & Co.",,,,,,,,,,,1,,Limmatquai,70,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Waser, I. H., & Co., Limmatquai 70 Z.",Zürich,,Zürich
 1875-berufe-232-038,1875,232,berufe,38,38,person,,0,Weber,,,,Joh,,,,,,,1,,Seilerweg,5,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Weber, Joh., Seilerweg 5 Riesbach.",Zürich,,Riesbach
 1875-berufe-232-039,1875,232,berufe,39,39,person,,0,Weber,,,,Joh,,,,,,,1,,Storchengasse,7,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Weber, Joh., Storchengasse 7 Zürich.",Zürich,,Zürich
 1875-berufe-232-040,1875,232,berufe,40,40,person,,0,Willner,,,,Eduard,,,,,,,1,,Badergasse,6,,Buchbindereien.,"qwen3.8-27b, Bild 2x",high,,"Willner, Eduard, Badergasse 6 Zürich.",Zürich,,Zürich
@@ -1153,6 +1156,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-238-046,1875,238,berufe,46,46,person,,0,Völkl,,,,Georg,,,,,,,1,,Steingasse,35,,Hafner und Thonwaarenfabriken.,"qwen3.8-27b, Bild 2x",high,,"Völkl, Georg, Steingasse 35 Wiedikon.",Zürich,,Wiedikon
 1875-berufe-238-047,1875,238,berufe,47,47,firma,,0,Zimmermann & Zundel,,,,,,,,,,,1,,Werdmühleg,13,,Hafner und Thonwaarenfabriken.,"qwen3.8-27b, Bild 2x",high,,"Zimmermann & Zundel, Werdmühleg. 13 Z.",Zürich,,Zürich
 1875-berufe-238-048,1875,238,berufe,48,48,person,,0,Haag,,,,Daniel,,,,,,,1,,Rathausquai,10,,Handschuhhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Haag, Daniel, Rathausquai 10 Zürich.",Zürich,,Zürich
+1875-berufe-238-049,1875,238,berufe,49,49,firma,,0,"Suter, S., & Isler, J.",,,,,,,,,,,1,,Kirchgasse,22,,Handschuhhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Suter, S., & Isler, J., Kirchgasse 22 Z.",Zürich,,Zürich
 1875-berufe-238-050,1875,238,berufe,50,50,person,,0,Tanner,,,,Susanna,,gesch. Rinderknecht,,,,,1,,Rathausquai,24,,Handschuhhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Tanner, Susanna, gesch. Rinderknecht, Rathausquai 24 Zürich.",Zürich,,Zürich
 1875-berufe-238-051,1875,238,berufe,51,51,person,,0,Wisner,,,,Johannes,,,,,,,1,,Kirchgasse,,,Handschuhhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Wisner, Johannes, Kirchgasse Zürich.",Zürich,,
 1875-berufe-238-052,1875,238,berufe,52,52,person,,0,Abegg,,,,Barbara,,geb. Pfister,,,,,1,,Vogelsang,72,,Hebammen.,"qwen3.8-27b, Bild 2x",high,,"Abegg, Barbara, geb. Pfister, Vogelsang 72 O.",Zürich,,Oberstrass
@@ -2108,6 +2112,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-248-084,1875,248,berufe,84,84,person,,0,Scharpf,,,,Friedrich,,,,,,,1,,Rindermarkt,14,,Optiker.,"qwen3.8-27b, Bild 2x",high,,"Scharpf, Friedrich, Rindermarkt 14 Zürich.",Zürich,,Zürich
 1875-berufe-248-085,1875,248,berufe,85,85,person,,0,Jucker,,Wegmann,,Heinrich,,,,,,,1,,Thorgasse,8,,Papierfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Jucker-Wegmann, Heinrich, Thorgasse 8 Z.",Zürich,,Zürich
 1875-berufe-248-087,1875,248,berufe,87,87,firma,,0,Papierfabrik Aawangen,,,,,,,,,,,1,,Bärengasse,10,,Papierfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Papierfabrik Aawangen, Dépôt Bärengasse 10 Zürich.",Zürich,,Zürich
+1875-berufe-248-088,1875,248,berufe,88,88,firma,,0,"Papierfabrik, mechan., a. d. Sihl",,,,,,,,,,,1,,Bahnhofbrücke,1,,Papierfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Papierfabrik, mechan., a. d. Sihl, Bahnhofbrücke 1 Zürich.",Zürich,,Zürich
 1875-berufe-248-089,1875,248,berufe,89,89,firma,,0,Vogel,,,,Gebr,,,,,,,1,,Thalgasse,6,,Papierfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Vogel, Gebr., Thalgasse 6 Zürich.",Zürich,,Zürich
 1875-berufe-249-001,1875,249,berufe,1,1,person,,0,Bernays,,,,Louis,,,,,,,1,,Seefeldstrasse,106,,Pferdehaarhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Bernays, Louis, Seefeldstrasse 106 Riesbach.",Zürich,,Riesbach
 1875-berufe-249-002,1875,249,berufe,2,2,firma,,0,Süsstrunk & Pfister,,,,,,,,,,,1,,Rennweg,33,,Pferdehaarhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Süsstrunk & Pfister, Rennweg 33 Zürich",Zürich,,Zürich
@@ -3117,6 +3122,8 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-258-056,1875,258,berufe,56,56,person,,0,Kölliker,,,,Ferdinand,,,,,,,1,,Bärengasse,1,,Handel.,"qwen3.8-27b, Bild 2x",high,,"Kölliker, Ferdinand, Bärengasse 1 Zürich.",Zürich,,Zürich
 1875-berufe-258-057,1875,258,berufe,57,57,person,,0,Meiss,,Reinhard,,,,,,,,,1,,Florhofgasse,4,,Handel.,"qwen3.8-27b, Bild 2x",medium,,"Meiss-Reinhard, Florhofgasse 4 Zürich.",Zürich,surname_split,Zürich
 1875-berufe-258-058,1875,258,berufe,58,58,firma,,0,"Morf, Gust. & Cie.",,,,,,,,,,,1,,Sihlstrasse,20,,Handel.,"qwen3.8-27b, Bild 2x",high,,"Morf, Gust. & Cie., Sihlstrasse 20 Zürich.",Zürich,,Zürich
+1875-berufe-258-059,1875,258,berufe,59,59,firma,,0,"Muralt, Hs. Conr. & Sohn",,,,,,,,,,,1,,Thalgasse,69,,Handel.,"qwen3.8-27b, Bild 2x",high,,"Muralt, Hs. Conr. & Sohn, Thalgasse 69 Z.",Zürich,,Zürich
+1875-berufe-258-060,1875,258,berufe,60,60,firma,,0,"Muralt, Heinrich de Daniel & Söhne",,,,,,,,,,,1,,Sihlstrasse,39,,Handel.,"qwen3.8-27b, Bild 2x",high,,"Muralt, Heinrich de Daniel & Söhne, Sihlstrasse 39 Zürich.",Zürich,,Zürich
 1875-berufe-258-061,1875,258,berufe,61,61,person,,0,Oschwald,,,,J. U,,,,,,,1,,Obere Zäune,6,,Handel.,"qwen3.8-27b, Bild 2x",high,,"Oschwald, J. U., Obere Zäune 6 Zürich.",Zürich,,Zürich
 1875-berufe-258-062,1875,258,berufe,62,62,person,,0,Pestalozzi,,Hirzel,,Salomon,,,,,,,1,,Thalacker,5,,Handel.,"qwen3.8-27b, Bild 2x",medium,,"Pestalozzi-Hirzel, Salomon, Thalacker 5 Z.",Zürich,surname_split,Zürich
 1875-berufe-258-063,1875,258,berufe,63,63,person,,0,Rüegg,,Blass,,Nachfolger,,,,,,,1,,Thalacker,11,,Handel.,"qwen3.8-27b, Bild 2x",medium,,"Rüegg-Blass, Nachfolger, Thalacker 11 Z.",Zürich,surname_split,Zürich
@@ -3202,6 +3209,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-259-048,1875,259,berufe,48,48,firma,,0,Honegger & Lavater,,,,,,,,,,,1,,Augustinerhof,3,,Commission.,"qwen3.8-27b, Bild 2x",high,,"Honegger & Lavater, Augustinerhof 3 Z.",Zürich,,Zürich
 1875-berufe-259-049,1875,259,berufe,49,49,person,,0,Hotz,,,,Friedrich,,,,,,,1,,Brandschenkestrasse,24,,Commission.,"qwen3.8-27b, Bild 2x",high,,"Hotz, Friedrich, Brandschenkestrasse 24 Z.",Zürich,,Zürich
 1875-berufe-259-050,1875,259,berufe,50,50,firma,,0,"Kiefer, H., & Henneberg",,,,,,,,,,,1,,Tiefenhöfe,14,,Commission.,"qwen3.8-27b, Bild 2x",high,,"Kiefer, H., & Henneberg, Tiefenhöfe 14 Z.",Zürich,,Zürich
+1875-berufe-259-051,1875,259,berufe,51,51,firma,,0,"Kisselow, N., Gebr. & Neffen",,,,,,,,,,,1,,Falkengasse,27,,Commission.,"qwen3.8-27b, Bild 2x",high,,"Kisselow, N., Gebr. & Neffen, Falkengasse 27 Zürich.",Zürich,,Zürich
 1875-berufe-259-052,1875,259,berufe,52,52,person,,0,Knüsli,,Kappeler,,Joh,,,,,,,1,,Tiefenhöfe,8,,Commission.,"qwen3.8-27b, Bild 2x",medium,,"Knüsli-Kappeler, Joh., Tiefenhöfe 8 Zürich.",Zürich,surname_split,Zürich
 1875-berufe-259-053,1875,259,berufe,53,53,firma,,0,"Köchlin, Hetzlen & Badois",,,,,,,,,,,1,,Thalstr,15,,Commission.,"qwen3.8-27b, Bild 2x",high,,"Köchlin, Hetzlen & Badois, Thalstr. 15 Z.",Zürich,,Zürich
 1875-berufe-259-054,1875,259,berufe,54,54,firma,,0,Kroll & Rascher,,,,,,,,,,,1,,Hôtel Bilharz,,,Seide.,"qwen3.8-27b, Bild 2x",medium,,"Kroll & Rascher, Hôtel Bilharz Zürich.",Zürich,street_rare,Zürich
@@ -3213,6 +3221,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-259-060,1875,259,berufe,60,60,person,,0,Matthey,,,,G. A,,,,,,,1,,Bahnhofstrasse,73,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Matthey, G. A., Bahnhofstrasse 73 Zürich.",Zürich,,Zürich
 1875-berufe-259-061,1875,259,berufe,61,61,person,,0,Meyer,,,,"John, jgr",,,,,,,1,,Tiefenhöfe,7,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Meyer, John, jgr., Tiefenhöfe 7 Zürich.",Zürich,,Zürich
 1875-berufe-259-062,1875,259,berufe,62,62,person,,0,Meyer,,,,Melchior,,,,,,,1,,Bärengasse,23,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Melchior, Bärengasse 23 Zürich.",Zürich,,Zürich
+1875-berufe-259-063,1875,259,berufe,63,63,firma,,0,"Person, A., Harrimann & Cie.",,,,,,,,,,,1,,Thalg,7,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Person, A., Harrimann & Cie., Thalg. 7 Z.",Zürich,,Zürich
 1875-berufe-259-064,1875,259,berufe,64,64,person,,0,Propach,,,,Robert,,,,,,,1,,Schanzengraben,175,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Propach, Robert, Schanzengraben 175 E.",Zürich,,Enge
 1875-berufe-259-065,1875,259,berufe,65,65,person,,0,Ris,,,,Louis,,,,,,,1,,Thalacker,21,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Ris, Louis, Thalacker 21 Zürich.",Zürich,,Zürich
 1875-berufe-259-066,1875,259,berufe,66,66,firma,,0,Rübel & Abegg,,,,,,,,,,,1,,Bahnhofstrasse,,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Rübel & Abegg, Bahnhofstrasse Zürich.",Zürich,,Zürich
@@ -3221,6 +3230,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-259-069,1875,259,berufe,69,69,firma,,0,Schneebeli & Cie.,,,,,,,,,,,1,,Tiefenhöfe,6,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Schneebeli & Cie., Tiefenhöfe 6 Zürich.",Zürich,,Zürich
 1875-berufe-259-070,1875,259,berufe,70,70,person,,0,Seemann,,,,Gustav,,,,,,,1,,Bahnhofstrasse,40,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Seemann, Gustav, Bahnhofstrasse 40 Zürich.",Zürich,,Zürich
 1875-berufe-259-071,1875,259,berufe,71,71,firma,,0,Siber & Brennwald,,,,,,,,,,,1,,Thalacker,32,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Siber & Brennwald, Thalacker 32 Zürich.",Zürich,,Zürich
+1875-berufe-259-072,1875,259,berufe,72,72,firma,,0,"Warburg, R. D. & Cie.",,,,,,,,,,,1,,Thalgasse,12,,Seide.,"qwen3.8-27b, Bild 2x",high,,"Warburg, R. D. & Cie., Thalgasse 12 Z.",Zürich,,Zürich
 1875-berufe-259-073,1875,259,berufe,73,73,person,,0,Bloch,,,,S. F,,,,,,,1,,Kuttelgasse,10,,Handel.,"qwen3.8-27b, Bild 2x",high,,"Bloch, S. F., Kuttelgasse 10 Zürich.",Zürich,,Zürich
 1875-berufe-259-074,1875,259,berufe,74,74,person,,0,Eschmann,,,,Joh. Jacob,,,,,,,1,,Augustinerg,20,,Handel.,"qwen3.8-27b, Bild 2x",high,,"Eschmann, Joh. Jacob, Augustinerg. 20 Z.",Zürich,,Zürich
 1875-berufe-259-075,1875,259,berufe,75,75,person,,0,Fierz,,,,Joh. Heinr,,,,,,,1,,U. Plattenstrasse,13,,Handel.,"qwen3.8-27b, Bild 2x",high,,"Fierz, Joh. Heinr., U. Plattenstrasse 13 F.",Zürich,,Fluntern

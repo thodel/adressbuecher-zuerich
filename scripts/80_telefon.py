@@ -5,7 +5,7 @@
 Für jeden Eintrag mit `phone_flag = 1` (☎ bzw. Nummer im Adressbuch) sucht das Skript den passenden
 Eintrag im PTT-Telefonbuch und schreibt ihn nach web/telefon.csv:
 
-1. **nummer** — die im Adressbuch gedruckte Nummer (aus data/qwen/<Band>/entries.csv, Feld `phone`)
+1. **nummer** — die im Adressbuch gedruckte Nummer (aus data/qwen/<Band>/entries.csv, Feld `phone`, oder dem Text in data/gemini)
    steht im Telefonbuch derselben Gemeinde, höchstens 5 Jahre entfernt, und der Familienname passt.
 2. sonst die Verknüpfung von «Vernetzte Schweiz» (links/ptt_ab.csv.gz) mit ihrer Stufe
    **sicher / wahrscheinlich / möglich**; bei mehreren die beste Stufe, dann das nächste Jahr.
@@ -39,6 +39,8 @@ CITY = Path.cwd().name.removeprefix("adressbuecher-")  # baden, bern, …
 CITY_LABEL = CITY.capitalize()  # Gemeinde, wo die CSV keine Spalte municipality haben (Aarau, Basel)
 CSV_DIR = Path("data/csv")
 QWEN = Path("data/qwen")
+GEMINI = Path("data/gemini")  # Zürich 1905, 1906, 1908: die Nummer steht nur im gedruckten Text
+PRINTED_NO = re.compile(r"\bTel(?:eph|ef)?(?:on)?\b[-.:\s]*(?:(?:Nr|No)\b[.:\s]*)?(\d{2,5})\b")
 OUT = Path("web/telefon.csv")
 TIER = {"nummer": 0, "sicher": 1, "wahrscheinlich": 2, "möglich": 3, "name": 4}
 IIIF = "https://iiif.ptt-archiv.ch/iiif/3/{ref}_{img:04d}.jp2/full/max/0/default.jpg"
@@ -81,6 +83,11 @@ def qwen_numbers() -> dict[tuple[str, int, int], str]:
                 num = re.sub(r"\D", "", r.get("phone", ""))
                 if num and num != "1" and re.fullmatch(r"\s*\d[\d\s]*\s*", r.get("phone", "")):
                     out[(d.name, int(r["page"]), int(r["seq"]))] = num
+    for p in sorted(GEMINI.glob("*/entries.csv")):
+        with p.open(encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if m := PRINTED_NO.search(r["text"]):
+                    out[(p.parent.name, int(r["page"]), int(r["seq"]))] = m.group(1)
     return out
 
 

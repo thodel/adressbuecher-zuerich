@@ -25,7 +25,9 @@ ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
   oder ein anderer Lesedurchgang läuft. Nach jedem Band endet der Lauf, damit Bern und die Basler Häuserverzeichnisse dazwischenkommen.
 - **Ausfall:** Ist der GPU-Dienst oder die ZB weg, bleibt der Band offen und wird beim nächsten Lauf fortgesetzt (gelesene Seiten zählen).
 - **Schrift:** An 16 der 22 Bände je eine Seite angesehen (3.12.2026): alle Antiqua.
-- **1912:** Die Berufe-Seiten 818–828 sind am 3.12.2026 nachgelesen (1 486 Einträge); der Band ist bereit zur Übernahme.
+- **1912:** Die Berufe-Seiten 818–828 sind am 3.12.2026 nachgelesen (1 486 Einträge). Zwei Stichproben blieben unter 80 %: der Band ist **abgelehnt**,
+  nicht erneut ziehen. Am ehesten hilft eine Lesung mit Gemini wie bei 1905, 1906 und 1908 (nur auf Tobias' Entscheid, rund 10 $).
+- **1905, 1906 und 1908** sind am 3.12.2026 mit `gemini-3.8-flash` gelesen und übernommen (`scripts/gemini/`, `data/gemini/`).
 - Danach warten noch die Bände von Strom A ab 1921; dafür den cron auf den Wochenlauf ohne `--years` zurückstellen.
 
 ## Ablauf

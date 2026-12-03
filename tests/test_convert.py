@@ -228,6 +228,24 @@ class Regeln2026_11(unittest.TestCase):
                            ("*‡Frick, J., V Zürichbergstr.", (False, True)), ("Hefti, Georg, I ob. Mühleg. 21.", (False, False))):
             self.assertEqual(signs(text), want, text)
 
+    def test_beruf_aus_dem_stand(self):
+        """Am Seitenbild: 1912 S. 99, 322, 369."""
+        from convert import split_status
+        for civil, occ, want in (("geb. Kappeler, Witwe, Part.", "", ("geb. Kappeler, Witwe", "Part.")), ("Part.", "", ("", "Part.")),
+                                 ("Wwe. Part.", "", ("Wwe.", "Part.")), ("geb. Mammani, Wirtin", "", ("geb. Mammani", "Wirtin")),
+                                 ("geb. Frei, a. Wirtin", "", ("geb. Frei", "a. Wirtin")), ("Wwe., Part.", "Näherin", ("Wwe., Part.", "Näherin")),
+                                 ("Wwe., geb. Martin", "", ("Wwe., geb. Martin", "")), ("geb. Parth", "", ("geb. Parth", "")), ("geb. Huber, Wwe.", "", ("geb. Huber, Wwe.", ""))):
+            self.assertEqual(split_status(civil, occ), want, civil)
+
+    def test_lange_firmennamen_bleiben(self):
+        from convert import too_long
+        self.assertFalse(too_long("Schweiz. Medicinal- u. Sanitätsgeschäft Hausmann A.-G.", "Bahnhofstrasse"))
+        self.assertTrue(too_long("Alle Artikel stets auf Lager zu", ""))
+        self.assertFalse(too_long("Huber", ""))
+        # 1945 und 1905: geerbter Firmenname gegen gedruckten
+        self.assertTrue(too_long("A. & Co., Nachf. W. Hirt", "Moussonstr", True, "— Hermann G. (Sattler), Heiz.-Monteur, 7 Moussonstr. 6."))
+        self.assertFalse(too_long("Einsiedler & Tobler vorm. M. Wiedersheim", "Storchengasse", True, "☎— & Tobler vorm. M. Wiedersheim, Leinenwaaren, I Storchengasse 2."))
+
     def test_trennstrich_in_der_strasse(self):
         from convert import clean_street
         for read, printed in (("Limmat-strasse", "Limmatstrasse"), ("Klosbach strasse", "Klosbachstrasse"), ("Bach-tobelstr", "Bachtobelstr"),

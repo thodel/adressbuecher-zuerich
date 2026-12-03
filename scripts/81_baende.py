@@ -25,6 +25,7 @@ import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
+from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -38,11 +39,13 @@ CSV_DIR = Path("data/csv")
 OUT = Path("web/baende.csv")
 
 
+@lru_cache(maxsize=None)  # dieselben Namen kommen millionenfach vor
 def fold(s: str) -> str:
     s = unicodedata.normalize("NFKD", s.replace("ß", "ss")).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z ]", "", s).strip()
 
 
+@lru_cache(maxsize=1 << 21)
 def forename_score(a: str, b: str) -> int | None:
     """Punkte für zwei Vornamen; None = Widerspruch."""
     ta, tb = fold(a).split(), fold(b).split()
@@ -61,6 +64,10 @@ def forename_score(a: str, b: str) -> int | None:
         else:
             return None
     return pts[0]
+
+
+def initial(s: str) -> str:
+    return fold(s)[:1]
 
 
 def load() -> list[dict]:
@@ -101,18 +108,22 @@ def tier(s: int) -> str:
 def main() -> None:
     rows = load()
     vols = sorted({r["volume"] for r in rows})
+    by_initial = defaultdict(list)  # dazu der Anfangsbuchstabe des Vornamens: andere widersprechen sich immer
     index = defaultdict(list)  # (Band, Gemeinde, Name) → Einwohner-Einträge
     for r in rows:
         if r["tab"] in ("einwohner", "gemeinden"):
             index[(r["volume"], r["municipality"], r["k_sur"])].append(r)
+            by_initial[(r["volume"], r["municipality"], r["k_sur"], initial(r["forename"]))].append(r)
     out, stats = [], Counter()
     for a in rows:
+        ini = initial(a["forename"])
         for v in vols:
             if v == a["volume"] or not a["k_sur"]:
                 continue
             cands = []
             pool = index.get((v, a["municipality"], a["k_sur"]), [])
-            for b in pool:
+            key = (v, a["municipality"], a["k_sur"])
+            for b in (by_initial.get((*key, ini), []) + by_initial.get((*key, ""), []) if ini else pool):
                 sc = score(a, b)
                 if not sc:
                     continue

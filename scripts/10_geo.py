@@ -103,7 +103,7 @@ def norm_street(s: str) -> str:
     return s[:1].upper() + s[1:]
 
 
-KREIS_VOLS = {"1900", "1901", "1902", "1903", "1904", "1907", "1909", "1910", "1911", "1913", "1914", "1915", "1916", "1917", "1918", "1919", "1920", "1922", "1925", "1930", "1935", "1940", "1945"}  # Bände mit Stadtkreis vor der Strasse
+KREIS_VOLS = {"1900", "1901", "1902", "1903", "1904", "1905", "1906", "1907", "1908", "1909", "1910", "1911", "1913", "1914", "1915", "1916", "1917", "1918", "1919", "1920", "1922", "1925", "1930", "1935", "1940", "1945"}  # Bände mit Stadtkreis vor der Strasse
 
 def area(r: dict) -> str:
     """Gebiet des Eintrags aus Band und gedrucktem Text (siehe oben); leer, wenn nichts dasteht."""
@@ -124,7 +124,7 @@ def area(r: dict) -> str:
         i = t.find(st[:6])
         kr = r"[IV]{1,3}|1[01]|[1-9]" if int(v) >= 1934 else r"[IV]{1,3}|[1-8]"  # ab 1934 Kreise 1–11
         m = re.search(rf"(?:^|[\s,])({kr})\s*$", t[:i]) if i > 0 else None
-        if m and (v in ("1900", "1901", "1902", "1903", "1904", "1907", "1909", "1910", "1911", "1913")) == (not m.group(1).isdigit()):
+        if m and (v in ("1900", "1901", "1902", "1903", "1904", "1905", "1906", "1907", "1908", "1909", "1910", "1911", "1913")) == (not m.group(1).isdigit()):
             return "Kreis " + m.group(1)
     return ""
 

@@ -34,6 +34,9 @@ AUTH_FIELDS = [
     "tier", "hls_origins", "hls_head", "hls_check",
 ]
 METHOD = "qwen3.8-27b, Bild 2x"
+# Mit Gemini gelesen, weil die qwen-Lesung unter 80 % blieb (scripts/gemini/): Text und Felder von Gemini, Zeichen vor dem Namen von qwen
+GEMINI = ROOT / "data" / "gemini"
+METHOD_GEMINI = "gemini-3.8-flash; Zeichen: qwen3.8-27b"
 
 # ── Aufbau der Bände ─────────────────────────────────────────────────────
 # Seite = Seite im PDF bzw. Bildnummer der Lesung. Geprüft an den ersten und letzten Einträgen.
@@ -56,7 +59,7 @@ OLD = {"Z": "Zürich", "Zürich": "Zürich", "A": "Aussersihl", "Aussersihl": "A
        "O": "Oberstrass", "Oberstr": "Oberstrass", "Oberstrass": "Oberstrass", "R": "Riesbach", "Riesb": "Riesbach",
        "Riesbach": "Riesbach", "U": "Unterstrass", "Unterstr": "Unterstrass", "Unterstrass": "Unterstrass",
        "W": "Wiedikon", "Wiedikon": "Wiedikon"}
-KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
+KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
 # Kreis vor der Strasse, je nach Band (für clean_street): bis 1930 wie bisher, ab 1935 auch 9–11
@@ -89,7 +92,11 @@ SECTIONS = {
     "1904": [("einwohner", 33, 469), ("berufe", 479, 605)],
     # S. 37 = Spaltenseite 1; S. 526 (490) endet mit «Zwipf», darunter Inserat; S. 527 Inserat;
     # Berufe ab S. 535 (Spaltenseite 3), S. 680 = Spaltenseite 148 (Zuckerwarenfabrik), ab S. 681 Inserate
+    # 1905, 1906, 1908: Grenzen am Bild geprüft 03.12.2026; 1908 folgt nach S. 698 (Spaltenseite 152) Inserate und das Häuserverzeichnis
+    "1905": [("einwohner", 35, 493), ("berufe", 503, 636)],
+    "1906": [("einwohner", 35, 492), ("berufe", 501, 640)],
     "1907": [("einwohner", 37, 526), ("berufe", 535, 680)],
+    "1908": [("einwohner", 37, 540), ("berufe", 549, 698)],
     # S. 37 = Spaltenseite 1; S. 562 (526) endet mit «Zylberscher-Bähler», darunter Inserat; Berufe ab S. 573
     # (Spaltenseite 3), S. 726 = Spaltenseite 156 (Zuschneide-Schulen), darunter Inserat
     "1909": [("einwohner", 37, 562), ("berufe", 573, 726)],
@@ -168,6 +175,26 @@ LEAD = re.compile(r"^[\s*†§☎„\"'«»(]+")
 # «Bankrat, siehe III. Teil.», «Bechtold, siehe Bächtold.»: Verweis ohne eigene Adresse.
 SEE = re.compile(r"\bsiehe\b", re.I)
 SAME = re.compile(r"^(?:m\. ?a\.?|même adresse|dito|ditto|do\.?|id\.?|ebenda|ebd\.?)$", re.I)
+
+
+# «Maria, Wwe., Part., V Hochstrasse 26.»: das Modell zog «Part.» und kurze Berufe («Wirtin») in den Stand
+STATUS_OCC = re.compile(r"(?:^|[\s,]+)(Part\b\.?|Privat\b\.?|(?<=, )(?:(?:a\.|alt) )?(?!Vorgängerin)[A-ZÄÖÜ][a-zäöü]{3,}in)$")
+
+
+def split_status(civil: str, occupation: str) -> tuple[str, str]:
+    """(Stand, Beruf); nur, wenn der Beruf leer ist. «geb. Kappeler, Witwe, Part.» → («geb. Kappeler, Witwe», «Part.»)."""
+    m = None if occupation.strip() else STATUS_OCC.search(civil.strip())
+    return (civil.strip()[:m.start()].rstrip(" ,"), m.group(1)) if m else (civil, occupation)
+
+
+def too_long(surname: str, street: str, dash: bool = False, text: str = "") -> bool:
+    """Mehr als vier Wörter sind eine Firma oder Anstalt («Schweiz. Medicinal- u. Sanitätsgeschäft Hausmann A.-G.»), wenn eine Strasse
+    dasteht; sonst ein Satz, kein Eintrag. Bis 3.12.2026 fielen alle weg, je Band 300–900. Bei «— Hermann G. (Sattler)» unter einer Firma
+    ist der lange Name der geerbte und falsch: er zählt nur, wenn sein Ende in der Zeile steht («— & Tobler vorm. M. Wiedersheim»)."""
+    n = len(surname.split())
+    if n > 4 and dash and " ".join(surname.split()[-2:]) not in text:
+        return True
+    return n > 14 or n > 4 and not street.strip()
 
 
 def section_of(volume: str, page: int) -> str:
@@ -272,7 +299,8 @@ def municipality(r: dict) -> str:
 
 
 def convert(volume: str) -> tuple[list[dict], Counter]:
-    rows = list(csv.DictReader(open(QWEN / volume / "entries.csv", encoding="utf-8")))
+    gemini = (GEMINI / volume / "entries.csv").exists()
+    rows = list(csv.DictReader(open((GEMINI if gemini else QWEN) / volume / "entries.csv", encoding="utf-8")))
     pages = Counter(int(r["page"]) for r in rows)
     footer: dict[int, int] = {}
     for r in rows:
@@ -338,7 +366,7 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
                 surname += fm.group(1)
                 stats["Firma ergänzt"] += 1
         prev_surname = surname or prev_surname
-        if not surname or len(surname.split()) > 4:
+        if not surname or too_long(surname, r["street"], r["dash_prefix"] == "1", r["text"]):
             stats["ohne Familienname"] += 1
             continue
         street, number = clean_street(r["street"], r["building_no"], kreis=int(volume) >= 1893,
@@ -365,7 +393,10 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
                     flags.append("gewerbeverband")
                     stats["Gewerbe-Verband"] += 1
                 phone = zigzag or bool(PHONE_NO.search(r["text"]))
-        firm = bool(FIRM.search(f"{surname} {r['forename']} {r['text'][:60]}")) and not WIDOW.search(r["text"])
+        civil, occupation = split_status(civil, r["occupation"])
+        stats["Beruf aus dem Stand"] += occupation != r["occupation"]
+        firm = len(surname.split()) > 4 or \
+            bool(FIRM.search(f"{surname} {r['forename']} {r['text'][:60]}")) and not WIDOW.search(r["text"])
         out.append({
             "entry_id": f"{volume}-{sec}-{page:03d}-{seq:03d}", "volume": volume, "page": page,
             "section": sec, "line_from": seq, "line_to": seq,
@@ -374,10 +405,10 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
             "surname_inherited": "1" if r["dash_prefix"] == "1" and DASH.match(r["text"]) else "",
             "alliance_name": alliance, "maiden_name": "", "forename": forename.strip(" .,"),
             "title": r["title"], "civil_status": civil, "relation": "",
-            "occupation_raw": OCC_HYPHEN.sub("", r["occupation"]), "origin_raw": origin, "origin_canton": "",
+            "occupation_raw": OCC_HYPHEN.sub("", occupation), "origin_raw": origin, "origin_canton": "",
             "address_seq": "1", "address_role": "", "street_raw": street, "building_no": number,
             "phone_flag": "1" if phone else "", "heading": r["heading"],
-            "parse_method": METHOD,
+            "parse_method": METHOD_GEMINI if gemini else METHOD,
             "parse_confidence": "medium" if {"street_rare", "hyphen", "unreadable", "surname_split"} & set(flags)
             else "high",
             "residual": "", "text": r["text"], "municipality": municipality(r), "qa_flags": ";".join(flags),

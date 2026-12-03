@@ -1,0 +1,31 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+zuerich-1908-20261203,1,1908-berufe-664-157,Nüssle,Ed,,Schanzengrb,11,Kreis II,,664,1,
+zuerich-1908-20261203,2,1908-berufe-619-042,Hug,W,,Sihlfeldstr,123,Kreis III,,619,1,
+zuerich-1908-20261203,3,1908-einwohner-137-019,Fackler,Steph,Mechaniker,Moränenstrasse,7,Kreis II,,137,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1908-20261203,4,1908-einwohner-313-068,Meier,Aug,Schustermeister,Engelstrasse,61,Kreis III,,313,1,
+zuerich-1908-20261203,5,1908-einwohner-190-014,Haab,Jul,Maschinenmeister,Hornbachstrasse,29,Kreis V,,190,1,
+zuerich-1908-20261203,6,1908-einwohner-515-068,Widmer,Jak,Gärtner,Badergasse,6,Kreis I,,515,1,
+zuerich-1908-20261203,7,1908-einwohner-205-106,Hegi,Theod,,Manessestrasse,190,Kreis III,1,205,1,
+zuerich-1908-20261203,8,1908-einwohner-509-035,Weiss,Rud,Tramkondukteur,Leonhardstrasse,15,Kreis IV,,509,1,
+zuerich-1908-20261203,9,1908-berufe-625-069,"Schnetzer, Gebr.",,,Plattenstr,26,Kreis V,1,625,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1908-20261203,10,1908-einwohner-496-046,von Walewsky,Peter,Part.,Mutschellenstrasse,10,Kreis II,,496,1,
+zuerich-1908-20261203,11,1908-einwohner-417-079,Schmidt,Eug. J,Zuschneider,Weststr,86,Kreis III,,417,1,
+zuerich-1908-20261203,12,1908-einwohner-192-051,Häfeli,Sophie,Part.,Feldstr,61,Kreis III,,192,1,
+zuerich-1908-20261203,13,1908-berufe-672-048,"Lincke, Gebr.",,"Fabrik im Industriequartier. Eigene, bewährte, patentierte Konstruktions-Anlagen in allen grösseren Städten der Schweiz ausgeführt.",Seilergrb,57/59,Kreis I,,672,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1908-20261203,14,1908-einwohner-079-026,Bodmer,Joh. Georg,Spengler,Seestrasse,356,Kreis II,,79,1,
+zuerich-1908-20261203,15,1908-einwohner-498-096,Wäspi,J. Daniel,Wirt,Schützengasse,32,Kreis I,,498,1,
+zuerich-1908-20261203,16,1908-einwohner-088-100,Brandenberger,Elis,Part.,Kurvenstrasse,10,Kreis IV,,88,1,
+zuerich-1908-20261203,17,1908-berufe-581-030,Rumpelhard,Karl,,Idastr,48,Kreis III,,581,1,
+zuerich-1908-20261203,18,1908-einwohner-069-097,Beyeler,Friedr,Fahrknecht,Eichstrasse,12,Kreis III,,69,1,
+zuerich-1908-20261203,19,1908-berufe-595-136,Nussbaumer,K,,Sprensenbühlstr,18,Kreis V,,595,1,
+zuerich-1908-20261203,20,1908-einwohner-428-014,Schultheiss,Joh. Georg,Schneider,Eigenstr,26,Kreis V,,428,1,
+zuerich-1908-20261203,21,1908-einwohner-193-105,Hager,Joh. Karl,Milchhändler,Hegibachstrasse,79,Kreis V,,193,1,
+zuerich-1908-20261203,22,1908-einwohner-466-048,Stünzi,Rud,mechanische Werkstätte,Mittelstrasse,11,Kreis V,,466,1,
+zuerich-1908-20261203,23,1908-einwohner-125-096,Egg,Friedr,Schlosser,Zwinglistrasse,21,Kreis III,,125,1,
+zuerich-1908-20261203,24,1908-berufe-580-077,Schulz & Frei,,,Freierg,22,Kreis I,1,580,0,"«Freierg» für «Preierg»; Telefon gesetzt, im Druck stehen zwei Sterne"
+zuerich-1908-20261203,25,1908-einwohner-519-014,Wild,Heinr,Staatsförster,Zürichbergstr,197,Kreis V,,519,1,
+zuerich-1908-20261203,26,1908-einwohner-443-085,Sonntag,Emil,Mechaniker,Bäckerstrasse,41,Kreis III,,443,1,
+zuerich-1908-20261203,27,1908-einwohner-334-093,Müller,Adeline,Part.,Freiestrasse,6,Kreis V,1,334,1,
+zuerich-1908-20261203,28,1908-einwohner-424-113,Schoop,Pauline,Part.,Steinwiesstrasse,18,Kreis V,,424,1,
+zuerich-1908-20261203,29,1908-berufe-662-131,Schmid,Ferd,,Sihlhölzlistr,7,Kreis I,,662,1,
+zuerich-1908-20261203,30,1908-einwohner-294-031,Leuthold,Heinr,a. Holzhdlr.,Weinbergstr,113,Kreis IV,,294,1,

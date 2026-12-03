@@ -1,0 +1,31 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+zuerich-1906-20261203,1,1906-einwohner-200-015,Hirzel,Gottl. Aug,Part.,Sonneggstr,73,Kreis IV,,200,1,
+zuerich-1906-20261203,2,1906-berufe-595-091,"Bucher, J. J. u. Gömöry, Dr. N.",,,Löwenstr,66,Kreis I,1,595,1,
+zuerich-1906-20261203,3,1906-einwohner-209-047,Huber,Emilie,Part.,Feldeggstrasse,19,Kreis V,,209,1,
+zuerich-1906-20261203,4,1906-einwohner-161-094,Grämiger,Jos. Kil,Buchbinder,Rigistrasse,13,Kreis IV,,161,1,
+zuerich-1906-20261203,5,1906-berufe-609-025,Pruppacher,Fritz,,Münsterhof,11,Kreis I,1,609,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1906-20261203,6,1906-einwohner-254-104,Kündig,Jak,Schuppenarb.,Quellenstrasse,18,Kreis III,,254,1,
+zuerich-1906-20261203,7,1906-einwohner-081-092,Brandenburger,S,Damen- u. Mädchen-Konfektion,Schützengasse,31,Kreis I,,81,1,
+zuerich-1906-20261203,8,1906-einwohner-441-056,Uttinger,Heinr,Stereotypeur,Schlossergasse,1,Kreis I,,441,1,
+zuerich-1906-20261203,9,1906-einwohner-109-021,Dilthey,Walter,Privatdozent,Zürichbergstrasse,15,Kreis V,,109,1,
+zuerich-1906-20261203,10,1906-einwohner-170-030,Günther,Jak. Friedr,Wagner,Stationsstrasse,36,Kreis III,,170,1,
+zuerich-1906-20261203,11,1906-berufe-505-018,Weilenmann,Herm,,Mühlebachstrasse,14,Kreis V,,505,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1906-20261203,12,1906-einwohner-368-079,Schenk,Anna,Part.,Hallenstrasse,15,Kreis V,,368,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1906-20261203,13,1906-einwohner-345-050,Rickenbach,Jak,Schuppenarbeiter,Burgstrasse,4,Kreis IV,,345,1,
+zuerich-1906-20261203,14,1906-einwohner-213-001,Hübscher,Alfred,Kaufmann,Höschgasse,40,Kreis V,,213,1,
+zuerich-1906-20261203,15,1906-berufe-588-003,Gehrig,Al,Artikel eigen. Erfindung Export.,Seefeldstr,123 (Post),Kreis V,,588,0,«(Post)» steht in der Hausnummer («123 (Post)»)
+zuerich-1906-20261203,16,1906-berufe-611-066,Pfenninger,Kasp,,Kratzg,3,Kreis II,,611,1,
+zuerich-1906-20261203,17,1906-berufe-555-050,Tesoireri,L,,Langstr,83,Kreis III,,555,0,«Tesoireri» für «Tesorieri»
+zuerich-1906-20261203,18,1906-berufe-517-003,Bosshard,S,,Stüssihofstatt,12,Kreis I,,517,1,
+zuerich-1906-20261203,19,1906-einwohner-411-067,Stammler,Peter Jos,Handlanger,Seestrasse,392,Kreis II,,411,1,
+zuerich-1906-20261203,20,1906-einwohner-283-077,Mätzler,Joh. Adam,Schreiner,Limmatstr,273,Kreis III,,283,1,
+zuerich-1906-20261203,21,1906-einwohner-350-067,Roose,Heinr,Bankangestellter,Selnaustrasse,44,Kreis I,,350,1,
+zuerich-1906-20261203,22,1906-einwohner-205-071,Honegger,Osk,Oberrichter,Gerechtigkeitsgasse,25,Kreis I,1,205,1,
+zuerich-1906-20261203,23,1906-berufe-548-007,Fritsch,Albr,,Kuttelg,8,Kreis I,,548,1,
+zuerich-1906-20261203,24,1906-berufe-555-020,Schleich,Heinr,,Merkurstr,51,Kreis V,,555,1,
+zuerich-1906-20261203,25,1906-einwohner-231-091,Kehrer,Jul,Handelsmann,Militärstrasse,92 i,Kreis III,,231,0,das Stockwerk «I.» steht in der Hausnummer («92 i»)
+zuerich-1906-20261203,26,1906-berufe-534-034,Diener & Cie.,Alf,,Mythenstr,29,Kreis II,1,534,1,
+zuerich-1906-20261203,27,1906-einwohner-098-028,Camenzind,Gottl,Magaziner,Gasometerstrasse,27,Kreis III,,98,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1906-20261203,28,1906-berufe-512-040,"Eser & Cie., K.",,,Sandstr,8,Kreis III,1,512,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1906-20261203,29,1906-berufe-567-062,Horn,J,,St. Jakobstr,6,Kreis III,1,567,1,
+zuerich-1906-20261203,30,1906-einwohner-220-008,Jenni,Heinr. Arn,Zeichner,Pflanzschulstrasse,83,Kreis III,,220,1,

@@ -1,0 +1,31 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+zuerich-1905-20261203,1,1905-einwohner-331-029,Pfeiffer,Friedr,Commis,Asylstrasse,92,Kreis V,,331,1,
+zuerich-1905-20261203,2,1905-berufe-554-033,Borucki,St,,Münsterg,13,Kreis I,,554,1,
+zuerich-1905-20261203,3,1905-einwohner-057-086,Baur,Hans,Architekt,Mühlebachstrasse,173,Kreis V,1,57,1,
+zuerich-1905-20261203,4,1905-einwohner-279-053,Mariel,Alfons,Spenglermstr.,Zweierstr,129,Kreis III,1,279,1,
+zuerich-1905-20261203,5,1905-einwohner-053-078,Baumann,Alb,Gastwirt z. Wildenmann,Freiestr,219,Kreis V,1,53,1,
+zuerich-1905-20261203,6,1905-berufe-633-060,Schmid,Joh,,Uetlibergstr,30,Kreis III,,633,1,
+zuerich-1905-20261203,7,1905-einwohner-465-001,Weiss,Lydia,Kinderlehrerin,Trittligasse,7,Kreis I,,465,1,
+zuerich-1905-20261203,8,1905-berufe-511-083,Schmidt,Frdr,,Zweierstr,174,Kreis III,,511,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1905-20261203,9,1905-einwohner-438-090,Trümpler,Karl,Tramkondukteur,Hildastr,5,Kreis III,,438,1,
+zuerich-1905-20261203,10,1905-einwohner-107-021,Dielmann,Joh. Eug,Hoteldirektor,Stockerstr,12,Kreis II,,107,1,
+zuerich-1905-20261203,11,1905-einwohner-052-023,Bärtl,Franz,Verwertung eigener Erfindungen und Patente,Ottikerstrasse,3,Kreis IV,1,52,1,"gedruckt «Bærtl» (Ligatur), gelesen «Bærtl» bzw. «Baertl»; kein Fehler"
+zuerich-1905-20261203,12,1905-berufe-571-115,Confectionär A.-G.,,,Münsterg,30,Kreis I,1,571,1,
+zuerich-1905-20261203,13,1905-einwohner-037-067,"Aktiengesellschaft Baumann, Wetter & Co.",,"Plantagengeschäft, Handel in Kaffee etc.",Lintheschergasse,8,Kreis I,,37,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1905-20261203,14,1905-einwohner-114-039,Eberhard,Pauline,Schneiderin,Signaustrasse,11,Kreis V,,114,1,
+zuerich-1905-20261203,15,1905-einwohner-176-003,Hadorn,Hans,Schlosser,Weststr,172,Kreis III,,176,1,
+zuerich-1905-20261203,16,1905-berufe-632-101,Nadler,Aug,,Lagerstr,121,Kreis III,,632,1,
+zuerich-1905-20261203,17,1905-einwohner-402-081,Simon,Frieda,Knabenschneiderin,Körnerstrasse,12,Kreis III,,402,1,
+zuerich-1905-20261203,18,1905-berufe-624-021,Schwyzer,Ed,,Limmatquai,44,Kreis I,,624,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1905-20261203,19,1905-berufe-529-020,Wiegner & Maier,,,Sihlstr,2,Kreis I,1,529,,"Eintrag lag ausserhalb des Bildausschnitts, nicht beurteilt"
+zuerich-1905-20261203,20,1905-einwohner-087-017,Brunner,Alfr,Commis,Gotthardstrasse,64,Kreis II,,87,1,
+zuerich-1905-20261203,21,1905-einwohner-144-080,Fuchs,Christ,Schuhmacher,Hirschengraben,7,Kreis I,,144,1,
+zuerich-1905-20261203,22,1905-einwohner-192-096,Herzog,Alberte,Lingère,Kirchgasse,32,Kreis I,,192,1,
+zuerich-1905-20261203,23,1905-berufe-532-048,Eschmann,Joh,,Sonnenquai,12,Kreis I,,532,1,
+zuerich-1905-20261203,24,1905-einwohner-168-027,Guggenbühl,Berta Joh,Telephonistin,Hallwylstr,24,Kreis III,,168,1,
+zuerich-1905-20261203,25,1905-einwohner-478-015,Wiskemann,Armin,galvanische Anstalt,Seefeldstrasse,88,Kreis V,1,478,1,
+zuerich-1905-20261203,26,1905-einwohner-329-079,Peter,Mathias,Schuhmacher,Rüdenplatz,8,Kreis I,,329,1,
+zuerich-1905-20261203,27,1905-einwohner-345-089,Riedel,Max Jos,Part.,Arterstrasse,26,Kreis V,,345,1,
+zuerich-1905-20261203,28,1905-einwohner-473-107,Wild,Anna,Seidenarbeiterin,Säntisstrasse,20,Kreis V,,473,1,
+zuerich-1905-20261203,29,1905-einwohner-428-018,Suter,Alb,Ausläufer,Riedtstrasse,59,Kreis V,,428,1,
+zuerich-1905-20261203,30,1905-einwohner-234-065,Kempf,Maria,Schneiderin,Münsterhof,5,Kreis I,,234,1,
