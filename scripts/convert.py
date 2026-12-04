@@ -59,7 +59,7 @@ OLD = {"Z": "Zürich", "Zürich": "Zürich", "A": "Aussersihl", "Aussersihl": "A
        "O": "Oberstrass", "Oberstr": "Oberstrass", "Oberstrass": "Oberstrass", "R": "Riesbach", "Riesb": "Riesbach",
        "Riesbach": "Riesbach", "U": "Unterstrass", "Unterstr": "Unterstrass", "Unterstrass": "Unterstrass",
        "W": "Wiedikon", "Wiedikon": "Wiedikon"}
-KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
+KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
 # Kreis vor der Strasse, je nach Band (für clean_street): bis 1930 wie bisher, ab 1935 auch 9–11
@@ -104,6 +104,7 @@ SECTIONS = {
     # (Spaltenseite 3), S. 773 = Spaltenseite 163 (Zuschneide-Schulen), darunter Inserat
     "1910": [("einwohner", 37, 602), ("berufe", 613, 773)],
     "1911": [("einwohner", 37, 625), ("berufe", 637, 808)],
+    "1912": [("einwohner", 33, 638), ("berufe", 649, 828)],
     "1913": [("einwohner", 33, 640), ("berufe", 649, 832)],
     "1914": [("einwohner", 33, 652), ("berufe", 661, 854)],
     "1915": [("einwohner", 33, 674), ("berufe", 687, 908)],
@@ -115,8 +116,8 @@ SECTIONS = {
     "1920": [("einwohner", 31, 716), ("berufe", 717, 953)],
     "1922": [("einwohner", 23, 726), ("berufe", 727, 956)],
     "1925": [("einwohner", 33, 910), ("berufe", 911, 1132)],
-    "1930": [("einwohner", 42, 1072), ("berufe", 1073, 1308)],
-    "1935": [("einwohner", 35, 1190), ("berufe", 1191, 1444)],  # S. 34: Inserat «La Suisse»
+    "1930": [("einwohner", 42, 1072), ("berufe", 1073, 1303)],  # S. 1304–1306: Inserate und Titel, ab S. 1307 das Häuserverzeichnis
+    "1935": [("einwohner", 35, 1190), ("berufe", 1191, 1439)],  # S. 34: Inserat «La Suisse»; ab S. 1440 Inserate, Titel, Häuserverzeichnis
     # S. 28: Inserat «La Suisse», S. 29: Erläuterungen; S. 1314–1318: Inserate und Titel des Branchenregisters;
     # ab S. 1535 das Häuserverzeichnis (III. Abteilung)
     "1940": [("einwohner", 30, 1313), ("berufe", 1319, 1532)],
@@ -301,6 +302,13 @@ def municipality(r: dict) -> str:
 def convert(volume: str) -> tuple[list[dict], Counter]:
     gemini = (GEMINI / volume / "entries.csv").exists()
     rows = list(csv.DictReader(open((GEMINI if gemini else QWEN) / volume / "entries.csv", encoding="utf-8")))
+    filled: set[str] = set()  # einzelne Seiten, deren qwen-Lesung ohne Schlusszeile endete
+    if (GEMINI / "luecken" / f"{volume}.csv").exists():
+        extra = list(csv.DictReader(open(GEMINI / "luecken" / f"{volume}.csv", encoding="utf-8")))
+        filled = {r["page"] for r in extra}
+        if filled & {r["page"] for r in rows}:
+            raise SystemExit(f"{volume}: Seiten doppelt, in data/qwen und data/gemini/luecken")
+        rows = sorted(rows + extra, key=lambda r: int(r["page"]))  # stabil: die Reihenfolge innerhalb der Seite bleibt
     pages = Counter(int(r["page"]) for r in rows)
     footer: dict[int, int] = {}
     for r in rows:
@@ -408,7 +416,7 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
             "occupation_raw": OCC_HYPHEN.sub("", occupation), "origin_raw": origin, "origin_canton": "",
             "address_seq": "1", "address_role": "", "street_raw": street, "building_no": number,
             "phone_flag": "1" if phone else "", "heading": r["heading"],
-            "parse_method": METHOD_GEMINI if gemini else METHOD,
+            "parse_method": METHOD_GEMINI if gemini or r["page"] in filled else METHOD,
             "parse_confidence": "medium" if {"street_rare", "hyphen", "unreadable", "surname_split"} & set(flags)
             else "high",
             "residual": "", "text": r["text"], "municipality": municipality(r), "qa_flags": ";".join(flags),

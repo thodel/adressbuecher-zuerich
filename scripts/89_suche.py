@@ -52,7 +52,7 @@ CITY = {
     "korr": "korrektur/?tab={part}&vol={vol}&q={id}",
     "nav": [["karte.html", "Karte: Einträge nach Strasse und Gemeinde"]],
     "note": "Quelle: Adressbücher der Stadt Zürich (Zentralbibliothek Zürich). Gelesen mit qwen3.8-27b (Universität Bern), "
-            "1905, 1906 und 1908 mit Gemini 3.8 Flash. "
+            "1905, 1906, 1908, 1912 und 273 einzelne Seiten mit Gemini 3.8 Flash. "
             "«Gebiet»: 1859 Grosse/Kleine Stadt, 1867–1885 die alte Gemeinde, 1900–1945 der Stadtkreis.",
     "page_note": "Seitenbilder von der Zentralbibliothek Zürich (Zurich Open Platform, CC0), über IIIF direkt von der ZB "
                  "geladen; «Seite» ist die Seite im PDF der ZB.",

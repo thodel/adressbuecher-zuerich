@@ -1,0 +1,31 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+zuerich-1912-20261204,1,1912-berufe-764-040,Ernst,F,Ingen.,Weststr,52,Kreis III,1,764,1,"Telefon fehlte in der ersten Fassung, mit der neuen Zeichenregel gesetzt"
+zuerich-1912-20261204,2,1912-berufe-739-054,Eberth & Thoma,,,Werdmühlepl,2,Kreis I,1,739,1,
+zuerich-1912-20261204,3,1912-berufe-776-063,Wyler,Albert,Spezereihdlg.,Militärstrasse,22,,,776,1,
+zuerich-1912-20261204,4,1912-berufe-686-119,Jauss,D,,Brandschenkestr,29,Kreis I,,686,1,
+zuerich-1912-20261204,5,1912-berufe-780-026,Lanicca,Rudolf,,Wyssg,9,Kreis III,,780,1,
+zuerich-1912-20261204,6,1912-einwohner-374-009,Meier,Luise,Ladentochter,Hinterbergstrasse,55,Kreis V,,374,1,
+zuerich-1912-20261204,7,1912-einwohner-236-071,Hauser,Maria,Part.,Wilfriedstrasse,5,Kreis V,,236,1,
+zuerich-1912-20261204,8,1912-einwohner-532-016,Spring,Karl,Maler,Zeunerstrasse,7,Kreis IV,,532,1,
+zuerich-1912-20261204,9,1912-einwohner-037-018,Aktien-Buchdruckerei Zürich,,,Gaugerstrasse,,Kreis IV,1,37,1,
+zuerich-1912-20261204,10,1912-einwohner-538-043,Stauffer,Anna,Glätterin,Gärtnerweg,7,Kreis IV,,538,1,
+zuerich-1912-20261204,11,1912-einwohner-302-101,Keuser,Jul. August,Laboratoriumsgehülfe,Weststrasse,47,Kreis IV,,302,1,
+zuerich-1912-20261204,12,1912-berufe-763-025,Abel,Ed,Mercatorium,Bahnhofstrasse,51,,1,763,1,"Telefon fehlte in der ersten Fassung, mit der neuen Zeichenregel gesetzt"
+zuerich-1912-20261204,13,1912-einwohner-378-094,Meier,Joh,Postcommis,Othmarstrasse,20,Kreis V,,378,1,
+zuerich-1912-20261204,14,1912-einwohner-531-009,Spörri,Heinr,Lithograph,Birmensdorferstr,261,Kreis III,,531,1,
+zuerich-1912-20261204,15,1912-einwohner-082-037,Blickle,Rosina,Geschäftsführerin,Weinbergstrasse,147,Kreis IV,,82,1,
+zuerich-1912-20261204,16,1912-einwohner-071-025,Berner,Joh,Matrose,Bruchstrasse,27,Kreis II,,71,1,
+zuerich-1912-20261204,17,1912-berufe-772-044,Camp,Georg,,Bahnhofstr,63,Kreis I,1,772,0,"Stern ohne v ist ein anderer Berufsverband, qa_flags nennt den Gewerbe-Verband"
+zuerich-1912-20261204,18,1912-einwohner-237-073,Hausheer,Marie Luise,Arbeitslehrerin,Goldbrunnenstrasse,85,Kreis III,,237,1,
+zuerich-1912-20261204,19,1912-berufe-665-077,Schenkel,Emil,,Albisriederstrasse,25,Kreis III,1,665,0,Gewerbe-Verband (Stern mit v) fehlt
+zuerich-1912-20261204,20,1912-berufe-803-025,Fritsch & Cie.,,,Bahnhofstr,63,Kreis I,,803,1,
+zuerich-1912-20261204,21,1912-einwohner-089-110,Bommeli,Konr,Schreiner,Schaffhauserstrasse,129,Kreis IV,,89,1,
+zuerich-1912-20261204,22,1912-einwohner-060-003,Baumann,Emmy,Part.,Bolleystrasse,54,Kreis V,,60,1,
+zuerich-1912-20261204,23,1912-einwohner-491-035,Schmid,Ros,,Erlachstrasse,3,Kreis III,,491,1,
+zuerich-1912-20261204,24,1912-einwohner-264-006,Hotz,H,,Wyssgasse,6,Kreis III,1,264,1,
+zuerich-1912-20261204,25,1912-einwohner-190-071,Gehrig,Jak,Küfer,Hohlstrasse,27,Kreis III,,190,1,
+zuerich-1912-20261204,26,1912-einwohner-262-103,Hornstein,Joh,Hufschmied,Hildastrasse,39,Kreis III,,262,1,
+zuerich-1912-20261204,27,1912-einwohner-053-086,Balsiger,Hermann,,Voltastrasse,29,Kreis V,1,53,1,
+zuerich-1912-20261204,28,1912-einwohner-397-090,Müller,Hans,Architekt,Dolderstrasse,32,Kreis V,1,397,1,
+zuerich-1912-20261204,29,1912-einwohner-305-094,Kissling,Anna,Hebamme,Mühleg,7,Kreis I,,305,1,
+zuerich-1912-20261204,30,1912-einwohner-070-063,van Berkel's Patent A.-G.,,Aufschnittschneidemaschinen,Stampfenbachstrasse,42,Kreis IV,,70,1,

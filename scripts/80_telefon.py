@@ -39,8 +39,8 @@ CITY = Path.cwd().name.removeprefix("adressbuecher-")  # baden, bern, …
 CITY_LABEL = CITY.capitalize()  # Gemeinde, wo die CSV keine Spalte municipality haben (Aarau, Basel)
 CSV_DIR = Path("data/csv")
 QWEN = Path("data/qwen")
-GEMINI = Path("data/gemini")  # Zürich 1905, 1906, 1908: die Nummer steht nur im gedruckten Text
-PRINTED_NO = re.compile(r"\bTel(?:eph|ef)?(?:on)?\b[-.:\s]*(?:(?:Nr|No)\b[.:\s]*)?(\d{2,5})\b")
+GEMINI = Path("data/gemini")  # mit Gemini gelesene Bände und Seiten: die Nummer steht nur im gedruckten Text
+PRINTED_NO = re.compile(r"\bTel(?:eph|ef)?(?:on)?\b[-.:\s]*(?:(?:Nr|No)\b[.:\s]*)?(\d{2,5})\b(?![. ]?\d)")  # «Tel. 25.101» (ab 1930) ist nicht 25
 OUT = Path("web/telefon.csv")
 TIER = {"nummer": 0, "sicher": 1, "wahrscheinlich": 2, "möglich": 3, "name": 4}
 IIIF = "https://iiif.ptt-archiv.ch/iiif/3/{ref}_{img:04d}.jp2/full/max/0/default.jpg"
@@ -83,11 +83,12 @@ def qwen_numbers() -> dict[tuple[str, int, int], str]:
                 num = re.sub(r"\D", "", r.get("phone", ""))
                 if num and num != "1" and re.fullmatch(r"\s*\d[\d\s]*\s*", r.get("phone", "")):
                     out[(d.name, int(r["page"]), int(r["seq"]))] = num
-    for p in sorted(GEMINI.glob("*/entries.csv")):
+    for p in (*sorted(GEMINI.glob("*/entries.csv")), *sorted(GEMINI.glob("luecken/*.csv"))):
+        volume = p.parent.name if p.stem == "entries" else p.stem
         with p.open(encoding="utf-8") as fh:
             for r in csv.DictReader(fh):
                 if m := PRINTED_NO.search(r["text"]):
-                    out[(p.parent.name, int(r["page"]), int(r["seq"]))] = m.group(1)
+                    out[(volume, int(r["page"]), int(r["seq"]))] = m.group(1)
     return out
 
 

@@ -1,9 +1,11 @@
-"""Zürich 1905, 1906, 1908 mit gemini-3.8-flash im Stapelbetrieb (halber Preis). Fortsetzbar.
+"""Zürcher Bände mit gemini-3.8-flash im Stapelbetrieb (halber Preis). Fortsetzbar.
 
-    GEMINI_API_KEY=… python3 scripts/gemini/stapel.py <Arbeitsordner>      # schreibt dort img/, out/<Jahr>_<Seite>.json, stapel.json
+    GEMINI_API_KEY=… python3 scripts/gemini/stapel.py <Arbeitsordner> <Budget in $> 1912 luecken      # schreibt dort out/<Jahr>_<Seite>.json, stapel.json
 
-So am 3.12.2026 gelaufen: 1 845 Seiten, 23.72 $. Danach verbinden.py. Seitenbilder: data/csv/01_iiif_pages.csv (ZB, IIIF), 2000 px breit.
-Erst 60 Seiten (je 20 pro Band), dann nach Kostenprüfung der Rest. Hält an über MAX je Seite oder über BUDGET."""
+Auswahl: Jahre aus SEC (ganze Bände) und «luecken» (einzelne Seiten aus luecken.csv, deren qwen-Lesung ohne Schlusszeile endete).
+3.12.2026: 1905, 1906, 1908, 1 845 Seiten, 23.72 $. 4.12.2026: 1912 und die Lücken. Danach verbinden.py.
+Seitenbilder: data/csv/01_iiif_pages.csv (ZB, IIIF), 2000 px breit; die Bilder werden nach dem Einreichen gelöscht.
+Erst eine Probe, dann nach Kostenprüfung der Rest. Hält an über MAX je Seite oder über BUDGET."""
 import base64,csv,json,os,sys,time,urllib.request,urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -20,9 +22,24 @@ v Vorname(n). t Titel (Dr., Prof.). s Stand (Wwe., Frau, Frl., geb. …, gesch. 
 b Beruf wie gedruckt, vollständig, auch Zusätze wie «(en gros)».
 k Kreis, römische Zahl vor der Strasse. st Strasse ohne Kreis, wie gedruckt. n Hausnummer. Bei mehreren Adressen die Wohnung, sonst die erste.
 Beginnt auf der Seite eine neue Rubrik (fett, zentriert), eine Zeile «# Rubrik». Kopfzeile, Fusszeile und Inserate weglassen. Nichts erfinden, nichts auslassen. Letzte Zeile: «## » und die Anzahl Einträge.'''
+# Was sich nach 1913 am Druck änderte, ersetzt die Feldbeschreibung oben
+KREIS_NEU='k Kreis, die Ziffer vor der Strasse (1 bis {n}){c}. Sie ist nie die Hausnummer.'
+ALLIANZ_NEU='a Allianzname: der Name in Klammern nach dem Vornamen («Huber, Rudolf (Glanzmann), …», «— Walter (Fuchs), …»); er gehört nur in a. «(gesch. …)» gehört in s.'
+BSP_NEU='☎— Anna (Meier), Wwe., Part., 3 Lagerstr. 55. ¦ f=Huber ¦ a=Meier ¦ v=Anna ¦ s=Wwe. ¦ b=Part. ¦ k=3 ¦ st=Lagerstr. ¦ n=55'
+def prompt(y):
+    t=PROMPT.replace('{y}',y); j=int(y)
+    if j<1914: return t
+    kreis=KREIS_NEU.format(n=11 if j>1933 else 8,c='; oft eingekreist (③, ⑩), dann als gewöhnliche Ziffer schreiben (3, 10), auch im Text' if j>=1930 else '')
+    for a,b in [('III Lagerstr. 55. ¦','3 Lagerstr. 55. ¦'),('k=III','k=3'),('IV Hönggerstr. 42. ¦','6 Hönggerstr. 42. ¦'),('k=IV','k=6'),('k Kreis, römische Zahl vor der Strasse.',kreis)]:
+        assert a in t; t=t.replace(a,b)
+    if j>=1925:
+        z=t.splitlines(); i=next(i for i,x in enumerate(z) if x.startswith('☎Huber-Meier')); z[i]=BSP_NEU
+        i=next(i for i,x in enumerate(z) if x.startswith('a Allianzname')); z[i]=ALLIANZ_NEU; t='\n'.join(z)
+    return t
 H=Path(sys.argv[1] if len(sys.argv)>1 else '.'); OUT=H/'out'; IMG=H/'img'; ST=H/'stapel.json'; W=2000
-SEC={'1905':[(35,493),(503,636)],'1906':[(35,492),(501,640)],'1908':[(37,540),(549,698)]}
-PIN,POUT=.375e-6,1.875e-6; MAX=.0175; BUDGET=27.0; B='https://generativelanguage.googleapis.com'
+SEC={'1905':[(35,493),(503,636)],'1906':[(35,492),(501,640)],'1908':[(37,540),(549,698)],'1912':[(33,638),(649,828)]}
+LUECKEN=[f"{r['volume']}_{r['page']}" for r in csv.DictReader(open(Path(__file__).with_name('luecken.csv'),encoding='utf-8'))]
+PIN,POUT=.375e-6,1.875e-6; MAX=.0175; BUDGET=float(sys.argv[2]) if len(sys.argv)>2 else 0; B='https://generativelanguage.googleapis.com'
 def log(*a): print(time.strftime('%d.%m %H:%M'),*a,flush=True)
 def api(url,data=None,hdr={},method=None,raw=False,timeout=600):
     for i in range(8):
@@ -39,7 +56,7 @@ def api(url,data=None,hdr={},method=None,raw=False,timeout=600):
 def load(): return json.loads(ST.read_text()) if ST.exists() else {'stapel':[]}
 def save(s): t=ST.with_suffix('.tmp'); t.write_text(json.dumps(s,indent=1)); t.rename(ST)
 for r in csv.DictReader(open(Path(__file__).resolve().parents[2]/'data/csv/01_iiif_pages.csv',encoding='utf-8')):
-    if r['volume'] in SEC: META[r['volume'],int(r['page'])]=r['iiif_image']
+    META[r['volume'],int(r['page'])]=r['iiif_image']
 def img(y,p):
     f=IMG/f'{y}_{p}_{W}.jpg'
     if not f.exists():
@@ -53,7 +70,7 @@ def get(k):
     raise RuntimeError('Bild '+k)
 def req(k):
     y,p=k.split('_')
-    return {'key':k,'request':{'contents':[{'role':'user','parts':[{'inline_data':{'mime_type':'image/jpeg','data':base64.b64encode(get(k)).decode()}},{'text':PROMPT.replace('{y}',y)}]}],
+    return {'key':k,'request':{'contents':[{'role':'user','parts':[{'inline_data':{'mime_type':'image/jpeg','data':base64.b64encode(get(k)).decode()}},{'text':prompt(y)}]}],
         'generation_config':{'temperature':0,'max_output_tokens':40000,'thinking_config':{'thinking_level':'low'},'media_resolution':'MEDIA_RESOLUTION_HIGH'}}}
 def submit(keys,name):
     f=H/f'{name}.jsonl'
@@ -66,7 +83,7 @@ def submit(keys,name):
     d,_=api(u,f.read_bytes(),{'X-Goog-Upload-Offset':'0','X-Goog-Upload-Command':'upload, finalize'},timeout=3600)
     fn=json.loads(d)['file']['name']
     d,_=api(f'{B}/v1beta/models/{MODEL}:batchGenerateContent',json.dumps({'batch':{'display_name':name,'input_config':{'file_name':fn}}}).encode(),{'Content-Type':'application/json'})
-    f.unlink(); log(name,len(keys),'Seiten eingereicht,',n//10**6,'MB'); return json.loads(d)['name']
+    f.unlink(); [(IMG/f'{k}_{W}.jpg').unlink(missing_ok=True) for k in keys]; log(name,len(keys),'Seiten eingereicht,',n//10**6,'MB'); return json.loads(d)['name']
 def cost(u): return u.get('promptTokenCount',0)*PIN+(u.get('candidatesTokenCount',0)+u.get('thoughtsTokenCount',0))*POUT
 def collect(b):
     """True, wenn der Stapel abgeschlossen ist."""
@@ -90,8 +107,8 @@ def good(k):
 def main():
     if not KEY: sys.exit('GEMINI_API_KEY fehlt')
     OUT.mkdir(parents=True,exist_ok=True); IMG.mkdir(exist_ok=True)
-    S=load(); ALL=[f'{y}_{p}' for y in SEC for a,b in SEC[y] for p in range(a,b+1)]
-    probe=[k for y in('1908','1905','1906') for k in [x for x in ALL if x[:4]==y][7::29][:20]]
+    S=load(); ALL=[f'{y}_{p}' for y in sys.argv[3:] if y in SEC for a,b in SEC[y] for p in range(a,b+1)]+(LUECKEN if 'luecken' in sys.argv else [])
+    probe=ALL[7::25]
     while True:
         for b in S['stapel']:
             if not b.get('zu'):
