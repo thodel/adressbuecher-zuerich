@@ -7,9 +7,8 @@ und 04_berufe_<Band>.csv, web/telefon.csv, web/baende/<Jahr>.csv.gz, web/normdat
 data/csv/01_iiif_pages.csv. Spalten, Beschriftungen, Gebiet (10_geo.area), Strassenschlüssel (10_geo.norm_street) und
 Telefon-Zelle (90_seite.load_phone) kommen von dort.
 
-90_seite.py wird nicht importiert: es lädt beim Import alle Treffer in anderen Bänden samt deren Text (OTHER, rund
-1,7 Mio. Einträge, 3,6 GB Speicher und fast drei Minuten). Hier genügen [Band, Stufe, ID]; der Text des anderen Eintrags
-steht auf dessen eigener Seite. Darum werden TABS, LABELS, IIIF_BASE usw. aus dem Quelltext gelesen (ast), ohne ihn
+90_seite.py wird nicht importiert: es liest beim Import Telefon, Normdaten und Strassenpunkte. Von den Treffern in anderen
+Bänden genügen hier [Band, Stufe, ID]; der Text des anderen Eintrags steht auf dessen eigener Seite. Darum werden TABS, LABELS, IIIF_BASE usw. aus dem Quelltext gelesen (ast), ohne ihn
 auszuführen. Die Einträge sind schlank gehalten (leere Felder fehlen, wiederkehrende Werte geteilt), damit der Bau auf
 den 7 GB des GitHub-Runners Platz hat.
 """

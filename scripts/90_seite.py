@@ -2,8 +2,9 @@
 
     python scripts/90_seite.py --out _site
 
-Schreibt `index.html` und je Band und Reiter `data/<Band>-<Reiter>.json` nach --out. Die Seite lädt einen Band
-erst, wenn er gebraucht wird (zuerst 1914), weil alle Bände zusammen über 50 MB wären.
+Schreibt `index.html` und gepackt je Band und Reiter `data/<Band>-<Reiter>.json.gz` nach --out, dazu die Treffer in den
+anderen Bänden (`-andere.json.gz`) und deren Text (`data/<Band>-text/`); Format in scripts/korrektur_daten.py. Die Seite
+lädt einen Band erst, wenn er gebraucht wird (zuerst 1914), und den Text eines Treffers erst unter der Maus.
 
 Quellen: data/csv/04_entries_<Band>.csv, 04_berufe_<Band>.csv, data/review/flags.csv (falls vorhanden), web/telefon.csv,
 web/baende/<Jahr>.csv.gz, web/normdaten.csv, web/geo/ und data/csv/01_iiif_*.csv. Seitenbilder kommen über IIIF von der
@@ -26,11 +27,13 @@ import json
 import sys
 from collections import Counter, defaultdict
 from datetime import date
+from itertools import accumulate
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 _geo = importlib.import_module("10_geo")
 norm_street, area_of, manual_points = _geo.norm_street, _geo.area, _geo.manual_points
+import korrektur_daten as kd  # noqa: E402  Format der Dateien in data/
 import site_nav  # noqa: E402  gemeinsame Navigation und Feldsuche aller Adressbuch-Seiten
 import site_fonts  # noqa: E402  Schriften lokal (fonts/)
 
@@ -130,21 +133,31 @@ def pack_other() -> None:
             w.writerows(rs)
 
 
-def load_other() -> dict[str, str]:
-    """entry_id → Treffer in den anderen Bänden, je «Stufe|Band|ID|Text|Belege», getrennt durch «;;».
+def other_rows(gz: Path):
+    """Eine Datei web/baende/<Jahr>.csv.gz → (entry_id, Stufe, Band, ID, Text, Belege) je Treffer."""
+    with gzip.open(gz, "rt", encoding="utf-8", newline="") as fh:
+        rd = csv.reader(fh)
+        ix = [(h := next(rd)).index("entry_id")] + [h.index(c) for c in ("tier", "other_volume", "other_id", "other_text", "evidence")]
+        for r in rd:
+            yield tuple(r[i] for i in ix)
 
-    Im Repo liegt web/baende/<Jahr>.csv.gz (siehe pack_other)."""
+
+def write_other(out: Path, texts: dict[str, str]) -> tuple[list[str], int]:
+    """Treffer in den anderen Bänden → data/<Band>-<Reiter>-andere.json.gz; → («Band|Reiter», …), Zahl der Einträge mit Treffer.
+
+    Jahr für Jahr, damit nie alle Treffer (17 Mio. am 3.12.2026) zugleich im Speicher liegen."""
     pack_other()
-    out: dict[str, list[str]] = defaultdict(list)
+    keys, n = [], 0
     for gz in sorted(BAENDE_DIR.glob("*.csv.gz")):
-        with gzip.open(gz, "rt", encoding="utf-8", newline="") as fh:
-            for r in csv.DictReader(fh):
-                out[r["entry_id"]].append("|".join(r[k].replace("|", "/").replace(";;", ";")
-                                                   for k in ("tier", "other_volume", "other_id", "other_text", "evidence")))
-    return {k: ";;".join(sorted(v, key=lambda x: x.split("|")[1], reverse=True)) for k, v in out.items()}
+        for k, d in sorted(kd.pack_hits(other_rows(gz), texts.get).items()):
+            size = kd.write_gz(out / "data" / f"{k}-andere.json.gz", d)
+            keys.append(k.replace("-", "|"))
+            entries = {a for src, _tgt, _leg in d["b"].values() for a in accumulate(src)}
+            n += len(entries)
+            print(f"{k}: {len(entries)} Einträge mit Treffern ({size / 1e6:.1f} MB), {len(d['x'])} mit eigenem Text")
+    return keys, n
 
 
-OTHER = load_other()  # 81_baende.py
 AUTH = load_simple("web/normdaten.csv", ("tier", "label", "life", "hls_id", "qid", "gnd", "field", "note"))  # 82_normdaten.py
 
 
@@ -197,7 +210,7 @@ def load_rows() -> dict[str, dict[str, list[list[str]]]]:
             r["telefon"] = PHONE.get(r["entry_id"], "")
             r["street_key"] = norm_street(r["street_raw"]) if r.get("street_raw") else ""
             r["area"] = area_of(r)
-            r["other_volume"] = OTHER.get(r["entry_id"], "")
+            r["other_volume"] = ""  # im Browser aus data/<Band>-<Reiter>-andere.json.gz
             r["authority"] = AUTH.get(r["entry_id"], "")
             r["zeitreise"] = ""  # im Browser aus GEO
             out[r["volume"]][key].append([r.get(c, "") for c in cols])
@@ -419,7 +432,63 @@ function loadVol(v) {
   const k = v + '|' + tab;
   if (VOLS[k]) return Promise.resolve(VOLS[k]);
   if (!META.files[k]) return Promise.resolve(VOLS[k] = []);
-  return fetch(`data/${v}-${tab}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => (VOLS[k] = d));
+  return gz(`data/${v}-${tab}.json.gz`).then(d => (VOLS[k] = d));
+}
+function gz(path) {  // Pages liefert .gz unverändert aus
+  return fetch(path).then(r => { if (!r.ok) throw new Error(r.status); return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json(); });
+}
+// Treffer in den anderen Bänden: je Band und Reiter eine Datei, sobald Zeilen davon gezeigt werden; Format in scripts/korrektur_daten.py
+const OV = {}, OVP = {}, TXT = new Map();
+const codeOf = id => { const p = id.split('-'); return +p[2] * 1000 + +p[3]; };
+const idOf = (v, c) => `${v}-einwohner-${String(Math.floor(c / 1000)).padStart(3, '0')}-${String(c % 1000).padStart(3, '0')}`;
+function undelta(a) { for (let i = 1; i < a.length; i++) a[i] += a[i - 1]; return a; }
+function loadOther(k) {
+  return OVP[k] ||= gz(`data/${k.replace('|', '-')}-andere.json.gz`).then(d => {
+    for (const ov in d.b) { undelta(d.b[ov][0]); undelta(d.b[ov][1]); }
+    d.vols = Object.keys(d.b).sort().reverse();  // neuester Band zuerst
+    OV[k] = d;
+  }).catch(e => { delete OVP[k]; throw e; });
+}
+function hits(d, id) {  // → [[Stufe, Band, ID, Belege], …]
+  const c = codeOf(id), out = [];
+  for (const ov of d.vols) {
+    const [src, tgt, leg] = d.b[ov];
+    let lo = 0, hi = src.length;
+    while (lo < hi) { const m = (lo + hi) >> 1; if (src[m] < c) lo = m + 1; else hi = m; }
+    for (; src[lo] === c; lo++) { const [tier, ev] = d.l[leg[lo]]; out.push([tier, ov, idOf(ov, tgt[lo]), ev]); }
+  }
+  return out;
+}
+function otherText(k, oid) {  // gelesene Zeile des anderen Eintrags
+  const own = OV[k] && OV[k].x[oid]; if (own !== undefined) return Promise.resolve(own);
+  const c = codeOf(oid), path = `data/${oid.slice(0, 4)}-text/${Math.floor(c / 1000 / META.seiten)}.json.gz`;
+  if (!TXT.has(path)) {
+    TXT.set(path, gz(path).catch(e => { TXT.delete(path); throw e; }));
+    if (TXT.size > 100) TXT.delete(TXT.keys().next().value);  // entpackt je rund 0,3 MB: nur die letzten behalten
+  }
+  return TXT.get(path).then(d => d[c] ?? '');
+}
+function otherCell(k, id) {
+  if (!META.other.includes(k)) return '<td></td>';
+  if (!OV[k]) return `<td class="ovw" data-k="${esc(k)}" data-id="${esc(id)}">…</td>`;
+  return '<td>' + hits(OV[k], id).map(([tier, ov, oid, ev]) =>
+    `<a class="ov ${esc(tier)}" href="?tab=einwohner&vol=${esc(ov)}&q=${encodeURIComponent(oid)}" data-k="${esc(k)}" data-oid="${esc(oid)}" data-tier="${esc(tier)}" data-ev="${esc(ev)}" title="${esc(tier + ' · ' + ev)}">${esc(ov)}</a>`).join(' ') + '</td>';
+}
+function fillOther() {  // nur die wartenden Zellen: eine angefangene Notiz in der Zeile bleibt stehen
+  for (const k of new Set([...tbody.querySelectorAll('td.ovw')].map(td => td.dataset.k))) loadOther(k).then(() => {
+    for (const td of tbody.querySelectorAll('td.ovw')) if (td.dataset.k === k) td.outerHTML = otherCell(k, td.dataset.id);
+  }, e => { for (const td of tbody.querySelectorAll('td.ovw')) if (td.dataset.k === k) { td.textContent = '?'; td.title = `Treffer in anderen Bänden konnten nicht geladen werden (${e.message}).`; } });
+}
+let tipTimer = 0;
+function tipOther(e) {  // Text erst unter der Maus bzw. beim Fokus holen
+  clearTimeout(tipTimer);
+  const a = e.target.closest && e.target.closest('a.ov'); if (!a || a.dataset.done) return;
+  if (e.type === 'focusin') tipLoad(a); else tipTimer = setTimeout(tipLoad, 80, a);  // nicht beim blossen Darüberfahren
+}
+function tipLoad(a) {
+  a.dataset.done = '1';
+  const { tier, ev, oid, k } = a.dataset;
+  otherText(k, oid).then(t => { a.title = `${tier}: ${t} · ${ev}`; }, () => { delete a.dataset.done; });
 }
 function wanted() { return vol.value ? [vol.value] : Object.keys(META.volumes); }
 function issueUrl(r) {
@@ -428,11 +497,7 @@ function issueUrl(r) {
   return `${REPO}/issues/new?title=${encodeURIComponent('Flag ' + id)}&labels=${encodeURIComponent('review')}&body=${encodeURIComponent(body)}`;
 }
 function cell(col, v, r) {
-  if (col === 'other_volume') {
-    if (!v) return '<td></td>';
-    return '<td>' + v.split(';;').map(x => { const [tier, ov, oid, otext, ev] = x.split('|');
-      return `<a class="ov ${esc(tier)}" href="?tab=einwohner&vol=${esc(ov)}&q=${encodeURIComponent(oid)}" title="${esc(tier + ': ' + otext + ' · ' + ev)}">${esc(ov)}</a>`; }).join(' ') + '</td>';
-  }
+  if (col === 'other_volume') return otherCell(r[1] + '|' + tab, r[0]);
   if (col === 'authority') {
     if (!v) return '<td></td>';
     const [tier, label, life, hls, qid, gnd, field, note] = v.split('|');
@@ -551,12 +616,14 @@ function render() {
     const cls = (flags[key] && flags[key].reason ? 'flagged ' : '') + (reported[key] ? 'reported' : '');
     return `<tr class="${cls}" title="${reported[key] ? esc('gemeldet: ' + reported[key].reason + ' ' + reported[key].note) : ''}">${actCell(r)}${r.map((vv, i) => hide.includes(cols[i]) ? '' : cell(cols[i], vv, r)).join('')}</tr>`;
   }).join('');
+  fillOther();
   more.hidden = rows.length <= shown;
   count.textContent = `${Math.min(shown, rows.length).toLocaleString('de-CH')} von ${rows.length.toLocaleString('de-CH')} Zeilen` + (tab === 'berufe' && vol.value === '1900' ? ' · 1900 hat kein Berufsregister' : '');
   $('nflags').textContent = Object.values(flags).filter(f => f.reason).length;
   $('nreported').textContent = REPORTED.length;
   syncUrl();
 }
+for (const ev of ['pointerover', 'focusin']) tbody.addEventListener(ev, tipOther);
 tbody.addEventListener('change', e => {
   const el = e.target, key = el.dataset.key; if (!key) return;
   flags[key] = flags[key] || {}; flags[key][el.dataset.f] = el.value;
@@ -613,10 +680,16 @@ def main() -> None:
         for k in rows[v]:
             if not rows[v][k]:
                 continue
-            p = args.out / "data" / f"{v}-{k}.json"
-            p.write_text(json.dumps(rows[v][k], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            p = args.out / "data" / f"{v}-{k}.json.gz"
+            size = kd.write_gz(p, rows[v][k])
             files[f"{v}|{k}"] = len(rows[v][k])
-            print(f"{v} {k}: {len(rows[v][k])} → {p} ({p.stat().st_size / 1e6:.1f} MB)")
+            print(f"{v} {k}: {len(rows[v][k])} → {p} ({size / 1e6:.1f} MB)")
+    ci, cx = (TABS[0][3].index(c) for c in ("entry_id", "text"))  # die Treffer zeigen immer auf Einwohner
+    texts = {r[ci]: r[cx] for v in rows for r in rows[v]["einwohner"]}
+    for v in VOLUMES:
+        for n, d in kd.text_files((r[ci], r[cx]) for r in rows[v]["einwohner"]).items():
+            kd.write_gz(args.out / "data" / f"{v}-text" / f"{n}.json.gz", d)
+    other, n_other = write_other(args.out, texts)
     iiif = {}
     vrows = {r["volume"]: r for r in csv.DictReader((CSV_DIR / "01_iiif_volumes.csv").open(encoding="utf-8"))}
     ids = {}
@@ -631,7 +704,7 @@ def main() -> None:
     for v in rows:
         for k in rows[v]:
             n[k][v] = len(rows[v][k])
-    meta = {"volumes": VOLUMES, "files": files, "iiif": iiif, "iiif_base": IIIF_BASE,
+    meta = {"volumes": VOLUMES, "files": files, "other": other, "seiten": kd.SEITEN, "iiif": iiif, "iiif_base": IIIF_BASE,
             "tabs": {k: {"label": label, "cols": cols, "n": sum(n[k].values()),
                          "hide": cols[cols.index("street_key"):]}  # Schlüssel und weitere CSV-Spalten: nur für die Suche
                      for k, label, _f, cols in TABS}}
@@ -648,7 +721,7 @@ def main() -> None:
             .replace("__LABELS__", json.dumps(LABELS, ensure_ascii=False))
             .replace("__QA__", json.dumps(QA, ensure_ascii=False))
             .replace("__GEO__", json.dumps(GEO, ensure_ascii=False, separators=(",", ":")))
-            .replace("__NOTHER__", f"{len(OTHER):,}".replace(",", "\u202f"))
+            .replace("__NOTHER__", f"{n_other:,}".replace(",", "\u202f"))
             .replace("__NAUTH__", f"{len(AUTH):,}".replace(",", "\u202f"))
             .replace("__REASONS__", json.dumps(REASONS, ensure_ascii=False))
             .replace("__REPORTED__", json.dumps(reported, ensure_ascii=False))

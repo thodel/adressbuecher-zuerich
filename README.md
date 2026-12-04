@@ -229,8 +229,13 @@ leiten von der Startseite dorthin weiter.
 
 - Alles wie auf Pages bauen: `python scripts/90_seite.py --out _site/korrektur`, dann
   `python scripts/92_karte.py --out _site/karte.html` und `python scripts/89_suche.py --out _site`.
-  90_seite.py schreibt `index.html` und je Band und Teil `data/<Band>-<Teil>.json`, die die Seite erst bei Bedarf
-  lädt; GitHub Actions (`.github/workflows/pages.yml`) baut und veröffentlicht alles bei jedem Push.
+  90_seite.py schreibt `index.html` und gepackte Daten nach `data/`, die die Seite erst bei Bedarf lädt: je Band und
+  Teil die Zeilen (`<Band>-<Teil>.json.gz`) und die Treffer in den anderen Bänden als Verweis ohne Text
+  (`<Band>-<Teil>-andere.json.gz`), dazu die gelesenen Zeilen in kleinen Stücken (`<Band>-text/`), aus denen der Text
+  eines Treffers kommt, sobald die Maus darauf steht. Format: `scripts/korrektur_daten.py`. Bis 4.12.2026 stand der Text
+  jedes Treffers in jeder Zeile: 2,6 GB bei 31 Bänden, jetzt rund 200 MB. Der Feldfilter «beliebiges Feld» sucht seither
+  nur im Eintrag selbst, nicht mehr im Text seiner Treffer in anderen Bänden. GitHub Actions
+  (`.github/workflows/pages.yml`) baut und veröffentlicht alles bei jedem Push.
 - Karte: `python scripts/92_karte.py --out _site/karte.html` (Kreise je Strasse).
 - `scripts/10_geo.py`: das Gebiet je Eintrag (1859 Grosse/Kleine Stadt, 1867–1885 alte Gemeinde, 1900–1945
   Kreis) und die Strassenpunkte aus OpenStreetMap, nur wenn sie im Quartier des Gebiets liegen
