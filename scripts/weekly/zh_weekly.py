@@ -180,8 +180,8 @@ def process(q: dict, st: dict) -> None:
     check("Lesung", sum(not (out / "results" / f"{f.stem}_x2.jsonl").exists() for f in pages), len(pages))
     run([sys.executable, "collect.py", str(out / "results"), "--volume", vol, "--out", str(out / "entries.csv")], d / "run.log")
     n = sum(1 for _ in open(out / "entries.csv", encoding="utf-8")) - 1 if (out / "entries.csv").exists() else 0
-    subprocess.run(["rsync", "-rt", "--exclude", "pages/", f"{out}/", str(SHARE / "full" / vol) + "/"], check=False)
-    subprocess.run(["rsync", "-rt", f"{d}/", str(SHARE / "weekly" / year) + "/"], check=False)
+    subprocess.run(["rsync", "-rt", "--mkpath", "--exclude", "pages/", f"{out}/", str(SHARE / "full" / vol) + "/"], check=False)
+    subprocess.run(["rsync", "-rt", "--mkpath", f"{d}/", str(SHARE / "weekly" / year) + "/"], check=False)
     subprocess.run(["rm", "-rf", str(out / "pages")], check=False)     # Seitenbilder löschen, über IIIF wieder holbar
     s.update(status="gelesen", entries=n, finished=f"{dt.datetime.now(TZ):%Y-%m-%d %H:%M}", width=width)
     save_state(st)
