@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1880,1,1880-berufe-326-062,Weber,Heinr,Hutfabrikation u. -Handel.,Merkurstr,9,Hottingen,,326,0,Rubrik falsch übernommen: «Hutfabrikation u. -Handel.» statt Holzhandlungen (vorige Rubrik weitergetragen)
+1880,2,1880-berufe-320-063,Greutmann,Joh,,Schöneggstr,888,Aussersihl,,320,1,
+1880,3,1880-einwohner-247-068,Siebold,Friedr,Erdarb.,Vordeldorf,40,Wiedikon,,247,0,«Vordeldorf» für «Vorderdorf»
+1880,4,1880-einwohner-024-021,Bachmann,Luise,Feinwäscherin u. Glätterin,Rosenhain,18,Riesbach,,24,1,
+1880,5,1880-einwohner-294-017,Wylemann,Oscar,Tarifbeamter d. N.-O.-B.,Mühlebachstr,47,Riesbach,,294,0,"Familienname «Wylemann» statt «Wyler» (Teilhaberzeile «Leop. Meyer Wyler, Jos. Wyler» verlesen)"
+1880,6,1880-berufe-310-048,Hoffmann,E. J,,Stadelhoferstr,10,Zürich,,310,1,
+1880,7,1880-berufe-368-086,Wohlwend,Heinr,,Birmensdorferstr,274,Wiedikon,,368,1,
+1880,8,1880-einwohner-240-025,Schöpke,Franz,Part.,Seefeldstr,174,Riesbach,,240,1,
+1880,9,1880-einwohner-074-031,Ernst,Heinr,Schuhmacherstr.,ob. Wolfbach,36,Hottingen,,74,0,«Schuhmacherstr.» für «Schuhmachermstr.»
+1880,10,1880-einwohner-093-084,Gege,Flor,Schlosser,Kreuzpl,5,Hirslanden,,93,1,
+1880,11,1880-berufe-361-044,Bossard,Marg,,Frankeng,457,Aussersihl,,361,0,«Bossard» für «Bosshard»
+1880,12,1880-einwohner-158-035,Kunz,J,Sattlermstr.,Niederdorfstr,35,Zürich,,158,1,
+1880,13,1880-berufe-359-037,Beckert,Aug,,Rathausquai,24,Zürich,,359,1,
+1880,14,1880-einwohner-185-073,Merki,Jac,Schlosserges.,Vordorf,373,Wiedikon,,185,1,
+1880,15,1880-einwohner-230-011,Scheuermann,Luise,Coloristin,Gräblig,7,Zürich,,230,1,
+1880,16,1880-berufe-315-071,Münch,Gottl,,Bahnhofpl,8,Zürich,,315,1,
+1880,17,1880-berufe-365-046,Hildebrand,J. J,,Dammstr,,Aussersihl,,365,1,
+1880,18,1880-einwohner-213-035,Reutlinger,Anna Maria,Part.,Schipfe,5,Zürich,,213,1,
+1880,19,1880-berufe-312-003,Götz,Jac,Brunnenmeister,Hinterdorf,12 c,Wiedikon,,312,1,
+1880,20,1880-einwohner-103-031,Gubelmann,Casp. Rud,Schuhmachersmstr.,Thorg,18,Zürich,,103,1,

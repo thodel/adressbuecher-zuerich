@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1879,1,1879-berufe-286-043,Gyger,Auguste,(Pension),Plattenstr,189,Fluntern,,286,1,
+1879,2,1879-einwohner-250-076,Wydler,Jac,Locomotivführer,Löchli,375,Wiedikon,,250,1,
+1879,3,1879-berufe-307-032,Reutlinger,Alb,,Holzg,8,Riesbach,,307,1,
+1879,4,1879-einwohner-096-010,Hausheer,Jac,Zimmerges.,Drei Scheunen,60,Enge,,96,1,
+1879,5,1879-einwohner-027-068,Bereuter,Rud,Viehhdlr.,Klausenweg,12,Riesbach,,27,0,«Klausenweg» für «Klauserweg»
+1879,6,1879-berufe-263-097,Müller,Alb,,Drahtzugstr,27,Hirslanden,,263,1,
+1879,7,1879-einwohner-191-026,Schenk,Carl,Steinmeizmstr.,Horneegg,6,Riesbach,,191,0,"«Steinmeizmstr.» für «Steinmetzmstr.», «Horneegg» für «Hornegg»"
+1879,8,1879-einwohner-024-087,Baur,Gust,Commis,Eiseng,3,Zürich,,24,1,
+1879,9,1879-einwohner-134-074,Landolt,,Buchbinderei und Schreibmaterialienhdlg.,Kirchg,21,Zürich,,134,0,Firma «— & Vorbrodt» unter Landolt: Familienname nur «Landolt» statt «Landolt & Vorbrodt»
+1879,10,1879-berufe-261-063,Geiser,Arn,Stadtbaumeister,Rämistr,2,Zürich,,261,1,
+1879,11,1879-berufe-275-056,Müller,Ford,,Niederdorfstr,41,Zürich,,275,0,«Ford.» für «Ferd.»
+1879,12,1879-berufe-274-080,Sprüngli & Sohn,Dav,,Marktg,5,Zürich,,274,1,
+1879,13,1879-einwohner-227-070,Ulrich,Jac,Landwirth,Hegibach,2,Hirslanden,,227,1,
+1879,14,1879-einwohner-051-025,Däniker,Edu,a-Sectionschef,Neumarkt,13,Zürich,,51,1,
+1879,15,1879-einwohner-146-096,Meier,Carol,Weissnäherin,Stadthauspl,16,Zürich,,146,1,
+1879,16,1879-einwohner-105-083,Honegger,Julie,Part.,Frankeng,1,Zürich,,105,1,
+1879,17,1879-einwohner-138-035,Leupp,Joh,Steindrucker,Arb.-Wohn,383,Aussersihl,,138,1,
+1879,18,1879-einwohner-250-002,Würmli,Joh,Schuster,Militärstr,429,Aussersihl,,250,1,
+1879,19,1879-einwohner-161-002,Müller,Wilh,Handelsmann,Höschg,46,Riesbach,,161,1,
+1879,20,1879-einwohner-040-053,Braun,Jac,Färber,Flühg,19,Riesbach,,40,1,

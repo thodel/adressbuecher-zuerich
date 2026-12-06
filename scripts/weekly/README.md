@@ -32,6 +32,13 @@ ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
   Berufsregisters am Bild prüfen; fehlende Seiten wie die Lücken 1901–1940 mit Gemini nachlesen (`scripts/gemini/`).
 - **1878** übernommen am 6.12.2026 (Stichprobe 17/20). Seitenzuordnung diesmal richtig (Einwohner S. 14–254, Berufe S. 276–337), alle
   Seiten sauber beendet. Die kleingedruckten Teilhaberzeilen unter Firmen nimmt qwen zum Teil als eigene Einträge ohne Adresse.
+- **1879** übernommen am 6.12.2026 (Stichprobe 16/20, genau an der Schwelle). Seitenzuordnung des Wochenlaufs um wenige Seiten daneben
+  (Einwohner bis S. 260 statt 255, Berufe ab S. 261 statt 259); in convert.py am Bild berichtigt, alle Seiten waren gelesen.
+- **1880** nicht übernommen (Stichprobe 15/20, `data/review/weekly_1880.csv`). Fehler: Rubrik weitergetragen, Familienname aus einer
+  Teilhaberzeile verlesen, drei Lesefehler. Für eine spätere Übernahme (z. B. mit Gemini wie 1905/1906/1908) am Bild geprüft:
+  Einwohner S. 17–299 (Spaltenseite 1–257), dazwischen alle 18 Seiten ein farbiges Inseratblatt (S. 33/34, 51/52, 69/70, 87–90, 107/108,
+  125/126, 143/144, 161/162, 179/180, 197/198, 215/216, 233/234; S. 88 ist eine zweite Aufnahme von S. 86); S. 76 und 91 ohne Lesung;
+  Berufe S. 303–370 (Spaltenseite 261–330), Spaltenseiten 318–319 fehlen im Digitalisat (zwischen S. 359 = 317 und S. 360 = 320).
 - Danach warten noch die Bände von Strom A ab 1921; dafür den cron auf den Wochenlauf ohne `--years` zurückstellen.
 
 ## Ablauf
