@@ -27,6 +27,9 @@ ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
 - **Schrift:** An 16 der 22 Bände je eine Seite angesehen (3.12.2026): alle Antiqua.
 - **1905, 1906, 1908** (3.12.2026) und **1912** (4.12.2026) sind mit `gemini-3.8-flash` gelesen und übernommen (`scripts/gemini/`, `data/gemini/`), dazu
   die 273 Lückenseiten der Bände 1901–1940 (`data/gemini/luecken/`). Das Fenster 1900–1920 ist damit vollständig.
+- **1877** übernommen am 6.12.2026 (31e65b8, Stichprobe 19/20). Die Zuordnung der Seiten traf das Ende des Berufsregisters nicht: S. 298–301
+  (Wirthschaften bis Wollenwaaren) hielt qwen für Einwohner, sie wurden darum nicht gelesen. Bei den nächsten Bänden das Ende des
+  Berufsregisters am Bild prüfen; fehlende Seiten wie die Lücken 1901–1940 mit Gemini nachlesen (`scripts/gemini/`).
 - Danach warten noch die Bände von Strom A ab 1921; dafür den cron auf den Wochenlauf ohne `--years` zurückstellen.
 
 ## Ablauf

@@ -81,6 +81,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1885-berufe-351-066,wahrscheinlich,1909,"Vögeli, L.",Waaggasse 5,1008,,ptt:P-260-1_Zuerich_1909:9448,e3502a420d0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0319.jp2/full/max/0/default.jpg
 1885-berufe-352-013,möglich,1909,"Spörri, J.",Fraumünsterstrasse 21,1684,,ptt:P-260-1_Zuerich_1909:8492,e9c22d366a4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0295.jp2/full/max/0/default.jpg
 1885-berufe-352-023,möglich,1909,"Meyer-Buck, Th.",Kirchgasse 2,875,,ptt:P-260-1_Zuerich_1909:5878,ea469aebb5d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0231.jp2/full/max/0/default.jpg
+1885-berufe-352-024,möglich,1911,"Meyer, Sibler & Co.",,,,ptt:P-260-1_3_1911:6312,e0bd80f9f2c,
 1885-berufe-353-066,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
 1885-berufe-354-038,wahrscheinlich,1909,Egli & Cie.,Kirchgasse 48,1621,,ptt:P-260-1_Zuerich_1909:2298,e459c41fbe5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0141.jp2/full/max/0/default.jpg
 1885-berufe-354-041,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
@@ -105,6 +106,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1885-berufe-361-034,wahrscheinlich,1909,"Giesker, Ernst",Bleicherweg 72,1656,,ptt:P-260-1_Zuerich_1909:3231,ec171b97fb0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0165.jp2/full/max/0/default.jpg
 1885-berufe-361-048,möglich,1909,"Schellenberg, J. R.","Sihlhofstrasse 3, Hansahof",3625,,ptt:P-260-1_Zuerich_1909:7696,e252cff6e08,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0275.jp2/full/max/0/default.jpg
 1885-berufe-362-003,möglich,1909,"Meyer-Buck, Th.",Kirchgasse 2,875,,ptt:P-260-1_Zuerich_1909:5878,ea469aebb5d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0231.jp2/full/max/0/default.jpg
+1885-berufe-362-004,möglich,1911,"Meyer, Sibler & Co.",,,,ptt:P-260-1_3_1911:6312,e0bd80f9f2c,
 1885-berufe-362-011,möglich,1911,"Vetter, Johann",,101.34,,ptt:P-260-1_3_1911:9657,e9e6e540582,
 1885-berufe-362-020,wahrscheinlich,1909,"Wehrli, Karl",Glasmalergasse 5,35,,ptt:P-260-1_Zuerich_1909:9688,e6f38eaa009,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0325.jp2/full/max/0/default.jpg
 1885-berufe-362-074,möglich,1909,"Wollstatt, L.",Hornergasse 13,3457,,ptt:P-260-1_Zuerich_1909:10021,e5d070aaefd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0333.jp2/full/max/0/default.jpg
@@ -3369,6 +3371,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1902-berufe-575-012,wahrscheinlich,1909,"Gianella, Felix",Fraumünsterstrasse 14,5552,,ptt:P-260-1_Zuerich_1909:3227,e92859aa072,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0165.jp2/full/max/0/default.jpg
 1902-berufe-575-018,sicher,1909,"Mantel, Jules",Marktgasse 10,2342,,ptt:P-260-1_Zuerich_1909:5614,ec776f2c959,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0225.jp2/full/max/0/default.jpg
 1902-berufe-575-020,wahrscheinlich,1909,"Meyer-Buck, Th.",Kirchgasse 2,875,,ptt:P-260-1_Zuerich_1909:5878,ea469aebb5d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0231.jp2/full/max/0/default.jpg
+1902-berufe-575-022,wahrscheinlich,1911,"Meyer, Sibler & Co.",,,,ptt:P-260-1_3_1911:6312,e0bd80f9f2c,
 1902-berufe-575-026,sicher,1909,"Ruppert, Singer & Cie.",Kanzleistrasse 57,716,,ptt:P-260-1_Zuerich_1909:7538,eafbbbb2b27,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0272.jp2/full/max/0/default.jpg
 1902-berufe-575-027,wahrscheinlich,1909,"Sibler, Emil",kl. Werdgasse 35,3405,,ptt:P-260-1_Zuerich_1909:8335,ecfa2c8e338,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0291.jp2/full/max/0/default.jpg
 1902-berufe-575-030,wahrscheinlich,1909,"Berbig, F.",Schulhausstrasse 8,431,,ptt:P-260-1_Zuerich_1909:1142,e53af66f8b3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0112.jp2/full/max/0/default.jpg
@@ -3682,6 +3685,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1902-berufe-591-053,sicher,1909,Ganter & Co.,Weinplatz,3180,,ptt:P-260-1_Zuerich_1909:3067,e2c504727dd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0161.jp2/full/max/0/default.jpg
 1902-berufe-591-055,wahrscheinlich,1909,"Mattle, G.",Militärstrasse 111,2647,,ptt:P-260-1_Zuerich_1909:5664,e3eb0e135d2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0226.jp2/full/max/0/default.jpg
 1902-berufe-591-056,wahrscheinlich,1909,"Meyer-Buck, Th.",Kirchgasse 2,875,,ptt:P-260-1_Zuerich_1909:5878,ea469aebb5d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0231.jp2/full/max/0/default.jpg
+1902-berufe-591-057,wahrscheinlich,1911,"Meyer, Sibler & Co.",,,,ptt:P-260-1_3_1911:6312,e0bd80f9f2c,
 1902-berufe-591-058,wahrscheinlich,1909,"Sibler, Emil",kl. Werdgasse 35,3405,,ptt:P-260-1_Zuerich_1909:8335,ecfa2c8e338,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0291.jp2/full/max/0/default.jpg
 1902-berufe-591-059,sicher,1911,"Bär, Heinr.",,14.50,,ptt:P-260-1_3_1911:412,e3c1e64471e,
 1902-berufe-591-064,wahrscheinlich,1909,"Belser, G.",Weststrasse 72,3360,,ptt:P-260-1_Zuerich_1909:1113,e4f0597f04c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0111.jp2/full/max/0/default.jpg
@@ -5695,7 +5699,6 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1904-berufe-516-077,sicher,1909,"Krone, G. A. Weilenmann",Kasernenstrasse 4,3410,,ptt:P-260-1_Zuerich_1909:4140,eed00c5e1e9,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0187.jp2/full/max/0/default.jpg
 1904-berufe-516-079,wahrscheinlich,1910,"Limmathof, H.",Niederdorfstrasse 92,3984,,ptt:P-260-1_Zuerich_1910:4225,ef25f076726,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1904-berufe-516-080,wahrscheinlich,1909,Limmatquai,Limmatquai 84,49,,ptt:P-260-1_Zuerich_1909:4145,e76c7cb47f7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
-1904-berufe-516-081,sicher,1912,"Linde Oberstrass, (A. Güller)",,48.09,,ptt:P-260-1_3_1912:20689,eed9fec3b80,
 1904-berufe-516-082,wahrscheinlich,1910,"Linde, L.",Zeughausstrasse 61,365,,ptt:P-260-1_Zuerich_1910:4227,e105e6d4e35,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1904-berufe-516-083,sicher,1910,"Linthescher, A.",Lintheschergasse 21,3764,,ptt:P-260-1_Zuerich_1910:7314,ec91344a478,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0268.jp2/full/max/0/default.jpg
 1904-berufe-516-084,wahrscheinlich,1909,Löwen-Kinematograph,Rennweg 13,5158,,ptt:P-260-1_Zuerich_1909:5489,e4ea22eac19,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0222.jp2/full/max/0/default.jpg
@@ -6177,6 +6180,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1904-berufe-537-121,sicher,1909,Ganter & Co.,Weinplatz,3180,,ptt:P-260-1_Zuerich_1909:3067,e2c504727dd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0161.jp2/full/max/0/default.jpg
 1904-berufe-538-001,wahrscheinlich,1909,"Heinrich, Alfr.",Selnaustrasse 50,3386,,ptt:P-260-1_Zuerich_1909:3814,e53f37543c2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0180.jp2/full/max/0/default.jpg
 1904-berufe-538-003,wahrscheinlich,1909,"Meyer-Buck, Th.",Kirchgasse 2,875,,ptt:P-260-1_Zuerich_1909:5878,ea469aebb5d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0231.jp2/full/max/0/default.jpg
+1904-berufe-538-004,wahrscheinlich,1911,"Meyer, Sibler & Co.",,,,ptt:P-260-1_3_1911:6312,e0bd80f9f2c,
 1904-berufe-538-006,sicher,1909,"Wiederkehr, Kasp.",Spiegelgasse 27,2280,,ptt:P-260-1_Zuerich_1909:9884,ea1a5666e59,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0330.jp2/full/max/0/default.jpg
 1904-berufe-538-007,sicher,1909,"Winkler, Jak.",Kreuzplatz 7,474,,ptt:P-260-1_Zuerich_1909:9952,eb70a9ed990,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0331.jp2/full/max/0/default.jpg
 1904-berufe-538-008,name,1909,"Winkler, Ad.",Weinbergstrasse 117,4748,,ptt:P-260-1_Zuerich_1909:9949,eb6fa70af8d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0331.jp2/full/max/0/default.jpg
@@ -9242,7 +9246,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1905-berufe-543-033,sicher,1909,"Krone, B. Marty-Feusi",Schaffhauserstrasse,2629,,ptt:P-260-1_Zuerich_1909:4141,e668890d073,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0187.jp2/full/max/0/default.jpg
 1905-berufe-543-034,sicher,1909,"Krone, G. A. Weilenmann",Kasernenstrasse 4,3410,,ptt:P-260-1_Zuerich_1909:4140,eed00c5e1e9,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0187.jp2/full/max/0/default.jpg
 1905-berufe-543-036,wahrscheinlich,1910,"Limmathof, H.",Niederdorfstrasse 92,3984,,ptt:P-260-1_Zuerich_1910:4225,ef25f076726,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
-1905-berufe-543-038,möglich,1909,Linde Oberstrass,Universitätsstrasse,4809,,ptt:P-260-1_Zuerich_1909:4147,e9c01f1db8d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
+1905-berufe-543-038,möglich,1913,"Linde, (J. Ammann)",,48.09,,ptt:P-260-1_3_1913:25640,e25921bf161,
 1905-berufe-543-039,sicher,1910,"Linde, L.",Zeughausstrasse 61,365,,ptt:P-260-1_Zuerich_1910:4227,e105e6d4e35,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1905-berufe-543-041,möglich,1910,Löwen-Kinematograph Rennweg,Rennweg 13,7506,,ptt:P-260-1_Zuerich_1910:5649,e3736691f65,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0227.jp2/full/max/0/default.jpg
 1905-berufe-543-042,sicher,1910,"Merkur, A.",Schützengasse 1,3929,,ptt:P-260-1_Zuerich_1910:4230,e3f169b431a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
@@ -25987,7 +25991,6 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1909-berufe-618-031,nummer,1909,"Duschanek, Karl",Glärnischstrasse 40,2053,2053,ptt:P-260-1_Zuerich_1909:2233,e0bff60f772,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0139.jp2/full/max/0/default.jpg
 1909-berufe-618-038,nummer,1911,"Städt. Gaswerk, Installationsgeschäft",,6.43,643,ptt:P-260-1_3_1911:3065,e7eac8babef,
 1909-berufe-618-062,nummer,1909,"Bodan, Jean Eberhard",Usteristrasse 19,3615,3615,ptt:P-260-1_Zuerich_1909:4115,e8e55920a65,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0187.jp2/full/max/0/default.jpg
-1909-berufe-619-001,sicher,1912,"Linde Oberstrass, (A. Güller)",,48.09,,ptt:P-260-1_3_1912:20689,eed9fec3b80,
 1909-berufe-619-002,sicher,1910,"Linde, L.",Zeughausstrasse 61,365,,ptt:P-260-1_Zuerich_1910:4227,e105e6d4e35,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1909-berufe-619-003,sicher,1910,"Linth-Escher, Aug.",Lintheschergasse 21,3764,,ptt:P-260-1_Zuerich_1910:4229,e4977b42a1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1909-berufe-619-004,wahrscheinlich,1909,Löwen-Kinematograph,Rennweg 13,5158,,ptt:P-260-1_Zuerich_1909:5489,e4ea22eac19,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0222.jp2/full/max/0/default.jpg
@@ -30654,7 +30657,6 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-berufe-661-053,sicher,1910,"Krone, B.",Schaffhauserstrasse,2629,,ptt:P-260-1_Zuerich_1910:4222,e668890d073,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1910-berufe-661-056,wahrscheinlich,1910,"Limmathof, H.",Niederdorfstrasse 92,3984,,ptt:P-260-1_Zuerich_1910:4225,ef25f076726,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1910-berufe-661-057,sicher,1910,"Limmatquai, G.",Limmatquai 84,49,,ptt:P-260-1_Zuerich_1910:4226,e1d2b0a0404,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
-1910-berufe-661-058,sicher,1912,"Linde Oberstrass, (A. Güller)",,48.09,,ptt:P-260-1_3_1912:20689,eed9fec3b80,
 1910-berufe-661-059,sicher,1910,"Linde, L.",Zeughausstrasse 61,365,,ptt:P-260-1_Zuerich_1910:4227,e105e6d4e35,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1910-berufe-661-060,wahrscheinlich,1910,"Linthescher, A.",Lintheschergasse 21,3764,,ptt:P-260-1_Zuerich_1910:7314,ec91344a478,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0268.jp2/full/max/0/default.jpg
 1910-berufe-661-061,wahrscheinlich,1909,Löwen-Kinematograph,Rennweg 13,5158,,ptt:P-260-1_Zuerich_1909:5489,e4ea22eac19,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0222.jp2/full/max/0/default.jpg
@@ -35807,7 +35809,6 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1911-berufe-690-012,sicher,1910,"Krone, B.",Schaffhauserstrasse,2629,,ptt:P-260-1_Zuerich_1910:4222,e668890d073,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1911-berufe-690-015,wahrscheinlich,1910,"Limmathof, H.",Niederdorfstrasse 92,3984,,ptt:P-260-1_Zuerich_1910:4225,ef25f076726,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1911-berufe-690-016,sicher,1910,"Limmatquai, G.",Limmatquai 84,49,,ptt:P-260-1_Zuerich_1910:4226,e1d2b0a0404,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
-1911-berufe-690-017,sicher,1912,"Linde Oberstrass, (A. Güller)",,48.09,,ptt:P-260-1_3_1912:20689,eed9fec3b80,
 1911-berufe-690-018,sicher,1910,"Linde, L.",Zeughausstrasse 61,365,,ptt:P-260-1_Zuerich_1910:4227,e105e6d4e35,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1911-berufe-690-019,wahrscheinlich,1912,"Löwen-Kinematograph, Rennweg 13",,75.06,,ptt:P-260-1_3_1912:25253,e4ea22eac19,
 1911-berufe-690-021,wahrscheinlich,1909,Merkur,Schützengasse 1,3929,,ptt:P-260-1_Zuerich_1909:4149,e6fc2b1a404,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
@@ -75334,6 +75335,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1902-einwohner-314-007,wahrscheinlich,1909,"Meyer-Peter, H.",Sophienstrasse 16,3674,,ptt:P-260-1_Zuerich_1909:5903,e353e3f6ac6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0232.jp2/full/max/0/default.jpg
 1902-einwohner-315-001,sicher,1909,"Meyer-Wirz, Carl",Seefeldstrasse 70,993,,ptt:P-260-1_Zuerich_1909:5916,e64ae19d27e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0232.jp2/full/max/0/default.jpg
 1902-einwohner-315-014,sicher,1909,Meyer-Müller & Co.,Stampfenbachstrasse 6,503,,ptt:P-260-1_Zuerich_1909:5899,edf80b7e957,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0232.jp2/full/max/0/default.jpg
+1902-einwohner-315-015,wahrscheinlich,1911,"Meyer, Sibler & Co.",,,,ptt:P-260-1_3_1911:6312,e0bd80f9f2c,
 1902-einwohner-315-020,sicher,1913,"Meyer & Wolff,, Schaffhauser Wäschefabrik",,56.24,,ptt:P-260-1_3_1913:27906,eeb48aa135f,
 1902-einwohner-315-026,sicher,1909,"Meyer-Hoffmann, F.",Seidengasse 14,7852,,ptt:P-260-1_Zuerich_1909:5890,ea92b014559,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0231.jp2/full/max/0/default.jpg
 1902-einwohner-315-028,sicher,1909,"Meyer, J. J.",Rämistrasse 2,731,,ptt:P-260-1_Zuerich_1909:5873,e22c60c41d4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0231.jp2/full/max/0/default.jpg
