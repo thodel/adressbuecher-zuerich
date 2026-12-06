@@ -30,6 +30,8 @@ ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
 - **1877** übernommen am 6.12.2026 (31e65b8, Stichprobe 19/20). Die Zuordnung der Seiten traf das Ende des Berufsregisters nicht: S. 298–301
   (Wirthschaften bis Wollenwaaren) hielt qwen für Einwohner, sie wurden darum nicht gelesen. Bei den nächsten Bänden das Ende des
   Berufsregisters am Bild prüfen; fehlende Seiten wie die Lücken 1901–1940 mit Gemini nachlesen (`scripts/gemini/`).
+- **1878** übernommen am 6.12.2026 (Stichprobe 17/20). Seitenzuordnung diesmal richtig (Einwohner S. 14–254, Berufe S. 276–337), alle
+  Seiten sauber beendet. Die kleingedruckten Teilhaberzeilen unter Firmen nimmt qwen zum Teil als eigene Einträge ohne Adresse.
 - Danach warten noch die Bände von Strom A ab 1921; dafür den cron auf den Wochenlauf ohne `--years` zurückstellen.
 
 ## Ablauf

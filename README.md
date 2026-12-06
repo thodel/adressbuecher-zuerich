@@ -10,6 +10,7 @@ Telefonbüchern und den anderen Adressbüchern verknüpft werden.
 | 1867, D. Hintermeister, 2. Aufl. (Fraktur) | 232 | 5 984 | 6 738 | Einwohner 61–151, Berufe 152–222 |
 | 1875, Orell Füssli | 418 | 15 511 | 4 247 | Einwohner 9–222, Berufe 225–272 |
 | 1877, Orell Füssli | 476 | 18 368 | 4 851 | Einwohner 7–243, Berufe 247–301 (S. 247, 298–301 fehlen) |
+| 1878, Orell Füssli | 503 | 20 883 | 5 906 | Einwohner 14–254, Berufe 276–337 |
 | 1885, Orell Füssli | 574 | 27 360 | 7 424 | Einwohner 15–320, Berufe 335–415 |
 | 1900 | 768 | 60 729 | – | Einwohner 33–534 (kein Berufsregister im Band) |
 | 1901 | 1 084 | 64 102 | 12 347 | Einwohner 33–570, Berufe 577–689 |
@@ -125,6 +126,7 @@ prüft Strasse, Hausnummer und Familienname.
 - **1918:** wie 1917 (Kreis 1–8 vor der Strasse, Antiqua). Einwohner S. 31–700 (Spaltenseite 1 bis 668, «Zwink»; darunter Zierleiste), Berufsregister S. 709–922 (Spaltenseite 3 bis 216, «Zuschneide-Schulen»; darunter Zierleiste). S. 701–708 sind Inseratseiten. Liegt ausserhalb des Zeitfensters von Vernetzte Schweiz (1860–1914).
 - **1919:** wie 1918 (Kreis 1–8 vor der Strasse, Antiqua). Einwohner S. 33–700 (Spaltenseite 1 bis 668, «Zwink»; darunter Inserat), Berufsregister S. 709–926 (Spaltenseite 3 bis 220, «Zuschneide-Schulen»). S. 701–708 sind Inseratseiten, S. 927 Inserat. Liegt ausserhalb des Zeitfensters von Vernetzte Schweiz (1860–1914).
 - **1877:** Orell Füssli, Antiqua, gelesen auf tei im Wochenlauf 1877–1899 (Seiten über IIIF der ZB). Wie 1875/1885 steht die alte Gemeinde hinter der Hausnummer, oft mit dem Stockwerk dazwischen («Trittlig. 26 III Z.»). Einwohner S. 7–243 (Spaltenseite 1 «Aarburg» bis 237 «Zyniker»), S. 244–246 Hinweise der Redaktion; Berufsregister S. 247 («Advokaten») bis S. 301 («Wollenwaaren»), S. 302 Titel des Geschäfts-Anzeigers. **Es fehlen** S. 247 (Lesung ohne Schlusszeile) und S. 298–301 (Wirthschaften bis Wollenwaaren; der Wochenlauf hatte sie den Einwohnern zugeordnet und nicht gelesen), zusammen rund 500 Einträge des Berufsregisters. Einwohner-Seiten ohne Schlusszeile: S. 29, 62, 93, 116, 158, 181. Telefon gibt es 1877 noch nicht. Stichprobe (Seed 1877, `data/review/weekly_1877.csv`): 19 von 20 in allen Feldern richtig («Vordeldorf» für «Vorderdorf»).
+- **1878:** Orell Füssli, Antiqua, gelesen auf tei im Wochenlauf 1877–1899 (Seiten über IIIF der ZB). Gemeinde hinter der Hausnummer, oft mit dem Stockwerk dazwischen, wie 1877. S. 13 Abkürzungen; Einwohner S. 14–254 (Spaltenseite 1 «Aarburg» bis 241 «Zyniker»), S. 255 Avis der Redaktion, S. 256–275 Inserate und «Zur Notiz»; Berufsregister S. 276–337 (Spaltenseite 245 «Advocaten» bis 306 «Zuckerwaaren en gros»), S. 338 Inserat. Alle 303 Seiten endeten sauber. Unter Firmen stehen in kleiner Schrift die Teilhaber («Richard Sibler, Josef Sibler, Otto Meier.»); das Modell nahm sie zum Teil als eigene Einträge ohne Adresse. Stichprobe (Seed 1878, `data/review/weekly_1878.csv`): 17 von 20 in allen Feldern richtig (eine Teilhaberzeile, «Riedstr» für «Riedtstr.», einmal Hausnummer und Gemeinde in der Strasse).
 - **1905, 1906 und 1908:** gelesen mit `gemini-3.8-flash` (Google, 3.12.2026), weil die Lesung mit qwen dreimal unter 80 % blieb (zuletzt 15, 14 und
   15 von 20 richtig, `data/review/regeln_2026-11-27/`). Alle 1 845 Seiten endeten sauber; Kosten 23.72 $ im Stapelbetrieb, dazu 0.70 $ für die Probe.
   Text und Felder kommen von Gemini (`data/gemini/<Jahr>/`), Telefon und Gewerbe-Verband von der qwen-Lesung, weil Gemini die Zeichen vor dem Namen
@@ -178,11 +180,11 @@ Wintsch»; «— & Schermuly» war der Vorname); der Zeilentrennstrich im Beruf 
 
 ## Gemeinden
 
-- **1859, 1867, 1875, 1877 und 1885** nennen die Stadt und die Ausgemeinden (1875: Aussersihl, Enge, Fluntern,
+- **1859, 1867, 1875, 1877, 1878 und 1885** nennen die Stadt und die Ausgemeinden (1875: Aussersihl, Enge, Fluntern,
   Hirslanden, Hottingen, Oberstrass, Riesbach, Unterstrass, Wiedikon). Sie sind seit der
   Eingemeindung 1893 Teil der Stadt; `municipality` ist darum überall «Zürich». Die alte Gemeinde
   steht im Text des Eintrags («… Rankstrasse 77 R.»), die Hausnummern sind die der alten Gemeinde.
-  1877 steht oft das Stockwerk (römisch) dazwischen («Trittlig. 26 III Z.»); es gehört weder in `building_no` noch in `district`.
+  1877 und 1878 steht oft das Stockwerk (römisch) dazwischen («Trittlig. 26 III Z.»); es gehört weder in `building_no` noch in `district`.
 - **1900–1913 und 1914–1945** nennen den Stadtkreis vor der Strasse (1900–1913: I–V, 1914–1930: 1–8, 1935–1945: 1–11); `street_raw` steht ohne ihn,
   `district` mit ihm. 1914 setzte das Modell oft den Kreis als Hausnummer («4 Zeughausstr. 29» → 4); `convert.py`
   nimmt dann die Nummer aus der gedruckten Zeile (12 015 Einträge).

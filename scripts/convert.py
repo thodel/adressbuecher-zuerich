@@ -61,7 +61,7 @@ OLD = {"Z": "Zürich", "Zürich": "Zürich", "A": "Aussersihl", "Aussersihl": "A
        "W": "Wiedikon", "Wiedikon": "Wiedikon", "Hli": "Hirslanden"}
 # 1877–1880 steht zum Teil das Stockwerk (römisch) zwischen Hausnummer und Gemeinde: «Trittlig. 26 III Z.»
 FLOOR = r"(?:I{1,3}|IV|VI?)"
-OLD_VOLS = ("1875", "1877", "1885")
+OLD_VOLS = ("1875", "1877", "1878", "1885")
 KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
@@ -84,6 +84,10 @@ SECTIONS = {
     # Hinweise der Redaktion; Berufe ab S. 247 («Advokaten») bis S. 301 («Wollenwaaren»), S. 302 Titel des Geschäfts-Anzeigers.
     # Nicht gelesen: S. 247 (ohne Schlusszeile) und S. 298–301 (vom Wochenlauf als Einwohner eingeordnet).
     "1877": [("einwohner", 7, 243), ("berufe", 247, 301)],
+    # 1878 (Wochenlauf, Grenzen am Bild 06.12.2026): S. 13 Abkürzungen; S. 14 = Spaltenseite 1 («Aarburg»), S. 254 = 241 endet mit
+    # «Zyniker»; S. 255 Avis, bis S. 275 Inserate und «Zur Notiz»; Berufe S. 276 = 245 («Advocaten») bis S. 337 = 306
+    # («Zuckerwaaren en gros»), S. 338 Inserat.
+    "1878": [("einwohner", 14, 254), ("berufe", 276, 337)],
     "1885": [("einwohner", 15, 320), ("berufe", 335, 415)],
     "1900": [("einwohner", 33, 534)],  # ohne Berufsregister
     # S. 30–32: Inserate; S. 570 endet mit dem «Avis» der Redaktion; S. 571–576: Inserate und Titel der II. Abteilung

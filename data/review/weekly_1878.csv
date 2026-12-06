@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1878,1,1878-einwohner-152-035,Sibler,Richard,,,,,,152,0,"Teilhaberzeile unter einer Firma («Richard Sibler, Josef Sibler, Otto Meier.»), kein eigener Eintrag"
+1878,2,1878-einwohner-064-043,Faber,Wilh,Tapezirermstr.,Predigerg,20,Zürich,,64,1,
+1878,3,1878-berufe-314-108,Bauer,Ferd,,Schipfe,43,Zürich,,314,1,
+1878,4,1878-einwohner-102-002,Hilpert,Dion,Schustermeister,Giesshübel,348,Wiedikon,,102,1,
+1878,5,1878-einwohner-076-079,Gassmann,Rud,Wegknecht,Riedstr,59,Riesbach,,76,0,"gedruckt «Riedtstr.», gelesen «Riedstr»"
+1878,6,1878-einwohner-059-016,Egli,Heinr,Ausläufer,Arb.-Wohn,477,Aussersihl,,59,1,
+1878,7,1878-einwohner-093-010,Hämig,Gottfr,Holz- u. Kohlenhandel,Hallenstr,13,Riesbach,,93,1,
+1878,8,1878-einwohner-216-073,Stockar,Dr. Conr,Bezirksrichter,Utog,2,Zürich,,216,1,
+1878,9,1878-einwohner-086-080,Guggenbühl,Joh,Kuttler,Sihlfeld,89,Wiedikon,,86,1,
+1878,10,1878-einwohner-024-086,Baumann,Wittwe,Bäckerei,n. Landstr,31 b,Oberstrass,,24,1,
+1878,11,1878-einwohner-092-010,Hafner,Ver,Landwirthin,Milchbuck,52 a,Unterstrass,,92,1,
+1878,12,1878-einwohner-215-028,Steinmann,Joh,Cassier der N.-O.-B.,Sihlhallestr. 543 III A,543,Aussersihl,,215,0,"street_raw enthält Hausnummer, Stockwerk und Gemeinde («Sihlhallestr. 543 III A»)"
+1878,13,1878-einwohner-198-086,Schoch,Ado,Eisenhandlg.,Kirchg,16,Zürich,,198,1,
+1878,14,1878-einwohner-147-054,Meier,Conr,Handlanger,Bühl,96,Unterstrass,,147,1,
+1878,15,1878-einwohner-052-011,Dahl,Jac,Feilenhauer,in Gassen,11,Zürich,,52,1,
+1878,16,1878-berufe-279-057,Brändli,A,,Schlosserg,1,Zürich,,279,1,
+1878,17,1878-einwohner-219-029,Stucki,Sus,Part.,Seilergr,13,Zürich,,219,1,
+1878,18,1878-berufe-321-014,Rusterholz,Friedr,,alt. Spital,16,Zürich,,321,1,
+1878,19,1878-einwohner-061-035,Elsinger,Joh. Rob,Handelsmann,b. d. Spannweid,97,Unterstrass,,61,1,
+1878,20,1878-berufe-327-004,Gossauer,Heinr,,Ottenweg,20,Riesbach,,327,1,
