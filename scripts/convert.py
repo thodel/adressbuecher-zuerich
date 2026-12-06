@@ -58,7 +58,10 @@ OLD = {"Z": "Zürich", "Zürich": "Zürich", "A": "Aussersihl", "Aussersihl": "A
        "Hirs": "Hirslanden", "Hirslanden": "Hirslanden", "Ho": "Hottingen", "Hottingen": "Hottingen",
        "O": "Oberstrass", "Oberstr": "Oberstrass", "Oberstrass": "Oberstrass", "R": "Riesbach", "Riesb": "Riesbach",
        "Riesbach": "Riesbach", "U": "Unterstrass", "Unterstr": "Unterstrass", "Unterstrass": "Unterstrass",
-       "W": "Wiedikon", "Wiedikon": "Wiedikon"}
+       "W": "Wiedikon", "Wiedikon": "Wiedikon", "Hli": "Hirslanden"}
+# 1877–1880 steht zum Teil das Stockwerk (römisch) zwischen Hausnummer und Gemeinde: «Trittlig. 26 III Z.»
+FLOOR = r"(?:I{1,3}|IV|VI?)"
+OLD_VOLS = ("1875", "1877", "1885")
 KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
@@ -77,6 +80,10 @@ SECTIONS = {
     "1859": [("einwohner", 77, 263), ("berufe", 265, 394)],  # Fraktur; davor das Häuserverzeichnis
     "1867": [("einwohner", 61, 151), ("berufe", 152, 222)],  # Fraktur (Hintermeister, 2. Aufl.)
     "1875": [("einwohner", 9, 222), ("berufe", 225, 272)],
+    # 1877 (Wochenlauf, Grenzen am Bild 06.12.2026): S. 7 = Spaltenseite 1 («Aarburg»), S. 243 endet mit «Zyniker»; S. 244–246
+    # Hinweise der Redaktion; Berufe ab S. 247 («Advokaten») bis S. 301 («Wollenwaaren»), S. 302 Titel des Geschäfts-Anzeigers.
+    # Nicht gelesen: S. 247 (ohne Schlusszeile) und S. 298–301 (vom Wochenlauf als Einwohner eingeordnet).
+    "1877": [("einwohner", 7, 243), ("berufe", 247, 301)],
     "1885": [("einwohner", 15, 320), ("berufe", 335, 415)],
     "1900": [("einwohner", 33, 534)],  # ohne Berufsregister
     # S. 30–32: Inserate; S. 570 endet mit dem «Avis» der Redaktion; S. 571–576: Inserate und Titel der II. Abteilung
@@ -265,6 +272,15 @@ def kreis_from_text(volume: str, text: str, street: str) -> tuple[str, str]:
     return (m.group(1), "") if m else ("", "")
 
 
+def old_number(no: str) -> str:
+    """Hausnummer bis 1892 ohne Stockwerk und Gemeinde dahinter: «433 II A» → «433», «26 III» → «26», «68a» bleibt."""
+    no = no.strip()
+    m = re.fullmatch(rf"(.*?\d\s?[a-z]?)(?:\s+{FLOOR}\.?)?(?:\s+([A-ZÄÖÜ][a-zäöü]{{0,3}})\.?)?", no)
+    if not m or (m.group(2) and m.group(2) not in OLD) or m.group(1) == no:
+        return no
+    return m.group(1)
+
+
 def district(volume: str, r: dict, number: str, kreis: str) -> str:
     """Gebiet in der Stadt, wie gedruckt (siehe OLD, KREIS); leer, wenn nichts dasteht."""
     d = r.get("district", "").strip(" .")
@@ -276,12 +292,13 @@ def district(volume: str, r: dict, number: str, kreis: str) -> str:
             if rx.search(r["text"]) or rx.search(d):
                 return name
         return ""
-    if volume in ("1875", "1885"):
+    if volume in OLD_VOLS:
+        d = re.sub(rf"^{FLOOR}\s+", "", d).strip(" .")
         if d in OLD:
             return OLD[d]
         text, no = r["text"], number
         i = text.rfind(no) if no else -1
-        m = re.match(r"[\s.]*([A-ZÄÖÜ][a-zäöü]{0,11})\.?", text[i + len(no):]) if i >= 0 else None
+        m = re.match(rf"[\s.]*(?:{FLOOR}\s+)?([A-ZÄÖÜ][a-zäöü]{{0,11}})\.?", text[i + len(no):]) if i >= 0 else None
         return OLD.get(m.group(1), "") if m else ""
     if volume in KREIS:
         k = kreis or (d if re.fullmatch(KREIS[volume], d) else "")
@@ -377,7 +394,10 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
         if not surname or too_long(surname, r["street"], r["dash_prefix"] == "1", r["text"]):
             stats["ohne Familienname"] += 1
             continue
-        street, number = clean_street(r["street"], r["building_no"], kreis=int(volume) >= 1893,
+        building_no = r["building_no"]
+        if 1875 <= int(volume) < 1893:  # «26 III», «26 III Z»: Stockwerk und alte Gemeinde gehören nicht zur Hausnummer
+            building_no = old_number(building_no)
+        street, number = clean_street(r["street"], building_no, kreis=int(volume) >= 1893,
                                       kreis_rx=KREIS_LEAD_1934 if int(volume) >= 1934 else KREIS_LEAD_OLD)
         kreis, printed_no = kreis_from_text(volume, r["text"], street)
         if kreis and number == kreis and printed_no and printed_no != kreis:

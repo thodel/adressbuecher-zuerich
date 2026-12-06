@@ -1028,7 +1028,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-237-007,1875,237,berufe,7,7,person,,0,Hertlin,,,,Conrad,,,,,,,1,,Trittligasse,4,,Geschäftsgagenten.,"qwen3.8-27b, Bild 2x",high,,"Hertlin, Conrad, Trittligasse 4 Zürich.",Zürich,,Zürich
 1875-berufe-237-008,1875,237,berufe,8,8,person,,0,Hess,,,,Joh. Rudolf,,,,,,,1,,Neustadtgasse,7,,Geschäftsgagenten.,"qwen3.8-27b, Bild 2x",high,,"Hess, Joh. Rudolf, Neustadtgasse 7 Zürich.",Zürich,,Zürich
 1875-berufe-237-009,1875,237,berufe,9,9,person,,0,Huber,,,,Joh. Jacob,,,,,,,1,,Limmatquai,76,,Geschäftsgagenten.,"qwen3.8-27b, Bild 2x",high,,"Huber, Joh. Jacob, Limmatquai 76 Zürich.",Zürich,,Zürich
-1875-berufe-237-010,1875,237,berufe,10,10,person,,0,Kunz,,Rebsamen,,Hs. Rud,,,,,,,1,,Bleicherw,10 E,,Geschäftsgagenten.,"qwen3.8-27b, Bild 2x",medium,,"Kunz-Rebsamen, Hs. Rud., Bleicherw. 10 E.",Zürich,surname_split,
+1875-berufe-237-010,1875,237,berufe,10,10,person,,0,Kunz,,Rebsamen,,Hs. Rud,,,,,,,1,,Bleicherw,10,,Geschäftsgagenten.,"qwen3.8-27b, Bild 2x",medium,,"Kunz-Rebsamen, Hs. Rud., Bleicherw. 10 E.",Zürich,surname_split,Enge
 1875-berufe-237-012,1875,237,berufe,12,12,person,,0,Meyer,,,,Heinrich,,,,,,,1,,Limmatquai,66,,Geschäftsgagenten.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Heinrich, Limmatquai 66 Zürich.",Zürich,,Zürich
 1875-berufe-237-013,1875,237,berufe,13,13,person,,0,Scheller,,,,Salomon,,,,,,,1,,Färbergasse,1,,Geschäftsgagenten.,"qwen3.8-27b, Bild 2x",high,,"Scheller, Salomon, Färbergasse 1 Zürich.",Zürich,,Zürich
 1875-berufe-237-014,1875,237,berufe,14,14,person,,0,Schmid,,Oschwald,,,,,,,,,1,,Hofstrasse,8,,Geschäftsgagenten.,"qwen3.8-27b, Bild 2x",medium,,"Schmid-Oschwald, Hofstrasse 8 Hottingen.",Zürich,surname_split,Hottingen
@@ -2511,7 +2511,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-252-111,1875,252,berufe,111,111,person,,0,Kost,,,,Balthasar,,,,,,,1,,Rüdenplatz,9,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Kost, Balthasar, Rüdenplatz 9 Zürich.",Zürich,,Zürich
 1875-berufe-253-001,1875,253,berufe,1,1,person,,0,Kretz,,,,Joh,,,,,,,1,,Rennweg,28,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Kretz, Joh., Rennweg 28 Zürich.",Zürich,,Zürich
 1875-berufe-253-002,1875,253,berufe,2,2,person,,0,Kronenberg,,,,Dominik,,,,,,,1,,zum Schönengrund 169 Oberstrass,,,Schneider.,"qwen3.8-27b, Bild 2x",medium,,"Kronenberg, Dominik, zum Schönengrund 169 Oberstrass.",Zürich,street_rare,
-1875-berufe-253-003,1875,253,berufe,3,3,person,,0,Krumm,,,,Jacob,,,,,,,1,,Unt. Plattenstrasse,1 F,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Krumm, Jacob, Unt. Plattenstrasse 1 F.",Zürich,,
+1875-berufe-253-003,1875,253,berufe,3,3,person,,0,Krumm,,,,Jacob,,,,,,,1,,Unt. Plattenstrasse,1,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Krumm, Jacob, Unt. Plattenstrasse 1 F.",Zürich,,Fluntern
 1875-berufe-253-004,1875,253,berufe,4,4,person,,0,Kuder,,,,Joh,,,,,,,1,,Niederdorfstrasse,2,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Kuder, Joh., Niederdorfstrasse 2 Zürich.",Zürich,,Zürich
 1875-berufe-253-005,1875,253,berufe,5,5,person,,0,Kuhn,,,,Heinrich,,,,,,,1,,Münstergasse,10,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Kuhn, Heinrich, Münster gasse 10 Zürich.",Zürich,,Zürich
 1875-berufe-253-006,1875,253,berufe,6,6,person,,0,Kuhn,,,,Jacob,,,,,,,1,,Ob. Wolfbach,52,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Kuhn, Jacob, Ob. Wolfbach 52 Hottingen.",Zürich,,Hottingen
@@ -2576,7 +2576,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1875-berufe-253-065,1875,253,berufe,65,65,person,,0,Schmid,,,,Bernhard,,,,,,,1,,Rüdenplatz,8,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schmid, Bernhard, Rüdenplatz 8 Zürich.",Zürich,,Zürich
 1875-berufe-253-066,1875,253,berufe,66,66,person,,0,Schmid,,,,Eduard,,,,,,,1,,Vordeldorf,50,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schmid, Eduard, Vordeldorf 50 Wiedikon.",Zürich,,Wiedikon
 1875-berufe-253-067,1875,253,berufe,67,67,person,,0,Schneider,,,,Carl Wilh,,,,,,,1,,"Engehof, Bleicher weg",317,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schneider, Carl Wilh., Engehof, Bleicher weg 317 Enge.",Zürich,,Enge
-1875-berufe-253-068,1875,253,berufe,68,68,person,,0,Schneider,,,,Caspar,,,,,,,1,,N. Plattenstrasse,10 F,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schneider, Caspar, N. Plattenstrasse 10 F.",Zürich,,
+1875-berufe-253-068,1875,253,berufe,68,68,person,,0,Schneider,,,,Caspar,,,,,,,1,,N. Plattenstrasse,10,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schneider, Caspar, N. Plattenstrasse 10 F.",Zürich,,Fluntern
 1875-berufe-253-069,1875,253,berufe,69,69,person,,0,Schneider,,,,Heinrich,,,,,,,1,,Hofstrasse,25,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schneider, Heinrich, Hofstrasse 25 Ho.",Zürich,,Hottingen
 1875-berufe-253-070,1875,253,berufe,70,70,firma,,0,Schneider,,Genossenschaft,,,,,,,,,1,,Frankengasse,25,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schneider - Genossenschaft, Frankengasse 25 Zürich.",Zürich,,Zürich
 1875-berufe-253-071,1875,253,berufe,71,71,person,,0,Schöffter,,,,Georg,,,,,,,1,,Neumarkt,3,,Schneider.,"qwen3.8-27b, Bild 2x",high,,"Schöffter, Georg, Neumarkt 3 Zürich.",Zürich,,Zürich

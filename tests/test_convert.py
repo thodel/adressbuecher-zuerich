@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from collections import Counter  # noqa: E402
 
-from convert import (CIRCLED, FOOTER, KREIS_LEAD_1934, MUNICIPALITY, PHONE_LEAD, SAME, clean_street, district,  # noqa: E402
+from convert import (CIRCLED, FOOTER, KREIS_LEAD_1934, MUNICIPALITY, PHONE_LEAD, SAME, clean_street, district, old_number,  # noqa: E402
                      kreis_from_text, municipality, own_surname, section_of, street_kreis)
 
 
@@ -38,6 +38,10 @@ class District(unittest.TestCase):
         self.assertEqual(district("1914", {"district": "", "text": ""}, "26", "6"), "Kreis 6")
         self.assertEqual(district("1900", {"district": "III", "text": ""}, "1", ""), "Kreis III")
         self.assertEqual(district("1885", {"district": "R.", "text": ""}, "77", ""), "Riesbach")
+        self.assertEqual([old_number(x) for x in ("433 II A", "26 III", "16 II Z.", "68a", "12 Hi", "5 b II R.")], ["433", "26", "16", "68a", "12", "5 b"])
+        # 1877: Stockwerk zwischen Hausnummer und Gemeinde
+        self.assertEqual(district("1877", {"district": "III Z.", "text": ""}, "26", ""), "Zürich")
+        self.assertEqual(district("1877", {"district": "", "text": "— Hs. Casp., Trittlig. 26 III Z."}, "26", ""), "Zürich")
         self.assertEqual(district("1875", {"district": "", "text": "Beuret, Schlosser, Wildbachstrasse 27 Riesbach."}, "27", ""), "Riesbach")
         self.assertEqual(district("1859", {"district": "", "text": ""}, "339 g", ""), "Grosse Stadt")
 

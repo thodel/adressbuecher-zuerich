@@ -239,7 +239,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-338-011,1885,338,berufe,11,11,person,,0,Wilhelm,,,,Jac,,,,Apotheker,,,1,,Usteristr,12,,Apotheker.,"qwen3.8-27b, Bild 2x",high,,"Wilhelm, Jac., Usteristr. 12 Z.",Zürich,,Zürich
 1885-berufe-338-012,1885,338,berufe,12,12,person,,0,Bühler,,Gonzenbach,,Joh,,,,Appreturgeschäft,,,1,,Zeltweg,54,,Appreturgeschäfte.,"qwen3.8-27b, Bild 2x",medium,,"Bühler-Gonzenbach, Joh., Zeltweg 54 Ho.",Zürich,surname_split,Hottingen
 1885-berufe-338-013,1885,338,berufe,13,13,person,,0,Dampfwäscherei Seefeld,,,,,,,,Dampfwäscherei,,,1,,Kreuzstr,,1,Appreturgeschäfte.,"qwen3.8-27b, Bild 2x",high,,"☎Dampfwäscherei Seefeld (A. Nüscheler), Kreuzstr. R.",Zürich,,Riesbach
-1885-berufe-338-014,1885,338,berufe,14,14,person,,0,Gottenkieny,,,,Heinr,,,,Appreturgeschäft,,,1,,Schanzengr,3,,Appreturgeschäfte.,"qwen3.8-27b, Bild 2x",high,,"Gottenkieny, Heinr., Schanzengr. 3 I E.",Zürich,,
+1885-berufe-338-014,1885,338,berufe,14,14,person,,0,Gottenkieny,,,,Heinr,,,,Appreturgeschäft,,,1,,Schanzengr,3,,Appreturgeschäfte.,"qwen3.8-27b, Bild 2x",high,,"Gottenkieny, Heinr., Schanzengr. 3 I E.",Zürich,,Enge
 1885-berufe-338-015,1885,338,berufe,15,15,firma,,0,Güsching & Wildholz,,,,,,,,Apprêteurs Lyonnais,,,1,,Gerechtigkeitsg,17,1,Appreturgeschäfte.,"qwen3.8-27b, Bild 2x",high,,"☎Güsching & Wildholz (Apprêteurs Lyonnais), Gerechtigkeitsg. 17 Z.",Zürich,,Zürich
 1885-berufe-338-016,1885,338,berufe,16,16,person,,0,Lussy,,,,Heinr,,,,Appreturgeschäft,,,1,,Gerberg,1,1,Appreturgeschäfte.,"qwen3.8-27b, Bild 2x",high,,"☎Lussy, Heinr., Gerberg. 1 Z.",Zürich,,Zürich
 1885-berufe-338-017,1885,338,berufe,17,17,person,,0,Schaad,,,,Conr,,,,Appreturgeschäft,,,1,,Wagnerg,5,1,Appreturgeschäfte.,"qwen3.8-27b, Bild 2x",high,,"☎Schaad, Conr., Wagnerg. 5 R.",Zürich,,Riesbach
@@ -248,13 +248,13 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-338-020,1885,338,berufe,20,20,firma,,0,Wyder & Schiller,,,,,,,,Appreturgeschäft,,,1,,Hafnerstr.-Sihlquai,75,1,Appreturgeschäfte.,"qwen3.8-27b, Bild 2x",high,,"☎Wyder & Schiller, Hafnerstr.-Sihlquai 75 A.",Zürich,,Aussersihl
 1885-berufe-338-021,1885,338,berufe,21,21,person,,0,Alder,,Bodmer,,Heinr,,,,Architect,,,1,,Höschg,55,,Architecten.,"qwen3.8-27b, Bild 2x",medium,,"Alder-Bodmer, Heinr., Höschg. 55 R.",Zürich,surname_split,Riesbach
 1885-berufe-338-022,1885,338,berufe,22,22,person,,0,Bär,,,,Conr,,,,Architect,,,1,,Flösserg,10,,Architecten.,"qwen3.8-27b, Bild 2x",high,,"Bär, Conr., Flösserg. 10 Z.",Zürich,,Zürich
-1885-berufe-338-023,1885,338,berufe,23,23,person,,0,Beckershaus,,,,H,,,,Architect,,,1,,unt. Höschg,36,,Architecten.,"qwen3.8-27b, Bild 2x",high,,"Beckershaus, H., unt. Höschg. 36 I R.",Zürich,,
+1885-berufe-338-023,1885,338,berufe,23,23,person,,0,Beckershaus,,,,H,,,,Architect,,,1,,unt. Höschg,36,,Architecten.,"qwen3.8-27b, Bild 2x",high,,"Beckershaus, H., unt. Höschg. 36 I R.",Zürich,,Riesbach
 1885-berufe-338-024,1885,338,berufe,24,24,person,,0,Bluntschli,,,,F,Prof.,,,Architect,,,1,,Parkringstr,15,,Architecten.,"qwen3.8-27b, Bild 2x",high,,"Bluntschli, F., Prof., Parkringstr. 15 E.",Zürich,,Enge
 1885-berufe-338-025,1885,338,berufe,25,25,person,,0,Boller,,,,Edw,,,,Architect,,,1,,Mühleg,27,,Architecten.,"qwen3.8-27b, Bild 2x",high,,"Boller, Edw., Mühleg. 27 Z.",Zürich,,Zürich
 1885-berufe-338-026,1885,338,berufe,26,26,person,,0,Boller,,,,Herm,,,,Architect,,,1,,Löwenstr,68,,Architecten.,"qwen3.8-27b, Bild 2x",high,,"Boller, Herm., Löwenstr. 68 Z.",Zürich,,Zürich
 1885-berufe-338-027,1885,338,berufe,27,27,person,,0,Bourcart,,,,J. J,,,,Architect,,,1,,Thalg,7,,Architecten.,"qwen3.8-27b, Bild 2x",high,,"Bourcart, J. J., Thalg. 7 Z.",Zürich,,Zürich
 1885-berufe-338-028,1885,338,berufe,28,28,person,,0,Brunner,,,,Ad. u. Fr,,,,Architect,,,1,,Akazienstr,8,,Architecten.,"qwen3.8-27b, Bild 2x",high,,"Brunner, Ad. u. Fr., Akazienstr. 8 R.",Zürich,,Riesbach
-1885-berufe-338-029,1885,338,berufe,29,29,person,,0,Brunner,,Staub,,Ado,,,,Architect,,,1,,Schanzengr,23,,Architecten.,"qwen3.8-27b, Bild 2x",medium,,"Brunner-Staub, Ado., Schanzengr. 23 I Z.",Zürich,surname_split,
+1885-berufe-338-029,1885,338,berufe,29,29,person,,0,Brunner,,Staub,,Ado,,,,Architect,,,1,,Schanzengr,23,,Architecten.,"qwen3.8-27b, Bild 2x",medium,,"Brunner-Staub, Ado., Schanzengr. 23 I Z.",Zürich,surname_split,Zürich
 1885-berufe-338-030,1885,338,berufe,30,30,firma,,0,Chiodera & Tschudy,,,,,,,,Architect,,,1,,Waagg,9,1,Architecten.,"qwen3.8-27b, Bild 2x",high,,"☎Chiodera & Tschudy, Waagg. 9 Z.",Zürich,,Zürich
 1885-berufe-338-031,1885,338,berufe,31,31,person,,0,Diener,,Hottinger,,Ernst,,,,Architect,,,1,,Hottingerstr,11,,Architecten.,"qwen3.8-27b, Bild 2x",medium,,"Diener-Hottinger, Ernst, Hottingerstr. 11 Ho.",Zürich,surname_split,Hottingen
 1885-berufe-338-032,1885,338,berufe,32,32,person,,0,Ernst,,,,Heinr,,,,Architect,,,1,,Hirschengr,1,1,Architecten.,"qwen3.8-27b, Bild 2x",high,,"☎Ernst, Heinr., Hirschengr. 1 Z.",Zürich,,Zürich
@@ -291,8 +291,8 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-338-063,1885,338,berufe,63,63,person,,0,Schudel,,,,Friedr,,,,Aerzte,,,1,,Asylstr,57,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Schudel, Friedr., Asylstr. 57 Ho.",Zürich,,Hottingen
 1885-berufe-338-064,1885,338,berufe,64,64,person,,0,Schulz,,,,Oscar Alfr,,,,Aerzte,,,1,,Gotthardstr,66,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Schulz, Oscar Alfr., Gotthardstr. 66 E.",Zürich,,Enge
 1885-berufe-338-065,1885,338,berufe,65,65,person,,0,Stadler,,,,Aug,,,,Aerzte,,,1,,Bleicherweg,17,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Stadler, Aug., Bleicherweg 17 Z.",Zürich,,Zürich
-1885-berufe-338-066,1885,338,berufe,66,66,person,,0,Stadler,,,,Jul,Professor,,,Aerzte,,,1,,Stadthauspl,31,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Stadler, Jul., Professor, Stadthauspl. 31 I Z.",Zürich,,
-1885-berufe-338-067,1885,338,berufe,67,67,person,,0,Ulrich,,Hausheer,,Casp,,,,Aerzte,,,1,,Gerechtigkeitsg,26,,Aerzte.,"qwen3.8-27b, Bild 2x",medium,,"Ulrich-Hausheer, Casp., Gerechtigkeitsg. 26 II Z.",Zürich,surname_split,
+1885-berufe-338-066,1885,338,berufe,66,66,person,,0,Stadler,,,,Jul,Professor,,,Aerzte,,,1,,Stadthauspl,31,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Stadler, Jul., Professor, Stadthauspl. 31 I Z.",Zürich,,Zürich
+1885-berufe-338-067,1885,338,berufe,67,67,person,,0,Ulrich,,Hausheer,,Casp,,,,Aerzte,,,1,,Gerechtigkeitsg,26,,Aerzte.,"qwen3.8-27b, Bild 2x",medium,,"Ulrich-Hausheer, Casp., Gerechtigkeitsg. 26 II Z.",Zürich,surname_split,Zürich
 1885-berufe-338-068,1885,338,berufe,68,68,person,,0,Waldmann,,Abegg,,Carl,,,,Aerzte,,,1,,Gabler,22,,Aerzte.,"qwen3.8-27b, Bild 2x",medium,,"Waldmann-Abegg, Carl, Gabler 22 E.",Zürich,surname_split,Enge
 1885-berufe-338-069,1885,338,berufe,69,69,person,,0,Wanner,,,,Friedr,,,,Aerzte,,,1,,Usteristr,10,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Wanner, Friedr., Usteristr. 10 Z.",Zürich,,Zürich
 1885-berufe-338-070,1885,338,berufe,70,70,person,,0,Weber,,,,Alfr,,,,Aerzte,,,1,,Neuenhofstr,14,1,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"☎Weber, Alfr., Neuenhofstr. 14 Z.",Zürich,,Zürich
@@ -302,16 +302,16 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-338-074,1885,338,berufe,74,74,person,,0,Welti,,Herzog,,Aug,,,,Aerzte,,,1,,Obmannamtsg,23,1,Aerzte.,"qwen3.8-27b, Bild 2x",medium,,"☎Welti-Herzog, Aug., Obmannamtsg. 23 Z.",Zürich,surname_split,Zürich
 1885-berufe-338-075,1885,338,berufe,75,75,person,,0,Wolff,,,,Casp,,,,Aerzte,,,1,,Gemeindestr,27,1,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"☎Wolff, Casp., Gemeindestr. 27 Ho.",Zürich,,Hottingen
 1885-berufe-338-076,1885,338,berufe,76,76,person,,0,Wolff,,,,Otto,,,,Aerzte,,,1,,Freiestr,294,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Wolff, Otto, Freiestr. 294 F.",Zürich,,Fluntern
-1885-berufe-338-077,1885,338,berufe,77,77,person,,0,Wülke,,,,Gust,,,,Aerzte,,,1,,Neumarkt,4,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Wülke, Gust., Neumarkt 4 II Z.",Zürich,,
+1885-berufe-338-077,1885,338,berufe,77,77,person,,0,Wülke,,,,Gust,,,,Aerzte,,,1,,Neumarkt,4,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Wülke, Gust., Neumarkt 4 II Z.",Zürich,,Zürich
 1885-berufe-338-078,1885,338,berufe,78,78,firma,,0,Zschokke & Cie.,,,,,,,,Aerzte,,,1,,Seideng,7,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Zschokke & Cie., Seideng. 7 Z.",Zürich,,Zürich
-1885-berufe-338-079,1885,338,berufe,79,79,person,,0,Zupfinger,,,,J. F,,,,Aerzte,,,1,,Seefeldstr,162,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Zupfinger, J. F., Seefeldstr. 162 II R.",Zürich,,
-1885-berufe-338-081,1885,338,berufe,81,81,person,,0,Abegg,,,,Friedr,Dr.,,,Zahnarzt,,,1,,Neumarkt,6,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Abegg, Dr. Friedr. (Zahnarzt), Neumarkt 6 I Z.",Zürich,,
+1885-berufe-338-079,1885,338,berufe,79,79,person,,0,Zupfinger,,,,J. F,,,,Aerzte,,,1,,Seefeldstr,162,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Zupfinger, J. F., Seefeldstr. 162 II R.",Zürich,,Riesbach
+1885-berufe-338-081,1885,338,berufe,81,81,person,,0,Abegg,,,,Friedr,Dr.,,,Zahnarzt,,,1,,Neumarkt,6,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Abegg, Dr. Friedr. (Zahnarzt), Neumarkt 6 I Z.",Zürich,,Zürich
 1885-berufe-338-082,1885,338,berufe,82,82,person,,0,Auchlin,,,,Theod,,,,Aerzte,,,1,,Vogelsangstr,27,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Auchlin, Theod., Vogelsangstr. 27 O. (7—8 u. 1 1/2—3.)",Zürich,,Oberstrass
 1885-berufe-338-083,1885,338,berufe,83,83,person,,0,Ausderau,,,,Carl,Dr.,,,Aerzte,,,1,,Nägelistr,3,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Ausderau, Dr. Carl, Nägelistr. 3 F. (11—12 1/2.)",Zürich,,Fluntern
 1885-berufe-338-084,1885,338,berufe,84,84,person,,0,Bach,,,,Wolfg,Dr.,,,Aerzte,,,1,,Zeltweg,56,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Bach, Dr. Wolfg., Zeltweg 56 Ho.",Zürich,,Hottingen
 1885-berufe-338-085,1885,338,berufe,85,85,person,,0,v. Beust,,,,Adolf,Dr.,,,Aerzte,,,1,,Merkurstr,6,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"v. Beust, Dr. Adolf, Merkurstr. 6 Ho. (1—3.)",Zürich,,Hottingen
-1885-berufe-338-086,1885,338,berufe,86,86,person,,0,Billetter,,,,H. J,Dr.,,,Zahnarzt,,,1,,Weinpl,3,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Billetter, Dr. H. J. (Zahnarzt), Weinpl. 3 I Z. (8—9.)",Zürich,,
-1885-berufe-338-087,1885,338,berufe,87,87,person,,0,Billetter,,Oertly,,Friedr,Dr.,,,Aerzte,,,1,,Bleicherweg,5,1,Aerzte.,"qwen3.8-27b, Bild 2x",medium,,"☎Billetter-Oertly, Dr. Friedr., Bleicherweg 5 I Z. (7—8 u. 1—2.)",Zürich,surname_split,
+1885-berufe-338-086,1885,338,berufe,86,86,person,,0,Billetter,,,,H. J,Dr.,,,Zahnarzt,,,1,,Weinpl,3,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Billetter, Dr. H. J. (Zahnarzt), Weinpl. 3 I Z. (8—9.)",Zürich,,Zürich
+1885-berufe-338-087,1885,338,berufe,87,87,person,,0,Billetter,,Oertly,,Friedr,Dr.,,,Aerzte,,,1,,Bleicherweg,5,1,Aerzte.,"qwen3.8-27b, Bild 2x",medium,,"☎Billetter-Oertly, Dr. Friedr., Bleicherweg 5 I Z. (7—8 u. 1—2.)",Zürich,surname_split,Zürich
 1885-berufe-338-088,1885,338,berufe,88,88,person,,0,Bleuler,,,,Rich,Dr.,,,Aerzte,,,1,,Langg,5,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Bleuler, Dr. Rich., Langg. 5 Ho. (1—2.)",Zürich,,Hottingen
 1885-berufe-338-089,1885,338,berufe,89,89,person,,0,Bloch,,,,Louis,,,,Aerzte,,,1,,Bahnhofstr,24,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Bloch, Louis, Bahnhofstr. 24 Z. (7 1/2—8 1/2 u. 1—3.)",Zürich,,Zürich
 1885-berufe-338-090,1885,338,berufe,90,90,person,,0,Brunner,,,,Gust,Dr.,,,Ohrenkrankheiten,,,1,,Seideng,17,,Aerzte.,"qwen3.8-27b, Bild 2x",high,,"Brunner, Dr. Gust. (Ohrenkrankheiten), Seideng. 17 Z. (8—9 u. 2—4.)",Zürich,,Zürich
@@ -1605,7 +1605,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-353-005,1885,353,berufe,5,5,person,,0,Schneeli,,,,Jda,,,,Damenschneiderin,,,1,,Rindermarkt,16,,Damenschneiderinnen,"qwen3.8-27b, Bild 2x",high,,"Schneeli, Jda, Rindermarkt 16 Z.",Zürich,,Zürich
 1885-berufe-353-006,1885,353,berufe,6,6,person,,0,Schüber,,,,Lina,,,,Damenschneiderin,,,1,,Merkurstr,25,1,Damenschneiderinnen,"qwen3.8-27b, Bild 2x",high,,"☎Schüber, Lina, Merkurstr. 25 Ho.",Zürich,,Hottingen
 1885-berufe-353-007,1885,353,berufe,7,7,person,,0,Schwander,,,,Anna Magdal,,,,Damenschneiderin,,,1,,Mainaustr,38,,Damenschneiderinnen,"qwen3.8-27b, Bild 2x",high,,"Schwander, Anna Magdal., Mainaustr. 38 R.",Zürich,,Riesbach
-1885-berufe-353-008,1885,353,berufe,8,8,person,,0,Sennhauser,,,,Elis,,,,Damenschneiderin,,,1,,Hohlg,23,,Damenschneiderinnen,"qwen3.8-27b, Bild 2x",medium,,"Sennhauser, Elis., Hohl g. 23 I F.",Zürich,street_rare,
+1885-berufe-353-008,1885,353,berufe,8,8,person,,0,Sennhauser,,,,Elis,,,,Damenschneiderin,,,1,,Hohlg,23,,Damenschneiderinnen,"qwen3.8-27b, Bild 2x",medium,,"Sennhauser, Elis., Hohl g. 23 I F.",Zürich,street_rare,Fluntern
 1885-berufe-353-009,1885,353,berufe,9,9,firma,,0,Sigrist,,,,B. & J. Gloor,,,,Damenschneiderin,,,1,,Strehlg,18,,Damenschneiderinnen,"qwen3.8-27b, Bild 2x",high,,"Sigrist, B. & J. Gloor, Strehlg. 18 Z.",Zürich,,Zürich
 1885-berufe-353-010,1885,353,berufe,10,10,person,,0,Speidel,,,,Anna,,,,Damenschneiderin,,,1,,Friedenstr,107,,Damenschneiderinnen,"qwen3.8-27b, Bild 2x",high,,"Speidel, Anna, Friedenstr. 107 O.",Zürich,,Oberstrass
 1885-berufe-353-011,1885,353,berufe,11,11,person,,0,Stäheli,,,,Luise,,,,Damenschneiderin,,,1,,Kroneng,13,,Damenschneiderinnen,"qwen3.8-27b, Bild 2x",high,,"Stäheli, Luise, Kroneng. 13 U.",Zürich,,Unterstrass
@@ -1833,7 +1833,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-355-059,1885,355,berufe,59,59,firma,,0,Egli & Cie.,,,,,,,,,,,1,,Kirchg,48,1,Farbwaren.,"qwen3.8-27b, Bild 2x",high,,"☎Egli & Cie., Kirchg. 48 Z.",Zürich,,Zürich
 1885-berufe-355-060,1885,355,berufe,60,60,person,,0,Finsler,,,,J,,,,,,,1,,Münsterg,18,1,Farbwaren.,"qwen3.8-27b, Bild 2x",high,,"☎Finsler, J., Münster g. 18 Z.",Zürich,,Zürich
 1885-berufe-355-061,1885,355,berufe,61,61,person,,0,Fissler,,,,Sal,,,,,,,1,,Spiegelg,11,,Farbwaren.,"qwen3.8-27b, Bild 2x",high,,"Fissler, Sal., Spiegelg. 11 Z.",Zürich,,Zürich
-1885-berufe-355-062,1885,355,berufe,62,62,person,,0,Gerner,,,,Georg,,,,,,,1,,Rennweg,59,,Farbwaren.,"qwen3.8-27b, Bild 2x",high,,"Gerner, Georg, Rennweg 59 I Z.",Zürich,,
+1885-berufe-355-062,1885,355,berufe,62,62,person,,0,Gerner,,,,Georg,,,,,,,1,,Rennweg,59,,Farbwaren.,"qwen3.8-27b, Bild 2x",high,,"Gerner, Georg, Rennweg 59 I Z.",Zürich,,Zürich
 1885-berufe-356-001,1885,356,berufe,1,1,firma,,0,Hafner & Ritter,,Ritter,,,,,,,,,1,,Bahnhofstr,74,,Farbwaaren.,"qwen3.8-27b, Bild 2x",high,,"Hafner & Ritter, Bahnhofstr. 74 Z.",Zürich,,Zürich
 1885-berufe-356-002,1885,356,berufe,2,2,firma,,0,Handschin & Scheller,,Scheller,,,,,,,,,1,,Neumarkt,6,1,Farbwaaren.,"qwen3.8-27b, Bild 2x",high,,"☎ Handschin & Scheller, Neumarkt 6 Z.",Zürich,,Zürich
 1885-berufe-356-003,1885,356,berufe,3,3,person,,0,Killinger,,,,F,,,,,,,1,,Löwenstr,54,,Farbwaaren.,"qwen3.8-27b, Bild 2x",high,,"Killinger, F., Löwenstr. 54 Z.",Zürich,,Zürich
@@ -2642,7 +2642,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-364-101,1885,364,berufe,101,101,person,,0,Ohngemach,,,,Wilh,,,,,,,1,,Berglistr,25,,Holzhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ohngemach, Wilh., Berglistr. 25 R.",Zürich,,Riesbach
 1885-berufe-364-102,1885,364,berufe,102,102,person,,0,Rast,,,,W,,,,,,,1,,Kirchg,50,,Holzhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rast, W., Kirchg. 50 Z.",Zürich,,Zürich
 1885-berufe-364-103,1885,364,berufe,103,103,person,,0,Rebmann,,,,Sal,,,,,,,1,,Zeltweg,63,,Holzhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Rebmann, Sal., Zeltweg 63 Ho.",Zürich,,Hottingen
-1885-berufe-365-001,1885,365,berufe,1,1,firma,,0,Rellstab & Sohn,,,,,,,,Holzhändler,,,1,,Seestr. 16 E. u. Limmatquai 28,16 E,,Holzhändler,"qwen3.8-27b, Bild 2x",medium,,"Rellstab & Sohn, Seestr. 16 E. u. Limmatquai 28 Z.",Zürich,street_rare,Zürich
+1885-berufe-365-001,1885,365,berufe,1,1,firma,,0,Rellstab & Sohn,,,,,,,,Holzhändler,,,1,,Seestr. 16 E. u. Limmatquai 28,16,,Holzhändler,"qwen3.8-27b, Bild 2x",medium,,"Rellstab & Sohn, Seestr. 16 E. u. Limmatquai 28 Z.",Zürich,street_rare,Zürich
 1885-berufe-365-002,1885,365,berufe,2,2,person,,0,Schellenberg,,,,Heinr,,,,Holzhändler,,,1,,Häringspl.,3,,Holzhändler,"qwen3.8-27b, Bild 2x",medium,,"Schellenberg, Heinr., Häringspl. 3 Z.",Zürich,street_rare,Zürich
 1885-berufe-365-003,1885,365,berufe,3,3,person,,0,Schenkel,,,,Heinr,,,,Holzhändler,,,1,,Rennweg,29,,Holzhändler,"qwen3.8-27b, Bild 2x",medium,,"Schenkel, Heinr., Rennweg 29 Z.",Zürich,street_rare,Zürich
 1885-berufe-365-004,1885,365,berufe,4,4,person,,0,Schenkel,,,,Jac,,,,Holzhändler,,,1,,Rindermarkt,21,,Holzhändler,"qwen3.8-27b, Bild 2x",medium,,"Schenkel, Jac., Rindermarkt 21 Z.",Zürich,street_rare,Zürich
@@ -3496,7 +3496,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-374-045,1885,374,berufe,45,45,person,,0,Hitz,,,,Conr,,,,,,,1,,Preyerg,7,,Maler und Lackirer.,"qwen3.8-27b, Bild 2x",high,,"Hitz, Conr., Preyerg. 7 Z.",Zürich,,Zürich
 1885-berufe-374-046,1885,374,berufe,46,46,person,,0,Huber,,,,Felix,,,,,,,1,,Schöneggstr,2,,Maler und Lackirer.,"qwen3.8-27b, Bild 2x",high,,"Huber, Felix, Schöneggstr. 2 A.",Zürich,,Aussersihl
 1885-berufe-374-047,1885,374,berufe,47,47,person,,0,Kern,,,,Jac,,,,,,,1,,Vordorf,373,,Maler und Lackirer.,"qwen3.8-27b, Bild 2x",high,,"Kern, Jac., Vordorf 373 W.",Zürich,,Wiedikon
-1885-berufe-374-048,1885,374,berufe,48,48,person,,0,Koller,,,,Casp,,,,,,,1,,Vordorf,52 c I,,Maler und Lackirer.,"qwen3.8-27b, Bild 2x",high,,"Koller, Casp., Vordorf 52 c I W.",Zürich,,Wiedikon
+1885-berufe-374-048,1885,374,berufe,48,48,person,,0,Koller,,,,Casp,,,,,,,1,,Vordorf,52 c,,Maler und Lackirer.,"qwen3.8-27b, Bild 2x",high,,"Koller, Casp., Vordorf 52 c I W.",Zürich,,Wiedikon
 1885-berufe-374-049,1885,374,berufe,49,49,person,,0,Kölliker,,,,Ed,,,,,,,1,,Langstr,92,,Maler und Lackirer.,"qwen3.8-27b, Bild 2x",high,,"Kölliker, Ed., Langstr. 92 A.",Zürich,,Aussersihl
 1885-berufe-374-050,1885,374,berufe,50,50,person,,0,Krieg,,,,Jos,,,,,,,1,,Predigerpl,46,,Maler und Lackirer.,"qwen3.8-27b, Bild 2x",high,,"Krieg, Jos., Predigerpl. 46 Z.",Zürich,,Zürich
 1885-berufe-374-051,1885,374,berufe,51,51,person,,0,Kündig,,,,Heinr,,,,,,,1,,Neumühleweg,10,,Maler und Lackirer.,"qwen3.8-27b, Bild 2x",high,,"Kündig, Heinr., Neumühleweg 10 Z.",Zürich,,Zürich
@@ -4349,7 +4349,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-383-062,1885,383,berufe,62,62,firma,,0,Bräm,,,,Gebrüder,,,,,,,1,,Rothwandstr,5,,Photographen.,"qwen3.8-27b, Bild 2x",high,,"Bräm, Gebrüder, Rothwandstr. 5 A.",Zürich,,Aussersihl
 1885-berufe-383-063,1885,383,berufe,63,63,person,,0,Ganz,,,,,,,,Photographie,,,1,,Bahnhofstr,40,1,Photographen.,"qwen3.8-27b, Bild 2x",high,,"☎Ganz, Photographie, Bahnhofstr. 40 Z.",Zürich,,Zürich
 1885-berufe-383-065,1885,383,berufe,65,65,firma,,0,Ganz & Cie.,,,,,,,,Projectionsphotographie,,,1,,Bahnhofstr,40,,Photographen.,"qwen3.8-27b, Bild 2x",medium,,"Ganz & Cie., Bahnhofstr. 40 Z. (Projections-photographie.)",Zürich,hyphen,Zürich
-1885-berufe-384-001,1885,384,berufe,1,1,person,,0,Guler,,,,R,,,,Photograph,,,1,,Feideggstr,19 R,,Photographen.,"qwen3.8-27b, Bild 2x",medium,,"Guler, R., Feideggstr. 19 R., Laden Bahnhofstr. 64 Z.",Zürich,street_rare,Zürich
+1885-berufe-384-001,1885,384,berufe,1,1,person,,0,Guler,,,,R,,,,Photograph,,,1,,Feideggstr,19,,Photographen.,"qwen3.8-27b, Bild 2x",medium,,"Guler, R., Feideggstr. 19 R., Laden Bahnhofstr. 64 Z.",Zürich,street_rare,Zürich
 1885-berufe-384-002,1885,384,berufe,2,2,firma,,0,Gut & Co.,,,,J,,,,Photograph,,,1,,obere Zäune,19,,Photographen.,"qwen3.8-27b, Bild 2x",high,,"Gut & Co., J., obere Zäune 19 Z.",Zürich,,Zürich
 1885-berufe-384-003,1885,384,berufe,3,3,person,,0,Keller,,,,Fritz,,,,Photograph,,,1,,Militärstr,2,,Photographen.,"qwen3.8-27b, Bild 2x",high,,"Keller, Fritz, Militärstr. 2 A.",Zürich,,Aussersihl
 1885-berufe-384-004,1885,384,berufe,4,4,person,,0,Keller,,,,Heinr,,,,Photograph,,,1,,Schipfe,51,,Photographen.,"qwen3.8-27b, Bild 2x",high,,"Keller, Heinr., Schipfe 51 III Z.",Zürich,,Zürich
@@ -4539,7 +4539,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-386-013,1885,386,berufe,13,13,person,,0,Juen,,,,Elias,,,,,,,1,,Bahnhofstr,60,,Tanzlehrer.,"qwen3.8-27b, Bild 2x",high,,"Juen, Elias, Bahnhofstr. 60 Z.",Zürich,,Zürich
 1885-berufe-386-014,1885,386,berufe,14,14,person,,0,Priems,,,,Jul. Alb,,,,,,,1,,Trittlig,26,,Tanzlehrer.,"qwen3.8-27b, Bild 2x",high,,"Priems, Jul. Alb., Trittlig. 26 I Z.",Zürich,,Zürich
 1885-berufe-386-015,1885,386,berufe,15,15,person,,0,Boos,,,,Ed,,,,,,,1,,Mühlebachstr,6,,Zeichenlehrer.,"qwen3.8-27b, Bild 2x",high,,"Boos, Ed., Mühlebachstr. 6 R.",Zürich,,Riesbach
-1885-berufe-386-016,1885,386,berufe,16,16,person,,0,Graberg,,,,Friedr,,,,,,,1,,Wolfbach,1 a II,,Zeichenlehrer.,"qwen3.8-27b, Bild 2x",high,,"Graberg, Friedr., Wolfbach 1 a II Ho.",Zürich,,Hottingen
+1885-berufe-386-016,1885,386,berufe,16,16,person,,0,Graberg,,,,Friedr,,,,,,,1,,Wolfbach,1 a,,Zeichenlehrer.,"qwen3.8-27b, Bild 2x",high,,"Graberg, Friedr., Wolfbach 1 a II Ho.",Zürich,,Hottingen
 1885-berufe-386-017,1885,386,berufe,17,17,person,,0,Gugolz,,,,Christ,,,,,,,1,,Gerechtigkeitsg,4,,Zeichenlehrer.,"qwen3.8-27b, Bild 2x",high,,"Gugolz, Christ., Gerechtigkeitsg. 4 II Z.",Zürich,,Zürich
 1885-berufe-386-018,1885,386,berufe,18,18,person,,0,Herder,,,,Hermine,,,,,,,1,,Rennweg,57,,Zeichenlehrer.,"qwen3.8-27b, Bild 2x",high,,"Herder, Hermine, Rennweg 57 Z.",Zürich,,Zürich
 1885-berufe-386-019,1885,386,berufe,19,19,person,,0,Huber,,,,Dan,,,,,,,1,,Mühlebachstr,55,,Zeichenlehrer.,"qwen3.8-27b, Bild 2x",high,,"Huber, Dan., Mühlebachstr. 55 R.",Zürich,,Riesbach
@@ -4705,9 +4705,9 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-388-007,1885,388,berufe,7,7,person,,0,Fäh,,,,Isid,,,,,,,1,,Schaffhauserstr,3,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Fäh, Isid., Schaffhauserstr. 3 U.",Zürich,,Unterstrass
 1885-berufe-388-008,1885,388,berufe,8,8,person,,0,Glöckler,,,,Georg,,,,,,,1,,Uetlistr,4,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Glöckler, Georg, Uetlistr. 4 W.",Zürich,,Wiedikon
 1885-berufe-388-009,1885,388,berufe,9,9,person,,0,Grimm,,,,H,,,,,,,1,,Bahnhofstr,81,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Grimm, H., Bahnhofstr. 81 Z.",Zürich,,Zürich
-1885-berufe-388-010,1885,388,berufe,10,10,person,,0,Grob,,,,Joh,,,,,,,1,,Seestr,48,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Grob, Joh., Seestr. 48 I E.",Zürich,,
+1885-berufe-388-010,1885,388,berufe,10,10,person,,0,Grob,,,,Joh,,,,,,,1,,Seestr,48,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Grob, Joh., Seestr. 48 I E.",Zürich,,Enge
 1885-berufe-388-011,1885,388,berufe,11,11,person,,0,Haas,,,,Georg,,,,,,,1,,Limmatquai,86,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Haas, Georg, Limmatquai 86 Z.",Zürich,,Zürich
-1885-berufe-388-012,1885,388,berufe,12,12,person,,0,Hablützel,,,,Joh,,,,,,,1,,Zinneng,5,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Hablützel, Joh., Zinneng. 5 I Z.",Zürich,,
+1885-berufe-388-012,1885,388,berufe,12,12,person,,0,Hablützel,,,,Joh,,,,,,,1,,Zinneng,5,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Hablützel, Joh., Zinneng. 5 I Z.",Zürich,,Zürich
 1885-berufe-388-013,1885,388,berufe,13,13,person,,0,Harlacher,,,,Jac,,,,,,,1,,Glärnischstr,34,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Harlacher, Jac., Glärnischstr. 34 E.",Zürich,,Enge
 1885-berufe-388-014,1885,388,berufe,14,14,person,,0,Heidelberger,,,,Joh,,,,,,,1,,Rosenweg,12,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Heidelberger, Joh., Rosenweg 12 R.",Zürich,,Riesbach
 1885-berufe-388-015,1885,388,berufe,15,15,person,,0,Keller,,,,Hans Conr,,,,,,,1,,Rindermarkt,17,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Keller, Hans Conr., Rindermarkt 17 Z.",Zürich,,Zürich
@@ -4718,7 +4718,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-388-020,1885,388,berufe,20,20,person,,0,Letsche,,,,Mart,,,,,,,1,,Kirchg. 8 u. Schifflände,3,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",medium,,"Letsche, Mart., Kirch g. 8 u. Schifflände 3 Z.",Zürich,street_rare,Zürich
 1885-berufe-388-021,1885,388,berufe,21,21,person,,0,Locher,,Wolf,,Jac,,,,,,,1,,Münsterhof,19,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Locher-Wolf, Jac., Münsterhof 19 Z.",Zürich,,Zürich
 1885-berufe-388-022,1885,388,berufe,22,22,person,,0,Maurer,,,,Alb,,,,,,,1,,Preyerg,3,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Maurer, Alb., Preyerg. 3 Z.",Zürich,,Zürich
-1885-berufe-388-023,1885,388,berufe,23,23,person,,0,Peter,,,,Joh,,,,,,,1,,Vordeldorf,52,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Peter, Joh., Vordeldorf 52 II W.",Zürich,,
+1885-berufe-388-023,1885,388,berufe,23,23,person,,0,Peter,,,,Joh,,,,,,,1,,Vordeldorf,52,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Peter, Joh., Vordeldorf 52 II W.",Zürich,,Wiedikon
 1885-berufe-388-024,1885,388,berufe,24,24,person,,0,Peyer,,,,Jac,,,,,,,1,,Zurlindenstr,11 b,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Peyer, Jac., Zurlindenstr. 11 b W.",Zürich,,Wiedikon
 1885-berufe-388-025,1885,388,berufe,25,25,person,,0,Roche,,Weber,,,,,,,,,1,,Bleicherweg,2,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Roche-Weber, Bleicherweg 2 Z.",Zürich,,Zürich
 1885-berufe-388-026,1885,388,berufe,26,26,person,,0,Schmid,,,,Cäsar,,,,,,,1,,Feldeggstr,23,,Sattler u. Handel in Sattlerwaaren.,"qwen3.8-27b, Bild 2x",high,,"Schmid, Cäsar, Feldeggstr. 23 R.",Zürich,,Riesbach
@@ -4853,7 +4853,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-389-064,1885,389,berufe,64,64,person,,0,Krapf,,,,Jos,,,,Schmide,,,1,,Dolderstr,7,,Schmide,"qwen3.8-27b, Bild 2x",high,,"Krapf, Jos., Dolderstr. 7 Ho.",Zürich,,Hottingen
 1885-berufe-389-065,1885,389,berufe,65,65,person,,0,Mahler,,Tobler,,Gottfr,,,,Schmide,,,1,,Gessnerallee,42,,Schmide,"qwen3.8-27b, Bild 2x",high,,"Mahler-Tobler, Gottfr., Gessnerallee 42 Z.",Zürich,,Zürich
 1885-berufe-389-066,1885,389,berufe,66,66,person,,0,Maier,,,,Ludw,,,,Schmide,,,1,,In Gassen,12,,Schmide,"qwen3.8-27b, Bild 2x",high,,"Maier, Ludw., In Gassen 12 Z.",Zürich,,Zürich
-1885-berufe-389-067,1885,389,berufe,67,67,person,,0,Marthaler,,,,Heinr,,,,Schmide,,,1,,Dorf,50,,Schmide,"qwen3.8-27b, Bild 2x",high,,"Marthaler, Heinr., Dorf 50 Hli.",Zürich,,
+1885-berufe-389-067,1885,389,berufe,67,67,person,,0,Marthaler,,,,Heinr,,,,Schmide,,,1,,Dorf,50,,Schmide,"qwen3.8-27b, Bild 2x",high,,"Marthaler, Heinr., Dorf 50 Hli.",Zürich,,Hirslanden
 1885-berufe-389-068,1885,389,berufe,68,68,person,,0,Meyer,,,,Hartm,,,,Schmide,,,1,,Waffenplatzstr,30,,Schmide,"qwen3.8-27b, Bild 2x",high,,"Meyer, Hartm., Waffenplatzstr. 30 E.",Zürich,,Enge
 1885-berufe-389-069,1885,389,berufe,69,69,person,,0,Meyer,,Haupt,,Friedr,,,,Schmide,,,1,,Wipkingerstr,16,,Schmide,"qwen3.8-27b, Bild 2x",high,,"Meyer-Haupt, Friedr., Wipkingerstr. 16 U.",Zürich,,Unterstrass
 1885-berufe-389-070,1885,389,berufe,70,70,person,,0,Raths,,,,Heinr,,,,Schmide,,,1,,äuss. Forchstr,46,,Schmide,"qwen3.8-27b, Bild 2x",high,,"Raths, Heinr., äuss. Forchstr. 46 Hi. (Nagelschmid.)",Zürich,,Hirslanden
@@ -6246,102 +6246,102 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1885-berufe-402-094,1885,402,berufe,94,94,person,,0,Meyer,,,,J,,,,Bezirksthierarzt,,,1,,Selnaustr,,,Thierärzte.,"qwen3.8-27b, Bild 2x",high,,"Meyer, J., Bezirksthierarzt, Selnaustr. Z.",Zürich,,Zürich
 1885-berufe-402-095,1885,402,berufe,95,95,person,,0,Meyer,,,,Jac,,,,,,,1,,Delphinstr,5,,Thierärzte.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Jac., Delphinstr. 5 R.",Zürich,,Riesbach
 1885-berufe-402-096,1885,402,berufe,96,96,person,,0,Meyer,,,,Sal,,,,,,,1,,Rietlig,9,,Thierärzte.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Sal., Rietlig. 9 II E.",Zürich,,Enge
-1885-berufe-403-001,1885,403,berufe,1,1,person,,0,Schenkel,,,,Joh,,,,,,,1,,Zürichbergstr,5 I F,,Thierärzte.,"qwen3.8-27b, Bild 2x",high,,"Schenkel, Joh., Zürichbergstr. 5 I F.",Zürich,,
-1885-berufe-403-002,1885,403,berufe,2,2,person,,0,Spörri,,,,Heinr,,,,,,,1,,Rankstr,85 R,,Thierärzte.,"qwen3.8-27b, Bild 2x",high,,"Spörri, Heinr., Rankstr. 85 R.",Zürich,,
-1885-berufe-403-003,1885,403,berufe,3,3,person,,0,Bodmer,,,,Carl,,,,,,,1,,Albisstr,310 W,1,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"☎Bodmer, Carl, Albisstr. 310 W.",Zürich,,
-1885-berufe-403-004,1885,403,berufe,4,4,firma,,0,Bodmer & Biber,,,,,,,,,,,1,,Seefeldstr,11 R,1,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"☎Bodmer & Biber, Seefeldstr. 11 R.",Zürich,,
-1885-berufe-403-005,1885,403,berufe,5,5,person,,0,Dampfziegelei Heurieth,,,,,,,,,,,1,,Werdstr,4 A,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Dampfziegelei Heurieth, Bureau Werdstr. 4 A",Zürich,,
-1885-berufe-403-006,1885,403,berufe,6,6,person,,0,Däniker,,,,Emil,,,,,,,1,,Ankerstr,23 A,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Däniker, Emil, Ankerstr. 23 A.",Zürich,,
-1885-berufe-403-007,1885,403,berufe,7,7,person,,0,Huber,,Büchi,,A,,,,,,,1,,Kirchg,12 Z,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Huber-Büchi, A., Kirchg. 12 Z.",Zürich,,
-1885-berufe-403-008,1885,403,berufe,8,8,person,,0,Koch,,,,Carl Dav,,,,,,,1,,Strehlg,17 Z,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Koch, Carl Dav., Strehlg. 17 Z. (Backofenmaterial.)",Zürich,,
-1885-berufe-403-009,1885,403,berufe,9,9,firma,,0,Mechan. Backsteinfabrik in Zürich,,,,,,,,,,,1,,Schweizerg,6 Z,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Mechan. Backsteinfabrik in Zürich, Schweizerg. 6 Z.",Zürich,,
-1885-berufe-403-010,1885,403,berufe,10,10,firma,,0,Meyer & Bucher,,,,,,,,,,,1,,Seidenhöfe,18 Z,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Meyer & Bucher, Seidenhöfe 18 Z. (feuerfeste Steine.)",Zürich,,
-1885-berufe-403-011,1885,403,berufe,11,11,person,,0,Ziegelei Albishof,,,,,,,,,,,1,,,140 W,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Ziegelei Albishof, 140 W.",Zürich,,
-1885-berufe-403-012,1885,403,berufe,12,12,person,,0,Bethge,,,,Carl,,,,,,,1,,Arnoldg,34 A,,Tintenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"Bethge, Carl, Arnoldg. 34 A.",Zürich,,
-1885-berufe-403-013,1885,403,berufe,13,13,person,,0,Bareiss,,,,Arth,,,,,,,1,,Seideng,17 Z,1,Tintenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"☎Bareiss, Arth., Seideng. 17 Z. (Agentur.)",Zürich,,
-1885-berufe-403-014,1885,403,berufe,14,14,person,,0,Kummer,,,,C,,,,,,,1,,Chorg,17 Z,,Tintenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"Kummer, C., Chorg. 17 Z. (Agentur).",Zürich,,
-1885-berufe-403-015,1885,403,berufe,15,15,person,,0,Lützelberger,,,,Jos,,,,,,,1,,Conradstr,50 u. 52 A,1,Tintenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"☎Lützelberger, Jos., Conradstr. 50 u. 52 A.",Zürich,,
+1885-berufe-403-001,1885,403,berufe,1,1,person,,0,Schenkel,,,,Joh,,,,,,,1,,Zürichbergstr,5,,Thierärzte.,"qwen3.8-27b, Bild 2x",high,,"Schenkel, Joh., Zürichbergstr. 5 I F.",Zürich,,Fluntern
+1885-berufe-403-002,1885,403,berufe,2,2,person,,0,Spörri,,,,Heinr,,,,,,,1,,Rankstr,85,,Thierärzte.,"qwen3.8-27b, Bild 2x",high,,"Spörri, Heinr., Rankstr. 85 R.",Zürich,,Riesbach
+1885-berufe-403-003,1885,403,berufe,3,3,person,,0,Bodmer,,,,Carl,,,,,,,1,,Albisstr,310,1,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"☎Bodmer, Carl, Albisstr. 310 W.",Zürich,,Wiedikon
+1885-berufe-403-004,1885,403,berufe,4,4,firma,,0,Bodmer & Biber,,,,,,,,,,,1,,Seefeldstr,11,1,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"☎Bodmer & Biber, Seefeldstr. 11 R.",Zürich,,Riesbach
+1885-berufe-403-005,1885,403,berufe,5,5,person,,0,Dampfziegelei Heurieth,,,,,,,,,,,1,,Werdstr,4,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Dampfziegelei Heurieth, Bureau Werdstr. 4 A",Zürich,,Aussersihl
+1885-berufe-403-006,1885,403,berufe,6,6,person,,0,Däniker,,,,Emil,,,,,,,1,,Ankerstr,23,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Däniker, Emil, Ankerstr. 23 A.",Zürich,,Aussersihl
+1885-berufe-403-007,1885,403,berufe,7,7,person,,0,Huber,,Büchi,,A,,,,,,,1,,Kirchg,12,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Huber-Büchi, A., Kirchg. 12 Z.",Zürich,,Zürich
+1885-berufe-403-008,1885,403,berufe,8,8,person,,0,Koch,,,,Carl Dav,,,,,,,1,,Strehlg,17,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Koch, Carl Dav., Strehlg. 17 Z. (Backofenmaterial.)",Zürich,,Zürich
+1885-berufe-403-009,1885,403,berufe,9,9,firma,,0,Mechan. Backsteinfabrik in Zürich,,,,,,,,,,,1,,Schweizerg,6,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Mechan. Backsteinfabrik in Zürich, Schweizerg. 6 Z.",Zürich,,Zürich
+1885-berufe-403-010,1885,403,berufe,10,10,firma,,0,Meyer & Bucher,,,,,,,,,,,1,,Seidenhöfe,18,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Meyer & Bucher, Seidenhöfe 18 Z. (feuerfeste Steine.)",Zürich,,Zürich
+1885-berufe-403-011,1885,403,berufe,11,11,person,,0,Ziegelei Albishof,,,,,,,,,,,1,,,140,,Thonwaarenfabrikation und -Handel.,"qwen3.8-27b, Bild 2x",high,,"Ziegelei Albishof, 140 W.",Zürich,,Wiedikon
+1885-berufe-403-012,1885,403,berufe,12,12,person,,0,Bethge,,,,Carl,,,,,,,1,,Arnoldg,34,,Tintenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"Bethge, Carl, Arnoldg. 34 A.",Zürich,,Aussersihl
+1885-berufe-403-013,1885,403,berufe,13,13,person,,0,Bareiss,,,,Arth,,,,,,,1,,Seideng,17,1,Tintenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"☎Bareiss, Arth., Seideng. 17 Z. (Agentur.)",Zürich,,Zürich
+1885-berufe-403-014,1885,403,berufe,14,14,person,,0,Kummer,,,,C,,,,,,,1,,Chorg,17,,Tintenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"Kummer, C., Chorg. 17 Z. (Agentur).",Zürich,,Zürich
+1885-berufe-403-015,1885,403,berufe,15,15,person,,0,Lützelberger,,,,Jos,,,,,,,1,,Conradstr,50 u. 52,1,Tintenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"☎Lützelberger, Jos., Conradstr. 50 u. 52 A.",Zürich,,Aussersihl
 1885-berufe-403-016,1885,403,berufe,16,16,person,,0,Wernle,,,,Chr,,,,,,,1,,Augustinerg. 17 u. Weinpl. 10 Z,,,Tintenfabrikation.,"qwen3.8-27b, Bild 2x",medium,,"Wernle, Chr., Augustinerg. 17 u. Weinpl. 10 Z.",Zürich,street_rare,
-1885-berufe-403-018,1885,403,berufe,18,18,person,,0,Baumann,,Frey,,J,,,,,,,1,,Storcheng,15 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Baumann-Frey, J., Storcheng. 15 Z.",Zürich,,
-1885-berufe-403-019,1885,403,berufe,19,19,firma,,0,Brunner & Söhne,,,,J,,,,,,,1,,In Gassen,18 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Brunner & Söhne, J., In Gassen 18 Z.",Zürich,,
-1885-berufe-403-020,1885,403,berufe,20,20,person,,0,Campiche,,,,Ch,,,,,,,1,,Sonnenquai,16 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Campiche, Ch., Sonnenquai 16 Z. (Agentur.)",Zürich,,
-1885-berufe-403-021,1885,403,berufe,21,21,person,,0,Egli,,,,Robert,,,,,,,1,,Bahnhofstr,64 Z,1,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"☎Egli, Robert, Bahnhofstr. 64 Z.",Zürich,,
-1885-berufe-403-023,1885,403,berufe,23,23,person,,0,Eidenbenz,,,,H,,,,,,,1,,Rämistr,6 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Eidenbenz, H., Rämistr. 6 Z. (Agentur.)",Zürich,,
-1885-berufe-403-024,1885,403,berufe,24,24,person,,0,Französische Waarenhalle,,,,,,,,,,,1,,In Gassen,10 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Französische Waarenhalle, In Gassen 10 Z.",Zürich,,
-1885-berufe-403-025,1885,403,berufe,25,25,person,,0,Hausheer,,,,Jean,,,,,,,1,,Schiffländep,1 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Hausheer, Jean, Schiffländep. 1 Z.",Zürich,street_rare,
-1885-berufe-403-026,1885,403,berufe,26,26,person,,0,Hess,,,,Jac,,,,,,,1,,Hochstr,10 II F,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hess, Jac., Hochstr. 10 II F.",Zürich,,
-1885-berufe-403-027,1885,403,berufe,27,27,person,,0,Hottinger Sohn,,,,C,,,,,,,1,,Thorg,5 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hottinger Sohn, C., Thorg. 5 Z.",Zürich,,
-1885-berufe-403-028,1885,403,berufe,28,28,person,,0,Huber,,,,H,,,,,,,1,,Mühleg,21 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Huber, H., Mühleg. 21 Z.",Zürich,,
-1885-berufe-403-029,1885,403,berufe,29,29,person,,0,Kägi,,,,Casp,,,,,,,1,,Rathausquai,16 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kägi, Casp., Rathausquai 16 Z.",Zürich,,
-1885-berufe-403-030,1885,403,berufe,30,30,person,,0,Knecht,,,,Friedr,,,,,,,1,,Rathausquai,24 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Knecht, Friedr., Rathausquai 24 Z.",Zürich,,
+1885-berufe-403-018,1885,403,berufe,18,18,person,,0,Baumann,,Frey,,J,,,,,,,1,,Storcheng,15,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Baumann-Frey, J., Storcheng. 15 Z.",Zürich,,Zürich
+1885-berufe-403-019,1885,403,berufe,19,19,firma,,0,Brunner & Söhne,,,,J,,,,,,,1,,In Gassen,18,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Brunner & Söhne, J., In Gassen 18 Z.",Zürich,,Zürich
+1885-berufe-403-020,1885,403,berufe,20,20,person,,0,Campiche,,,,Ch,,,,,,,1,,Sonnenquai,16,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Campiche, Ch., Sonnenquai 16 Z. (Agentur.)",Zürich,,Zürich
+1885-berufe-403-021,1885,403,berufe,21,21,person,,0,Egli,,,,Robert,,,,,,,1,,Bahnhofstr,64,1,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"☎Egli, Robert, Bahnhofstr. 64 Z.",Zürich,,Zürich
+1885-berufe-403-023,1885,403,berufe,23,23,person,,0,Eidenbenz,,,,H,,,,,,,1,,Rämistr,6,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Eidenbenz, H., Rämistr. 6 Z. (Agentur.)",Zürich,,Zürich
+1885-berufe-403-024,1885,403,berufe,24,24,person,,0,Französische Waarenhalle,,,,,,,,,,,1,,In Gassen,10,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Französische Waarenhalle, In Gassen 10 Z.",Zürich,,Zürich
+1885-berufe-403-025,1885,403,berufe,25,25,person,,0,Hausheer,,,,Jean,,,,,,,1,,Schiffländep,1,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",medium,,"Hausheer, Jean, Schiffländep. 1 Z.",Zürich,street_rare,Zürich
+1885-berufe-403-026,1885,403,berufe,26,26,person,,0,Hess,,,,Jac,,,,,,,1,,Hochstr,10,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hess, Jac., Hochstr. 10 II F.",Zürich,,Fluntern
+1885-berufe-403-027,1885,403,berufe,27,27,person,,0,Hottinger Sohn,,,,C,,,,,,,1,,Thorg,5,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Hottinger Sohn, C., Thorg. 5 Z.",Zürich,,Zürich
+1885-berufe-403-028,1885,403,berufe,28,28,person,,0,Huber,,,,H,,,,,,,1,,Mühleg,21,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Huber, H., Mühleg. 21 Z.",Zürich,,Zürich
+1885-berufe-403-029,1885,403,berufe,29,29,person,,0,Kägi,,,,Casp,,,,,,,1,,Rathausquai,16,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Kägi, Casp., Rathausquai 16 Z.",Zürich,,Zürich
+1885-berufe-403-030,1885,403,berufe,30,30,person,,0,Knecht,,,,Friedr,,,,,,,1,,Rathausquai,24,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Knecht, Friedr., Rathausquai 24 Z.",Zürich,,Zürich
 1885-berufe-403-031,1885,403,berufe,31,31,firma,,0,Leimgruber,,,,Gebr,,,,,,,1,,Kreuzpl,11o,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Leimgruber, Gebr., Kreuzpl. 11o.",Zürich,,
-1885-berufe-403-032,1885,403,berufe,32,32,firma,,0,Lerch & Co.,,,,,,,,,,,1,,Widderg,6 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Lerch & Co., Widderg. 6 Z.",Zürich,,
-1885-berufe-403-033,1885,403,berufe,33,33,person,,0,Levinger,,,,Dav,,,,,,,1,,Mühleg,19 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Levinger, Dav., Mühleg. 19 Z.",Zürich,,
-1885-berufe-403-034,1885,403,berufe,34,34,person,,0,Mahler,,Schoch,,C,,,,,,,1,,Hechtpl,1 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Mahler-Schoch, C. (engl. Damenkleiderstoffe) Hechtpl. 1 Z.",Zürich,,
+1885-berufe-403-032,1885,403,berufe,32,32,firma,,0,Lerch & Co.,,,,,,,,,,,1,,Widderg,6,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Lerch & Co., Widderg. 6 Z.",Zürich,,Zürich
+1885-berufe-403-033,1885,403,berufe,33,33,person,,0,Levinger,,,,Dav,,,,,,,1,,Mühleg,19,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Levinger, Dav., Mühleg. 19 Z.",Zürich,,Zürich
+1885-berufe-403-034,1885,403,berufe,34,34,person,,0,Mahler,,Schoch,,C,,,,,,,1,,Hechtpl,1,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Mahler-Schoch, C. (engl. Damenkleiderstoffe) Hechtpl. 1 Z.",Zürich,,Zürich
 1885-berufe-403-035,1885,403,berufe,35,35,firma,,0,Netscher,,,,Gebr,,,,,,,1,,Poststr,3 (Centralhof) Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Netscher, Gebr., Poststr. 3 (Centralhof) Z.",Zürich,,
-1885-berufe-403-036,1885,403,berufe,36,36,person,,0,Orth,,,,E,,,,,,,1,,Centralhof,16 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Orth, E., Centralhof 16 Z.",Zürich,,
-1885-berufe-403-037,1885,403,berufe,37,37,person,,0,Ott,,,,J,,,,,,,1,,Limmatquai,34 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ott, J., Limmatquai 34 Z.",Zürich,,
+1885-berufe-403-036,1885,403,berufe,36,36,person,,0,Orth,,,,E,,,,,,,1,,Centralhof,16,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Orth, E., Centralhof 16 Z.",Zürich,,Zürich
+1885-berufe-403-037,1885,403,berufe,37,37,person,,0,Ott,,,,J,,,,,,,1,,Limmatquai,34,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Ott, J., Limmatquai 34 Z.",Zürich,,Zürich
 1885-berufe-403-038,1885,403,berufe,38,38,person,,0,Paschoud,,,,F,,,,,,,1,,Poststr,7 (Centralhof) Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Paschoud, F., Poststr. 7 (Centralhof) Z.",Zürich,,
-1885-berufe-403-039,1885,403,berufe,39,39,person,,0,Pfister,,,,J,,,,,,,1,,Zähringerstr,18 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Pfister, J., Zähringerstr. 18 Z.",Zürich,,
-1885-berufe-403-040,1885,403,berufe,40,40,person,,0,Pünter,,,,J. Rud,,,,,,,1,,Limmatquai,6 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Pünter, J. Rud., Limmatquai 6 Z.",Zürich,,
-1885-berufe-403-041,1885,403,berufe,41,41,firma,,0,Roth & Cie.,,,,,,,,,,,1,,Strehlg,22 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Roth & Cie., Strehlg. 22 Z.",Zürich,,
-1885-berufe-403-042,1885,403,berufe,42,42,person,,0,Schaufelberger,,,,Joh,,,,,,,1,,Oberdorfg,30 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schaufelberger, Joh., Oberdorfg. 30 Z.",Zürich,,
-1885-berufe-403-043,1885,403,berufe,43,43,firma,,0,Scherrer & Söhne,,,,J. B,,,,,,,1,,Niederdorfstr,31 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Scherrer & Söhne, J. B., Niederdorfstr. 31 Z.",Zürich,,
-1885-berufe-403-044,1885,403,berufe,44,44,person,,0,Schwab,,,,Adolf,,,,,,,1,,Conradstr,1 A,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schwab, Adolf, Conradstr. 1 A.",Zürich,,
-1885-berufe-403-045,1885,403,berufe,45,45,person,,0,Steffen,,,,J,,,,,,,1,,Zähringerstr,37 Z,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Steffen, J., Zähringerstr. 37 Z.",Zürich,,
-1885-berufe-403-046,1885,403,berufe,46,46,person,,0,Volksmagazin,,,,,,,,,,,1,,Limmatquai,26 Z,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Volksmagazin, Limmatquai 26 Z.",Zürich,,
-1885-berufe-403-047,1885,403,berufe,47,47,person,,0,Wanger,,,,Casp,,,,,,,1,,Strehlg,22 Z,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Wanger, Casp., Strehlg. 22 Z.",Zürich,,
-1885-berufe-403-048,1885,403,berufe,48,48,person,,0,Wartmann,,Isler,,Joh,,,,,,,1,,Augustinerg,23 I Z,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Wartmann-Isler, Joh., Augustinerg. 23 I Z.",Zürich,,
-1885-berufe-403-049,1885,403,berufe,49,49,person,,0,Widmer,,,,Ellis,,,,,,,1,,Römerstr,6 Ho,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Widmer, Ellis., Römerstr. 6 Ho.",Zürich,,
-1885-berufe-403-050,1885,403,berufe,50,50,firma,,0,Willard frères,,,,,,,,,,,1,,Kreuzstr,36 R,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Willard frères, Kreuzstr. 36 R.",Zürich,,
-1885-berufe-403-051,1885,403,berufe,51,51,person,,0,William,,,,Joh,,,,,,,1,,Münsterhof,3 Z,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"William, Joh., Münsterhof 3 Z.",Zürich,,
-1885-berufe-403-052,1885,403,berufe,52,52,person,,0,Wismer,,,,Casp,,,,,,,1,,Zweierstr,33 A,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Wismer, Casp., Zweierstr. 33 A.",Zürich,,
-1885-berufe-403-053,1885,403,berufe,53,53,firma,,0,Wolfsbruck & Kehl,,,,,,,,,,,1,,Bahnhofstr,54 Z,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Wolfsbruck & Kehl, Bahnhofstr. 54 Z. (gros u. détail.)",Zürich,,
-1885-berufe-403-054,1885,403,berufe,54,54,person,,0,Adler,,,,C. A,,,,,,,1,,Augustinerg,38 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Adler, C. A., Augustinerg. 38 Z.",Zürich,,
+1885-berufe-403-039,1885,403,berufe,39,39,person,,0,Pfister,,,,J,,,,,,,1,,Zähringerstr,18,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Pfister, J., Zähringerstr. 18 Z.",Zürich,,Zürich
+1885-berufe-403-040,1885,403,berufe,40,40,person,,0,Pünter,,,,J. Rud,,,,,,,1,,Limmatquai,6,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Pünter, J. Rud., Limmatquai 6 Z.",Zürich,,Zürich
+1885-berufe-403-041,1885,403,berufe,41,41,firma,,0,Roth & Cie.,,,,,,,,,,,1,,Strehlg,22,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Roth & Cie., Strehlg. 22 Z.",Zürich,,Zürich
+1885-berufe-403-042,1885,403,berufe,42,42,person,,0,Schaufelberger,,,,Joh,,,,,,,1,,Oberdorfg,30,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schaufelberger, Joh., Oberdorfg. 30 Z.",Zürich,,Zürich
+1885-berufe-403-043,1885,403,berufe,43,43,firma,,0,Scherrer & Söhne,,,,J. B,,,,,,,1,,Niederdorfstr,31,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Scherrer & Söhne, J. B., Niederdorfstr. 31 Z.",Zürich,,Zürich
+1885-berufe-403-044,1885,403,berufe,44,44,person,,0,Schwab,,,,Adolf,,,,,,,1,,Conradstr,1,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Schwab, Adolf, Conradstr. 1 A.",Zürich,,Aussersihl
+1885-berufe-403-045,1885,403,berufe,45,45,person,,0,Steffen,,,,J,,,,,,,1,,Zähringerstr,37,,Tuchhandlungen.,"qwen3.8-27b, Bild 2x",high,,"Steffen, J., Zähringerstr. 37 Z.",Zürich,,Zürich
+1885-berufe-403-046,1885,403,berufe,46,46,person,,0,Volksmagazin,,,,,,,,,,,1,,Limmatquai,26,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Volksmagazin, Limmatquai 26 Z.",Zürich,,Zürich
+1885-berufe-403-047,1885,403,berufe,47,47,person,,0,Wanger,,,,Casp,,,,,,,1,,Strehlg,22,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Wanger, Casp., Strehlg. 22 Z.",Zürich,,Zürich
+1885-berufe-403-048,1885,403,berufe,48,48,person,,0,Wartmann,,Isler,,Joh,,,,,,,1,,Augustinerg,23,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Wartmann-Isler, Joh., Augustinerg. 23 I Z.",Zürich,,Zürich
+1885-berufe-403-049,1885,403,berufe,49,49,person,,0,Widmer,,,,Ellis,,,,,,,1,,Römerstr,6,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Widmer, Ellis., Römerstr. 6 Ho.",Zürich,,Hottingen
+1885-berufe-403-050,1885,403,berufe,50,50,firma,,0,Willard frères,,,,,,,,,,,1,,Kreuzstr,36,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Willard frères, Kreuzstr. 36 R.",Zürich,,Riesbach
+1885-berufe-403-051,1885,403,berufe,51,51,person,,0,William,,,,Joh,,,,,,,1,,Münsterhof,3,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"William, Joh., Münsterhof 3 Z.",Zürich,,Zürich
+1885-berufe-403-052,1885,403,berufe,52,52,person,,0,Wismer,,,,Casp,,,,,,,1,,Zweierstr,33,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Wismer, Casp., Zweierstr. 33 A.",Zürich,,Aussersihl
+1885-berufe-403-053,1885,403,berufe,53,53,firma,,0,Wolfsbruck & Kehl,,,,,,,,,,,1,,Bahnhofstr,54,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Wolfsbruck & Kehl, Bahnhofstr. 54 Z. (gros u. détail.)",Zürich,,Zürich
+1885-berufe-403-054,1885,403,berufe,54,54,person,,0,Adler,,,,C. A,,,,,,,1,,Augustinerg,38,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Adler, C. A., Augustinerg. 38 Z.",Zürich,,Zürich
 1885-berufe-403-055,1885,403,berufe,55,55,person,,0,Bachschmid,,,,Heinr,,,,,,,1,,Schifflände,5Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Bachschmid, Heinr., Schifflände 5Z.",Zürich,,
-1885-berufe-403-056,1885,403,berufe,56,56,person,,0,Baltzer,,,,E,,,,,,,1,,Sonnenquai,8 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Baltzer, E., Sonnenquai 8 Z.",Zürich,,
+1885-berufe-403-056,1885,403,berufe,56,56,person,,0,Baltzer,,,,E,,,,,,,1,,Sonnenquai,8,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Baltzer, E., Sonnenquai 8 Z.",Zürich,,Zürich
 1885-berufe-403-057,1885,403,berufe,57,57,person,,0,Beyer,,,,Theod,,,,,,,1,,Limmatquai 80 u. Bahnhofstr. 21 Z,,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",medium,,"Beyer, Theod., Limmatquai 80 u. Bahnhofstr. 21 Z.",Zürich,street_rare,
-1885-berufe-403-058,1885,403,berufe,58,58,firma,,0,Billian & Sohn,,,,G,,,,,,,1,,Badenerstr,22 A,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Billian & Sohn, G., Badenerstr. 22 A.",Zürich,,
-1885-berufe-403-059,1885,403,berufe,59,59,person,,0,Brunco,,,,Fr,,,,,,,1,,Neumarkt,24 Z,1,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"☎Brunco, Fr., Neumarkt 24 Z.",Zürich,,
-1885-berufe-403-060,1885,403,berufe,60,60,person,,0,Frei,,,,Casp,,,,,,,1,,Birmensdorferstr,236 W,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Frei, Casp., Birmensdorferstr. 236 W.",Zürich,,
-1885-berufe-403-061,1885,403,berufe,61,61,person,,0,Gustädt,,,,H,,,,,,,1,,Oberdorfg,30 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Gustädt, H., Oberdorfg. 30 Z.",Zürich,,
-1885-berufe-403-062,1885,403,berufe,62,62,person,,0,Hablützel,,,,Otto,,,,,,,1,,Rennweg,44 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Hablützel, Otto, Rennweg 44 Z.",Zürich,,
-1885-berufe-403-063,1885,403,berufe,63,63,person,,0,Hartmann,,,,Wilh,,,,,,,1,,Augustinerg,20 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Hartmann, Wilh., Augustinerg. 20 Z.",Zürich,,
-1885-berufe-403-064,1885,403,berufe,64,64,firma,,0,Härry & Saxer,,,,,,,,,,,1,,Thalacker,24 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Härry & Saxer, Thalacker 24 Z. (Wanduhr en gros.)",Zürich,,
-1885-berufe-403-065,1885,403,berufe,65,65,person,,0,Heer,,Stapfer,,Jac,,,,,,,1,,Werdmühleg,26 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Heer-Stapfer, Jac., Werdmühleg. 26 Z. (en gros.)",Zürich,,
-1885-berufe-403-066,1885,403,berufe,66,66,person,,0,Hofmann,,,,C,,,,,,,1,,Fraumünsterstr,27 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Hofmann, C., Fraumünsterstr. 27 Z.",Zürich,,
-1885-berufe-403-067,1885,403,berufe,67,67,person,,0,Honegger,,,,Ad,,,,,,,1,,Münsterhof,18 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Honegger, Ad., Münsterhof 18 Z.",Zürich,,
-1885-berufe-403-068,1885,403,berufe,68,68,person,,0,Honegger,,,,M,,,,,,,1,,Klosbachstr,30 Ho,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Honegger, M., Klosbachstr. 30 Ho.",Zürich,,
-1885-berufe-403-069,1885,403,berufe,69,69,person,,0,Hürlimann,,,,Heinr,,,,,,,1,,Weinpl,5 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Hürlimann, Heinr., Weinpl. 5 Z.",Zürich,,
-1885-berufe-403-070,1885,403,berufe,70,70,person,,0,Käser,,,,Joh. Jac,,,,,,,1,,Rennweg,23 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Käser, Joh. Jac., Rennweg 23 Z.",Zürich,,
-1885-berufe-403-071,1885,403,berufe,71,71,person,,0,Kaufmann,,,,Jos,,,,,,,1,,Augustinerg,16 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Kaufmann, Jos., Augustinerg. 16 Z.",Zürich,,
-1885-berufe-403-072,1885,403,berufe,72,72,person,,0,Kienast,,,,Joh,,,,,,,1,,Hofstr,23 Ho,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Kienast, Joh., Hofstr. 23 Ho.",Zürich,,
-1885-berufe-403-073,1885,403,berufe,73,73,person,,0,Kümmerle,,,,Heinr,,,,,,,1,,Stüssihofstatt,8 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Kümmerle, Heinr., Stüssihofstatt 8 Z.",Zürich,,
-1885-berufe-403-074,1885,403,berufe,74,74,person,,0,Lansel,,,,Ant,,,,,,,1,,Limmatquai,2 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Lansel, Ant., Limmatquai 2 Z.",Zürich,,
-1885-berufe-403-075,1885,403,berufe,75,75,person,,0,Lanz,,,,Wwe,,Wwe.,,,,,1,,Blumenstr,41 A,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Lanz, Wwe., Blumenstr. 41 A.",Zürich,,
-1885-berufe-403-076,1885,403,berufe,76,76,person,,0,Lienhard,,,,Jac,,,,,,,1,,Neumarkt,29 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Lienhard, Jac., Neumarkt 29 Z.",Zürich,,
-1885-berufe-403-077,1885,403,berufe,77,77,person,,0,Meyer,,,,Ludw,,,,,,,1,,Glockeng,10 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Ludw., Glockeng. 10 Z.",Zürich,,
-1885-berufe-403-078,1885,403,berufe,78,78,person,,0,Müller,,,,Ado,,,,,,,1,,Niederdorfstr,46 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Müller, Ado., Niederdorfstr. 46 Z.",Zürich,,
-1885-berufe-403-079,1885,403,berufe,79,79,person,,0,Müller,,,,Henri,,,,,,,1,,Asylstr,11 Ho,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Müller, Henri, Asylstr. 11 Ho.",Zürich,,
-1885-berufe-403-080,1885,403,berufe,80,80,person,,0,Nussberger,,,,Heinr,,,,,,,1,,Stampfenbachstr,24 U,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Nussberger, Heinr., Stampfenbachstr. 24 U.",Zürich,,
-1885-berufe-403-081,1885,403,berufe,81,81,person,,0,Pfenniger,,,,Theod,,,,,,,1,,Bederstr,8 E,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Pfenniger, Theod., Bederstr. 8 E.",Zürich,,
-1885-berufe-403-082,1885,403,berufe,82,82,person,,0,Reiff,,,,Joh. Friedr,,,,,,,1,,Kuttelg,11 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Reiff, Joh. Friedr., Kuttelg. 11 Z.",Zürich,,
-1885-berufe-403-083,1885,403,berufe,83,83,person,,0,Rosenmund,,Billetter,,Friedr,,,,,,,1,,Wühre,7 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Rosenmund-Billetter, Friedr., Wühre 7 Z.",Zürich,,
-1885-berufe-403-084,1885,403,berufe,84,84,person,,0,Schaub,,,,Jac,,,,,,,1,,Petershofst,9 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Schaub, Jac., Petershofst. 9 Z. (en gros.)",Zürich,,
-1885-berufe-403-085,1885,403,berufe,85,85,person,,0,Schmucki,,,,Ferd,,,,,,,1,,Militärstr,2 A,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Schmucki, Ferd., Militärstr. 2 A.",Zürich,,
-1885-berufe-403-086,1885,403,berufe,86,86,person,,0,Schnurrenberger,,,,J,,,,,,,1,,Berglistr,11 R,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Schnurrenberger, J., Berglistr. 11 R.",Zürich,,
-1885-berufe-403-087,1885,403,berufe,87,87,person,,0,Schulthess,,,,Conr,,,,,,,1,,Feldeggstr,79 R,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Schulthess, Conr., Feldeggstr. 79 R.",Zürich,,
-1885-berufe-403-088,1885,403,berufe,88,88,person,,0,Schuppisser,,,,J,,,,,,,1,,Universitätsstr,21 O,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Schuppisser, J., Universitätsstr. 21 O.",Zürich,,
-1885-berufe-403-089,1885,403,berufe,89,89,person,,0,Siegfried,,,,J,,,,,,,1,,Münsterhof,18 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Siegfried, J., Münsterhof 18 Z.",Zürich,,
-1885-berufe-403-090,1885,403,berufe,90,90,person,,0,Stadtmann,,,,Joh,,,,,,,1,,Zurindenstr,12 c W,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Stadtmann, Joh., Zurindenstr. 12 c W.",Zürich,,
-1885-berufe-403-091,1885,403,berufe,91,91,person,,0,Steiner,,Brunner,,R,,,,,,,1,,Kirchg,50 I Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Steiner-Brunner, R., Kirchg. 50 I Z. (en gros.)",Zürich,,
-1885-berufe-403-092,1885,403,berufe,92,92,person,,0,Tempelmann,,,,Gottfr,,,,,,,1,,Bleicherweg,36 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Tempelmann, Gottfr., Bleicherweg 36 Z.",Zürich,,
-1885-berufe-403-093,1885,403,berufe,93,93,firma,,0,Tobler,,,,Gebrüder,,,,,,,1,,Löwenpl,43 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Tobler, Gebrüder, Löwenpl. 43 Z. (Pendulen en gros.)",Zürich,,
-1885-berufe-403-094,1885,403,berufe,94,94,person,,0,Unterfinger,,,,Alois,,,,,,,1,,Seefeldstr,32 R,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Unterfinger, Alois, Seefeldstr. 32 R.",Zürich,,
-1885-berufe-403-095,1885,403,berufe,95,95,person,,0,Veil,,,,Jos,,,,,,,1,,Sägestr,1 A,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Veil, Jos., Sägestr. 1 A.",Zürich,,
-1885-berufe-403-096,1885,403,berufe,96,96,person,,0,Walder,,Lieb,,H,,,,,,,1,,Obmannamtsg,21 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Walder-Lieb, H., Obmannamtsg. 21 Z.",Zürich,,
-1885-berufe-403-097,1885,403,berufe,97,97,person,,0,Walser,,,,Otto,,,,,,,1,,Spitalg,4 II Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Walser, Otto, Spitalg. 4 II Z.",Zürich,,
-1885-berufe-403-098,1885,403,berufe,98,98,person,,0,Weber,,,,J. H,,,,,,,1,,Rathausquai,2 Z,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Weber, J. H., Rathausquai 2 Z.",Zürich,,
+1885-berufe-403-058,1885,403,berufe,58,58,firma,,0,Billian & Sohn,,,,G,,,,,,,1,,Badenerstr,22,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Billian & Sohn, G., Badenerstr. 22 A.",Zürich,,Aussersihl
+1885-berufe-403-059,1885,403,berufe,59,59,person,,0,Brunco,,,,Fr,,,,,,,1,,Neumarkt,24,1,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"☎Brunco, Fr., Neumarkt 24 Z.",Zürich,,Zürich
+1885-berufe-403-060,1885,403,berufe,60,60,person,,0,Frei,,,,Casp,,,,,,,1,,Birmensdorferstr,236,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Frei, Casp., Birmensdorferstr. 236 W.",Zürich,,Wiedikon
+1885-berufe-403-061,1885,403,berufe,61,61,person,,0,Gustädt,,,,H,,,,,,,1,,Oberdorfg,30,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Gustädt, H., Oberdorfg. 30 Z.",Zürich,,Zürich
+1885-berufe-403-062,1885,403,berufe,62,62,person,,0,Hablützel,,,,Otto,,,,,,,1,,Rennweg,44,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Hablützel, Otto, Rennweg 44 Z.",Zürich,,Zürich
+1885-berufe-403-063,1885,403,berufe,63,63,person,,0,Hartmann,,,,Wilh,,,,,,,1,,Augustinerg,20,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Hartmann, Wilh., Augustinerg. 20 Z.",Zürich,,Zürich
+1885-berufe-403-064,1885,403,berufe,64,64,firma,,0,Härry & Saxer,,,,,,,,,,,1,,Thalacker,24,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Härry & Saxer, Thalacker 24 Z. (Wanduhr en gros.)",Zürich,,Zürich
+1885-berufe-403-065,1885,403,berufe,65,65,person,,0,Heer,,Stapfer,,Jac,,,,,,,1,,Werdmühleg,26,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Heer-Stapfer, Jac., Werdmühleg. 26 Z. (en gros.)",Zürich,,Zürich
+1885-berufe-403-066,1885,403,berufe,66,66,person,,0,Hofmann,,,,C,,,,,,,1,,Fraumünsterstr,27,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Hofmann, C., Fraumünsterstr. 27 Z.",Zürich,,Zürich
+1885-berufe-403-067,1885,403,berufe,67,67,person,,0,Honegger,,,,Ad,,,,,,,1,,Münsterhof,18,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Honegger, Ad., Münsterhof 18 Z.",Zürich,,Zürich
+1885-berufe-403-068,1885,403,berufe,68,68,person,,0,Honegger,,,,M,,,,,,,1,,Klosbachstr,30,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Honegger, M., Klosbachstr. 30 Ho.",Zürich,,Hottingen
+1885-berufe-403-069,1885,403,berufe,69,69,person,,0,Hürlimann,,,,Heinr,,,,,,,1,,Weinpl,5,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Hürlimann, Heinr., Weinpl. 5 Z.",Zürich,,Zürich
+1885-berufe-403-070,1885,403,berufe,70,70,person,,0,Käser,,,,Joh. Jac,,,,,,,1,,Rennweg,23,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Käser, Joh. Jac., Rennweg 23 Z.",Zürich,,Zürich
+1885-berufe-403-071,1885,403,berufe,71,71,person,,0,Kaufmann,,,,Jos,,,,,,,1,,Augustinerg,16,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Kaufmann, Jos., Augustinerg. 16 Z.",Zürich,,Zürich
+1885-berufe-403-072,1885,403,berufe,72,72,person,,0,Kienast,,,,Joh,,,,,,,1,,Hofstr,23,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Kienast, Joh., Hofstr. 23 Ho.",Zürich,,Hottingen
+1885-berufe-403-073,1885,403,berufe,73,73,person,,0,Kümmerle,,,,Heinr,,,,,,,1,,Stüssihofstatt,8,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Kümmerle, Heinr., Stüssihofstatt 8 Z.",Zürich,,Zürich
+1885-berufe-403-074,1885,403,berufe,74,74,person,,0,Lansel,,,,Ant,,,,,,,1,,Limmatquai,2,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Lansel, Ant., Limmatquai 2 Z.",Zürich,,Zürich
+1885-berufe-403-075,1885,403,berufe,75,75,person,,0,Lanz,,,,Wwe,,Wwe.,,,,,1,,Blumenstr,41,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Lanz, Wwe., Blumenstr. 41 A.",Zürich,,Aussersihl
+1885-berufe-403-076,1885,403,berufe,76,76,person,,0,Lienhard,,,,Jac,,,,,,,1,,Neumarkt,29,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Lienhard, Jac., Neumarkt 29 Z.",Zürich,,Zürich
+1885-berufe-403-077,1885,403,berufe,77,77,person,,0,Meyer,,,,Ludw,,,,,,,1,,Glockeng,10,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Meyer, Ludw., Glockeng. 10 Z.",Zürich,,Zürich
+1885-berufe-403-078,1885,403,berufe,78,78,person,,0,Müller,,,,Ado,,,,,,,1,,Niederdorfstr,46,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Müller, Ado., Niederdorfstr. 46 Z.",Zürich,,Zürich
+1885-berufe-403-079,1885,403,berufe,79,79,person,,0,Müller,,,,Henri,,,,,,,1,,Asylstr,11,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Müller, Henri, Asylstr. 11 Ho.",Zürich,,Hottingen
+1885-berufe-403-080,1885,403,berufe,80,80,person,,0,Nussberger,,,,Heinr,,,,,,,1,,Stampfenbachstr,24,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Nussberger, Heinr., Stampfenbachstr. 24 U.",Zürich,,Unterstrass
+1885-berufe-403-081,1885,403,berufe,81,81,person,,0,Pfenniger,,,,Theod,,,,,,,1,,Bederstr,8,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Pfenniger, Theod., Bederstr. 8 E.",Zürich,,Enge
+1885-berufe-403-082,1885,403,berufe,82,82,person,,0,Reiff,,,,Joh. Friedr,,,,,,,1,,Kuttelg,11,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Reiff, Joh. Friedr., Kuttelg. 11 Z.",Zürich,,Zürich
+1885-berufe-403-083,1885,403,berufe,83,83,person,,0,Rosenmund,,Billetter,,Friedr,,,,,,,1,,Wühre,7,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Rosenmund-Billetter, Friedr., Wühre 7 Z.",Zürich,,Zürich
+1885-berufe-403-084,1885,403,berufe,84,84,person,,0,Schaub,,,,Jac,,,,,,,1,,Petershofst,9,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Schaub, Jac., Petershofst. 9 Z. (en gros.)",Zürich,,Zürich
+1885-berufe-403-085,1885,403,berufe,85,85,person,,0,Schmucki,,,,Ferd,,,,,,,1,,Militärstr,2,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Schmucki, Ferd., Militärstr. 2 A.",Zürich,,Aussersihl
+1885-berufe-403-086,1885,403,berufe,86,86,person,,0,Schnurrenberger,,,,J,,,,,,,1,,Berglistr,11,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Schnurrenberger, J., Berglistr. 11 R.",Zürich,,Riesbach
+1885-berufe-403-087,1885,403,berufe,87,87,person,,0,Schulthess,,,,Conr,,,,,,,1,,Feldeggstr,79,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Schulthess, Conr., Feldeggstr. 79 R.",Zürich,,Riesbach
+1885-berufe-403-088,1885,403,berufe,88,88,person,,0,Schuppisser,,,,J,,,,,,,1,,Universitätsstr,21,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Schuppisser, J., Universitätsstr. 21 O.",Zürich,,Oberstrass
+1885-berufe-403-089,1885,403,berufe,89,89,person,,0,Siegfried,,,,J,,,,,,,1,,Münsterhof,18,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Siegfried, J., Münsterhof 18 Z.",Zürich,,Zürich
+1885-berufe-403-090,1885,403,berufe,90,90,person,,0,Stadtmann,,,,Joh,,,,,,,1,,Zurindenstr,12 c,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Stadtmann, Joh., Zurindenstr. 12 c W.",Zürich,,Wiedikon
+1885-berufe-403-091,1885,403,berufe,91,91,person,,0,Steiner,,Brunner,,R,,,,,,,1,,Kirchg,50,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Steiner-Brunner, R., Kirchg. 50 I Z. (en gros.)",Zürich,,Zürich
+1885-berufe-403-092,1885,403,berufe,92,92,person,,0,Tempelmann,,,,Gottfr,,,,,,,1,,Bleicherweg,36,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Tempelmann, Gottfr., Bleicherweg 36 Z.",Zürich,,Zürich
+1885-berufe-403-093,1885,403,berufe,93,93,firma,,0,Tobler,,,,Gebrüder,,,,,,,1,,Löwenpl,43,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Tobler, Gebrüder, Löwenpl. 43 Z. (Pendulen en gros.)",Zürich,,Zürich
+1885-berufe-403-094,1885,403,berufe,94,94,person,,0,Unterfinger,,,,Alois,,,,,,,1,,Seefeldstr,32,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Unterfinger, Alois, Seefeldstr. 32 R.",Zürich,,Riesbach
+1885-berufe-403-095,1885,403,berufe,95,95,person,,0,Veil,,,,Jos,,,,,,,1,,Sägestr,1,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Veil, Jos., Sägestr. 1 A.",Zürich,,Aussersihl
+1885-berufe-403-096,1885,403,berufe,96,96,person,,0,Walder,,Lieb,,H,,,,,,,1,,Obmannamtsg,21,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Walder-Lieb, H., Obmannamtsg. 21 Z.",Zürich,,Zürich
+1885-berufe-403-097,1885,403,berufe,97,97,person,,0,Walser,,,,Otto,,,,,,,1,,Spitalg,4,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Walser, Otto, Spitalg. 4 II Z.",Zürich,,Zürich
+1885-berufe-403-098,1885,403,berufe,98,98,person,,0,Weber,,,,J. H,,,,,,,1,,Rathausquai,2,,Uhrenhandlungen u. Uhrenmacher.,"qwen3.8-27b, Bild 2x",high,,"Weber, J. H., Rathausquai 2 Z.",Zürich,,Zürich
 1885-berufe-404-001,1885,404,berufe,1,1,person,,0,Wissmann,,,,Fr,,,,Uhrmacher,,,1,,Brunng,9,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Wissmann, Fr., Brunn g. 9 II Z.",Zürich,,Zürich
 1885-berufe-404-002,1885,404,berufe,2,2,person,,0,Zuber,,,,Jac,,,,Uhrmacher,,,1,,Winkelg,3,,Uhrmacher.,"qwen3.8-27b, Bild 2x",high,,"Zuber, Jac., Wink elg. 3 A.",Zürich,,Aussersihl
 1885-berufe-404-003,1885,404,berufe,3,3,person,,0,Holzach,,,,Ed,,,,Vanille,,,1,,Rennweg,14,,Vanille.,"qwen3.8-27b, Bild 2x",high,,"Holzach, Ed., Rennweg 14 Z. (en gros.)",Zürich,,Zürich

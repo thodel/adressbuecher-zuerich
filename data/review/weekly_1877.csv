@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1877,1,1877-einwohner-071-064,Götschi,Carl,Lehrer,Thalstr,33,Hottingen,,71,1,
+1877,2,1877-berufe-288-102,Bolleter & Cie.,R,Handel,Feldeggstr,33,Riesbach,,288,1,
+1877,3,1877-einwohner-145-039,Morf,Maria,Wäscherin,auf d. Gabler,63,Enge,,145,1,
+1877,4,1877-einwohner-131-003,Lüthi,Heinr,Wagnermstr.,Vordeldorf,56,Wiedikon,,131,0,«Vordeldorf» statt «Vorderdorf»
+1877,5,1877-einwohner-073-033,Greutert,Clara,Part.,mittl. Hard,177,Aussersihl,,73,1,
+1877,6,1877-einwohner-161-008,Pfister,Elis,Kosthalterin,Frankeng,30,Zürich,,161,1,
+1877,7,1877-einwohner-230-073,Widmer,Herm,Tapezirergeh.,Hinterdorf,210,Wiedikon,,230,1,
+1877,8,1877-einwohner-081-025,Hafner,Jac,Controleur d. N. O. B.,,50,Unterstrass,,81,1,ohne Strasse gedruckt («50 U.»)
+1877,9,1877-einwohner-121-005,Kunz,Alb,Xilograph,Roseng,8,Zürich,,121,1,
+1877,10,1877-einwohner-095-054,Honegger,Casp,Controleur,Weite Gasse,5,Zürich,,95,1,
+1877,11,1877-einwohner-218-047,Vontobel,Anna,Cartonagearb.,Zeltweg,38,Hottingen,,218,1,
+1877,12,1877-einwohner-156-018,v. Orelli,Joh. Jac,Kaufm.,Falkeng,15,Zürich,,156,1,
+1877,13,1877-berufe-253-004,Baumann,Rud,,Niederdorfstr,20,Zürich,,253,1,Beruf aus der Rubrik (heading)
+1877,14,1877-einwohner-204-081,Strasser,Jac,Färber,Blatterstr,11,Riesbach,,204,1,
+1877,15,1877-berufe-249-089,Dietrich,Jul. Henri,Aerzte,Mühlebachstr,50,Riesbach,,249,1,
+1877,16,1877-einwohner-196-041,Spinner,Joh,Taglöhner,Eierbrecht,102 a,Hirslanden,,196,1,
+1877,17,1877-einwohner-035-051,Brunner,Fritz,Spenglermeister,Hirschengraben,1,Zürich,,35,1,"Wohnung Hirschengraben 1, Magazin Limmatquai 22"
+1877,18,1877-einwohner-136-060,Meier,Heinr,"Fuhr- u. Pferdehalter, Gasthofbesitzer z. weissen Kreuz",Seefeldstr,5,Riesbach,,136,1,
+1877,19,1877-einwohner-230-029,Widmer,Barb,Part.,Rämistr,21,Zürich,,230,1,
+1877,20,1877-einwohner-022-013,Bertschinger,Heinr,Schuhmachermeister,Alte Landstrasse,87,Riesbach,,22,1,

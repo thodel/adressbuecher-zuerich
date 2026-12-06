@@ -3301,7 +3301,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1902-berufe-571-091,wahrscheinlich,1913,"Pfaeu, (am Heimplatz",,21.91,,ptt:P-260-1_3_1913:22556,e88f56568ec,
 1902-berufe-572-003,möglich,1909,Rigi-Apotheke,Ottikerstrasse 19,3636,,ptt:P-260-1_Zuerich_1909:7353,e71b542bc2a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0267.jp2/full/max/0/default.jpg
 1902-berufe-572-007,möglich,1909,Rössli Rössligasse,Rössligasse 7,898,,ptt:P-260-1_Zuerich_1909:4166,e0c90b60fe6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
-1902-berufe-572-009,sicher,1909,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1909:7140,e3c6674baf0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0262.jp2/full/max/0/default.jpg
+1902-berufe-572-009,sicher,1909,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1909:7140,efd1dca22b1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0262.jp2/full/max/0/default.jpg
 1902-berufe-572-012,wahrscheinlich,1909,Schiff,Limmatquai 10,4181,,ptt:P-260-1_Zuerich_1909:4169,ed89684bf81,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1902-berufe-572-013,möglich,1909,Schwanen,Schwanengasse,4284,,ptt:P-260-1_Zuerich_1909:4170,e5397681188,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1902-berufe-572-014,wahrscheinlich,1909,Schweizerhof,Limmatquai 12,4204,,ptt:P-260-1_Zuerich_1909:4171,ebd182e152d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
@@ -5706,7 +5706,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1904-berufe-516-091,wahrscheinlich,1913,"Pfaeu, (am Heimplatz",,21.91,,ptt:P-260-1_3_1913:22556,e88f56568ec,
 1904-berufe-516-097,wahrscheinlich,1914,"Romer, Albin",,36.15,,ptt:P-260-1_3_1914:30898,e77e7c23432,
 1904-berufe-516-101,möglich,1909,Rössli Rössligasse,Rössligasse 7,898,,ptt:P-260-1_Zuerich_1909:4166,e0c90b60fe6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
-1904-berufe-517-001,sicher,1909,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1909:7140,e3c6674baf0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0262.jp2/full/max/0/default.jpg
+1904-berufe-517-001,sicher,1909,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1909:7140,efd1dca22b1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0262.jp2/full/max/0/default.jpg
 1904-berufe-517-003,wahrscheinlich,1909,Schiff,Limmatquai 10,4181,,ptt:P-260-1_Zuerich_1909:4169,ed89684bf81,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1904-berufe-517-004,möglich,1909,Schwanen,Schwanengasse,4284,,ptt:P-260-1_Zuerich_1909:4170,e5397681188,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1904-berufe-517-005,wahrscheinlich,1909,Schweizerhof,Limmatquai 12,4204,,ptt:P-260-1_Zuerich_1909:4171,ebd182e152d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
@@ -9257,7 +9257,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1905-berufe-543-057,wahrscheinlich,1909,Rose,Rosengasse 5,6227,,ptt:P-260-1_Zuerich_1909:4165,e2c86d535e4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1905-berufe-543-058,möglich,1914,"Roseneck, (J. Hasslach)",,55.89,,ptt:P-260-1_3_1914:23871,ea79366e986,
 1905-berufe-543-059,möglich,1909,Rössli Rössligasse,Rössligasse 7,898,,ptt:P-260-1_Zuerich_1909:4166,e0c90b60fe6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
-1905-berufe-543-061,sicher,1909,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1909:7140,e3c6674baf0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0262.jp2/full/max/0/default.jpg
+1905-berufe-543-061,sicher,1909,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1909:7140,efd1dca22b1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0262.jp2/full/max/0/default.jpg
 1905-berufe-543-064,wahrscheinlich,1909,Schiff,Limmatquai 10,4181,,ptt:P-260-1_Zuerich_1909:4169,ed89684bf81,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1905-berufe-543-065,möglich,1909,Schwanen,Schwanengasse,4284,,ptt:P-260-1_Zuerich_1909:4170,e5397681188,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1905-berufe-543-066,wahrscheinlich,1909,Schweizerhof,Limmatquai 12,4204,,ptt:P-260-1_Zuerich_1909:4171,ebd182e152d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
@@ -26002,7 +26002,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1909-berufe-619-019,wahrscheinlich,1909,Rose,Rosengasse 5,6227,,ptt:P-260-1_Zuerich_1909:4165,e2c86d535e4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1909-berufe-619-020,möglich,1914,"Roseneck, (J. Hasslach)",,55.89,,ptt:P-260-1_3_1914:23871,ea79366e986,
 1909-berufe-619-021,möglich,1909,Rössli Rössligasse,Rössligasse 7,898,,ptt:P-260-1_Zuerich_1909:4166,e0c90b60fe6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
-1909-berufe-619-023,sicher,1909,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1909:7140,e3c6674baf0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0262.jp2/full/max/0/default.jpg
+1909-berufe-619-023,sicher,1909,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1909:7140,efd1dca22b1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0262.jp2/full/max/0/default.jpg
 1909-berufe-619-026,wahrscheinlich,1909,Schiff,Limmatquai 10,4181,,ptt:P-260-1_Zuerich_1909:4169,ed89684bf81,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1909-berufe-619-027,möglich,1909,Schwanen,Schwanengasse,4284,,ptt:P-260-1_Zuerich_1909:4170,e5397681188,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1909-berufe-619-028,wahrscheinlich,1909,Schweizerhof,Limmatquai 12,4204,,ptt:P-260-1_Zuerich_1909:4171,ebd182e152d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
@@ -30668,7 +30668,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-berufe-661-076,wahrscheinlich,1909,Rose,Rosengasse 5,6227,,ptt:P-260-1_Zuerich_1909:4165,e2c86d535e4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1910-berufe-661-077,möglich,1914,"Roseneck, (J. Hasslach)",,55.89,,ptt:P-260-1_3_1914:23871,ea79366e986,
 1910-berufe-661-078,möglich,1909,Rössli Rössligasse,Rössligasse 7,898,,ptt:P-260-1_Zuerich_1909:4166,e0c90b60fe6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
-1910-berufe-661-080,sicher,1910,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1910:7408,e3c6674baf0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0271.jp2/full/max/0/default.jpg
+1910-berufe-661-080,sicher,1910,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1910:7408,efd1dca22b1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0271.jp2/full/max/0/default.jpg
 1910-berufe-661-083,wahrscheinlich,1909,Schiff,Limmatquai 10,4181,,ptt:P-260-1_Zuerich_1909:4169,ed89684bf81,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1910-berufe-661-084,möglich,1909,Schwanen,Schwanengasse,4284,,ptt:P-260-1_Zuerich_1909:4170,e5397681188,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1910-berufe-661-085,wahrscheinlich,1909,Schweizerhof,Limmatquai 12,4204,,ptt:P-260-1_Zuerich_1909:4171,ebd182e152d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
@@ -35819,7 +35819,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1911-berufe-690-035,wahrscheinlich,1909,Rose,Rosengasse 5,6227,,ptt:P-260-1_Zuerich_1909:4165,e2c86d535e4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1911-berufe-690-036,möglich,1914,"Roseneck, (J. Hasslach)",,55.89,,ptt:P-260-1_3_1914:23871,ea79366e986,
 1911-berufe-690-037,möglich,1909,Rössli Rössligasse,Rössligasse 7,898,,ptt:P-260-1_Zuerich_1909:4166,e0c90b60fe6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
-1911-berufe-690-039,sicher,1910,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1910:7408,e3c6674baf0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0271.jp2/full/max/0/default.jpg
+1911-berufe-690-039,sicher,1910,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1910:7408,efd1dca22b1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0271.jp2/full/max/0/default.jpg
 1911-berufe-690-042,wahrscheinlich,1909,Schiff,Limmatquai 10,4181,,ptt:P-260-1_Zuerich_1909:4169,ed89684bf81,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1911-berufe-690-043,möglich,1909,Schwanen,Schwanengasse,4284,,ptt:P-260-1_Zuerich_1909:4170,e5397681188,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0188.jp2/full/max/0/default.jpg
 1911-berufe-690-044,wahrscheinlich,1913,"Schweizerhof, (E. Keller-Arnegger)",,94.82,,ptt:P-260-1_3_1913:25667,e1fe8f672e1,
@@ -55538,7 +55538,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1915-berufe-751-011,name,1910,"Krone, B.",Schaffhauserstrasse,2629,,ptt:P-260-1_Zuerich_1910:4222,e668890d073,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1915-berufe-751-015,name,1910,"Limmathof, H.",Niederdorfstrasse 92,3984,,ptt:P-260-1_Zuerich_1910:4225,ef25f076726,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0191.jp2/full/max/0/default.jpg
 1915-berufe-751-020,name,1913,"Merkur, (R. Rist)",,39.29,,ptt:P-260-1_3_1913:25641,e6fc2b1a404,
-1915-berufe-751-039,name,1910,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1910:7408,e3c6674baf0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0271.jp2/full/max/0/default.jpg
+1915-berufe-751-039,name,1910,"Rothaus, J. J.",Marktgasse 17,2322,,ptt:P-260-1_Zuerich_1910:7408,efd1dca22b1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0271.jp2/full/max/0/default.jpg
 1915-berufe-751-070,name,1914,"Biedermann, E.",,34.33,,ptt:P-260-1_3_1914:22653,ef66bb662c8,
 1915-berufe-751-079,name,1910,"Hepp, Anna",Schönberggasse 3,2186,,ptt:P-260-1_Zuerich_1910:3926,ee97274ff9a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0184.jp2/full/max/0/default.jpg
 1915-berufe-751-085,nummer,1914,"Lehmann-Widmer, Pension Leonhardshalde 12",,73.02,7302,ptt:P-260-1_3_1914:28665,ef243bc1cc9,
