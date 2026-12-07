@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1883,1,1883-einwohner-292-059,Wehrli,Paule,Schneiderin,Spiegelg,14,Zürich,,292,1,
+1883,2,1883-einwohner-158-047,Kreis,Edu,Schuster,unt. Schmalzgrube,9,Zürich,,158,1,
+1883,3,1883-einwohner-243-083,Schoch,Gottl,Tapezirermstr.,Langg,14,Hirslanden,,243,1,
+1883,4,1883-berufe-393-009,Schnorf,Heinr,Wirthschaften,Metzgerg,11,Zürich,,393,1,
+1883,5,1883-berufe-383-068,Pfenniger,Theod,,Bederstr,8,Enge,,383,0,Seite ohne Rubrik (heading leer)
+1883,6,1883-einwohner-241-070,Schneider,Anna Barb,Part.,ob. Klusstr,2,Hirslanden,,241,1,
+1883,7,1883-einwohner-103-016,Grob,Carol,Ablagehalterin,Seefeldstr,35,Riesbach,,103,1,
+1883,8,1883-einwohner-072-043,Eigenheer,Anna,Part.,Froschaug,28,Zürich,,72,1,
+1883,9,1883-einwohner-141-064,Isler,Gottfr,Schneider,Sonnenquai,24,Zürich,,141,1,
+1883,10,1883-einwohner-268-082,Studer,Heinr,Feilträger,Limmatquai,66,Zürich,,268,1,
+1883,11,1883-einwohner-234-025,Schelling,Joh,Taglöhner,mittl. Forchstr,63,Hirslanden,,234,1,
+1883,12,1883-einwohner-239-065,Schmid,Verena,Spetterin,Bühlgarten,19,Wiedikon,,239,0,«Staufer» als «Stauffer»
+1883,13,1883-berufe-393-039,Sottaz,Joh. Bapt,Wirthschaften,Josefstr,39,Aussersihl,,393,1,
+1883,14,1883-einwohner-034-068,Bertschi,Conr,Kupferschmied mstr.,Langg,10,Hirslanden,,34,0,«Kupferschmidmstr.» als «Kupferschmied mstr.»
+1883,15,1883-einwohner-042-009,Bodmer,Rob,Kaufm.,Thalg,79,Zürich,,42,1,
+1883,16,1883-einwohner-195-006,Müller,Gust,Posamenterie-Geschäft,Fraumünsterstr,23,Zürich,1,195,0,Werkstatt Stapferweg 208 O. fehlt in den Feldern (nur Laden)
+1883,17,1883-einwohner-285-023,Waisenamtskanzlei,,,In Gassen,14,Zürich,1,285,1,
+1883,18,1883-einwohner-037-094,Bindschädler,Heinr,Landwirth,Friesenberg,170,Wiedikon,,37,1,
+1883,19,1883-einwohner-164-012,Ladmann,Soph,Modiste,Schlüsselg,3,Zürich,,164,1,
+1883,20,1883-einwohner-204-071,Ochsner,Emilie,Feinwäscherin,Oetenbachg,9,Zürich,,204,1,

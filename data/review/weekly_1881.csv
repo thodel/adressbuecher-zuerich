@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1881,1,1881-einwohner-124-035,Hunziker,Ado,Conducteur,Fortunag,16,Zürich,,124,1,
+1881,2,1881-einwohner-143-003,Krauss,Gottfr,Methodistenprediger,Zeltweg,18,Zürich,,143,1,
+1881,3,1881-berufe-339-055,Huber,Wilh,Speereihandlungen,Stadthauspl,13,Zürich,,339,0,Rubrik «Spezereihandlungen» als «Speereihandlungen» gelesen
+1881,4,1881-einwohner-149-061,Lang,Joh,Metzgermstr.,Weinberg,8,Unterstrass,,149,1,
+1881,5,1881-einwohner-193-017,Rahm,Anna,Spetterin,Königeng,6,Zürich,,193,0,«Köngeng.» als «Königeng» gelesen
+1881,6,1881-einwohner-205-069,Salzmann,Carl Joh,Mehlhdlr.,Limmatquai,88,Zürich,,205,1,
+1881,7,1881-berufe-351-059,Näf,Christ,Wirthschaften,Krautgarteng,7,Zürich,,351,1,
+1881,8,1881-berufe-343-001,Steiner,Christ,Tapezirer u. Tapezirerartikel,Langg,34 I III,,,343,0,"«34 I Hi.» als «34 I III», Gebiet fehlt"
+1881,9,1881-einwohner-093-088,Grom,Ant,Schuster,Rosenweg,12,Riesbach,,93,1,
+1881,10,1881-einwohner-088-049,Glättli,Barb,Landwirthin,mittl. Hard,60,Aussersihl,,88,1,
+1881,11,1881-einwohner-133-094,Keller,Ros,Schneiderin,Uetlistr,2 a,Wiedikon,,133,1,
+1881,12,1881-einwohner-051-065,Bühler,Heinr,Arzt,Stadelhoferstr,7,Zürich,,51,1,
+1881,13,1881-berufe-293-055,Bileter,W,Bonnetterie,Bleicherweg,277,Enge,,293,0,«Billeter» als «Bileter»
+1881,14,1881-einwohner-017-088,Altorfer,Carol,Seidenwinderin,mittl. Forchstr,46,,,17,0,"«46 I Hi.» als «46 I III», Gebiet fehlt; Wwe. fehlt"
+1881,15,1881-einwohner-100-066,Hafen,Maria,Modenhdg.,Baschligpl,20,Hottingen,,100,0,«Modenhdlg.» als «Modenhdg.»
+1881,16,1881-einwohner-216-025,Schmidt,Carl,Kaufm.,Florastr,2,Riesbach,,216,1,
+1881,17,1881-einwohner-121-063,Huber,Joh,Stadtbauamtsarb.,Schlossg,48,Wiedikon,,121,1,
+1881,18,1881-einwohner-117-068,Honegger,Jac,Commis,Rösslig,9,Zürich,,117,1,
+1881,19,1881-einwohner-058-011,Deck,R. Heinr,Part.,Stadelhoferpl,12,Zürich,,58,1,
+1881,20,1881-einwohner-213-001,Schlatter,Anna,Spetterin,Münstererg,2,Zürich,,213,0,«Münsterg.» als «Münstererg»

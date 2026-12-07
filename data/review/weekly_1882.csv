@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1882,1,1882-berufe-335-042,Köl liker & Grammer,,Klavierfabrikanten,Froschaug,16,Zürich,,335,0,«Kölliker» als «Köl liker»
+1882,2,1882-einwohner-039-034,Bloch,H,Schriftsetzer,Bäckerstr,36,Aussersihl,,39,1,
+1882,3,1882-berufe-321-015,Zuber,Jac,Coiffeurs u. Coiffeuses,Militärstr,16,Aussersihl,,321,1,
+1882,4,1882-einwohner-084-051,Freitag,Georg,a-Pfarrer,n. Beckenhofstr,219,Unterstrass,,84,1,
+1882,5,1882-einwohner-052-017,Bruppacher,Joh. Paul,Commis,Schanzengraben,7,Enge,,52,1,
+1882,6,1882-einwohner-121-046,Hirzel,Maria,Part.,Flösserg,1,Zürich,,121,1,
+1882,7,1882-einwohner-115-029,Hegner,Emil,Commis,Zeughausstr,31,Aussersihl,,115,1,
+1882,8,1882-einwohner-175-105,Meier,Heinr,"Fuhr- u. Pferdehalter, Gasthofbesitzer z. weissen Kreuz",Seefeldstr,5,Riesbach,,175,1,
+1882,9,1882-einwohner-248-044,Spörri,Jac,Postpacker,Utostr,29,Enge,,248,1,
+1882,10,1882-berufe-362-024,Landolt & Fäsy,,Handel,Thalg,32,Zürich,,362,1,
+1882,11,1882-einwohner-273-012,Völkli,Dorothe,Spetterin,hinterm Dorf,390,Wiedikon,,273,0,«Doroth.» als «Dorothe»
+1882,12,1882-berufe-357-093,Eicher,Joh,Schreiner,Mühlebachstr,22,Riesbach,,357,1,
+1882,13,1882-einwohner-092-043,Germann,Heinr,Statthalteramtsecretär,Stockstr,45,Enge,,92,0,«Statthalteramtssecretär» ohne zweites s
+1882,14,1882-einwohner-286-034,Wethli,Edw,Architect,Ottenweg,11,Riesbach,,286,1,
+1882,15,1882-einwohner-033-074,Bersinger,Joh,Schuster,Badenerstr,315,Aussersihl,,33,1,
+1882,16,1882-berufe-355-063,Diggielmann,Heinr,Schneider,Schlüsselg,10,Zürich,,355,0,"«Diggelmann» als «Diggielmann», Stockwerk I fehlt"
+1882,17,1882-einwohner-050-013,Brun,Xav,Portier,Sonnenquai,10,Zürich,,50,1,
+1882,18,1882-einwohner-210-076,Reymer,Anna,"Spezerei-, Colonial- u. Cigarrengeschäft",Rindermarkt,22,Zürich,,210,1,
+1882,19,1882-einwohner-068-018,Egger,Jac,Buchdruckergeh.,Pfalzg,3,Zürich,,68,1,
+1882,20,1882-einwohner-261-029,Surber,Seline,Part.,Waagg,4,Zürich,,261,1,

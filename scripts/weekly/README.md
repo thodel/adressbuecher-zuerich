@@ -39,6 +39,11 @@ ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
   Einwohner S. 17–299 (Spaltenseite 1–257), dazwischen alle 18 Seiten ein farbiges Inseratblatt (S. 33/34, 51/52, 69/70, 87–90, 107/108,
   125/126, 143/144, 161/162, 179/180, 197/198, 215/216, 233/234; S. 88 ist eine zweite Aufnahme von S. 86); S. 76 und 91 ohne Lesung;
   Berufe S. 303–370 (Spaltenseite 261–330), Spaltenseiten 318–319 fehlen im Digitalisat (zwischen S. 359 = 317 und S. 360 = 320).
+- **1881** nicht übernommen (7.12.2026, Stichprobe 13/20, `data/review/weekly_1881.csv`): «Hi.» hinter dem Stockwerk zweimal als «III»
+  gelesen (Gemeinde fehlt), Strassen- und Namensfehler («Königeng» für «Köngeng.», «Münstererg», «Bileter»), eine Rubrik verlesen.
+  Am Bild geprüft: Einwohner S. 15–281 (Spaltenseite 1–267), S. 282–284 ungelesen; Berufe S. 285–354 (271–340), S. 355 Waaren-Verzeichnis.
+- **1882** und **1883** übernommen am 7.12.2026 (Stichprobe je 16/20, genau an der Schwelle). Seitenbereiche am Bild geprüft; 1883 hatte der
+  Wochenlauf die Einwohner bis S. 322 statt 314. Einige Berufsseiten ohne Rubrikkopf haben keine Rubrik.
 - Danach warten noch die Bände von Strom A ab 1921; dafür den cron auf den Wochenlauf ohne `--years` zurückstellen.
 
 ## Ablauf

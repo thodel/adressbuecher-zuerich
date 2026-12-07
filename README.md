@@ -12,6 +12,8 @@ Telefonbüchern und den anderen Adressbüchern verknüpft werden.
 | 1877, Orell Füssli | 476 | 18 368 | 4 851 | Einwohner 7–243, Berufe 247–301 (S. 247, 298–301 fehlen) |
 | 1878, Orell Füssli | 503 | 20 883 | 5 906 | Einwohner 14–254, Berufe 276–337 |
 | 1879, Orell Füssli | 442 | 22 344 | 6 385 | Einwohner 13–255, Berufe 259–328 |
+| 1882, Orell Füssli | 630 | 26 190 | 6 892 | Einwohner 15–302, Berufe 307–380 |
+| 1883, Orell Füssli | 644 | 27 158 | 6 929 | Einwohner 15–314, Berufe 319–395 |
 | 1885, Orell Füssli | 574 | 27 360 | 7 424 | Einwohner 15–320, Berufe 335–415 |
 | 1900 | 768 | 60 729 | – | Einwohner 33–534 (kein Berufsregister im Band) |
 | 1901 | 1 084 | 64 102 | 12 347 | Einwohner 33–570, Berufe 577–689 |
@@ -129,6 +131,9 @@ prüft Strasse, Hausnummer und Familienname.
 - **1877:** Orell Füssli, Antiqua, gelesen auf tei im Wochenlauf 1877–1899 (Seiten über IIIF der ZB). Wie 1875/1885 steht die alte Gemeinde hinter der Hausnummer, oft mit dem Stockwerk dazwischen («Trittlig. 26 III Z.»). Einwohner S. 7–243 (Spaltenseite 1 «Aarburg» bis 237 «Zyniker»), S. 244–246 Hinweise der Redaktion; Berufsregister S. 247 («Advokaten») bis S. 301 («Wollenwaaren»), S. 302 Titel des Geschäfts-Anzeigers. **Es fehlen** S. 247 (Lesung ohne Schlusszeile) und S. 298–301 (Wirthschaften bis Wollenwaaren; der Wochenlauf hatte sie den Einwohnern zugeordnet und nicht gelesen), zusammen rund 500 Einträge des Berufsregisters. Einwohner-Seiten ohne Schlusszeile: S. 29, 62, 93, 116, 158, 181. Telefon gibt es 1877 noch nicht. Stichprobe (Seed 1877, `data/review/weekly_1877.csv`): 19 von 20 in allen Feldern richtig («Vordeldorf» für «Vorderdorf»).
 - **1878:** Orell Füssli, Antiqua, gelesen auf tei im Wochenlauf 1877–1899 (Seiten über IIIF der ZB). Gemeinde hinter der Hausnummer, oft mit dem Stockwerk dazwischen, wie 1877. S. 13 Abkürzungen; Einwohner S. 14–254 (Spaltenseite 1 «Aarburg» bis 241 «Zyniker»), S. 255 Avis der Redaktion, S. 256–275 Inserate und «Zur Notiz»; Berufsregister S. 276–337 (Spaltenseite 245 «Advocaten» bis 306 «Zuckerwaaren en gros»), S. 338 Inserat. Alle 303 Seiten endeten sauber. Unter Firmen stehen in kleiner Schrift die Teilhaber («Richard Sibler, Josef Sibler, Otto Meier.»); das Modell nahm sie zum Teil als eigene Einträge ohne Adresse. Stichprobe (Seed 1878, `data/review/weekly_1878.csv`): 17 von 20 in allen Feldern richtig (eine Teilhaberzeile, «Riedstr» für «Riedtstr.», einmal Hausnummer und Gemeinde in der Strasse).
 - **1879:** Orell Füssli, Antiqua, gelesen auf tei im Wochenlauf 1877–1899 (Seiten über IIIF der ZB). Gemeinde hinter der Hausnummer, oft mit dem Stockwerk dazwischen, wie 1877/1878. Einwohner S. 13–255 (Spaltenseite 1 «Abderhalden» bis 243 «Zyniker»), S. 256 Avis, S. 257 leer, S. 258 «Zur Notiz»; Berufsregister S. 259–328 (Spaltenseite 247 «Advocaten» bis 316 «Zuckerwaaren en gros»), S. 329 Titel der III. Abtheilung. Alle 316 Seiten endeten sauber. Stichprobe (Seed 1879, `data/review/weekly_1879.csv`): 16 von 20 in allen Feldern richtig, genau an der Schwelle («Klausenweg» für «Klauserweg», «Steinmeizmstr.»/«Horneegg», «Ford.» für «Ferd.», die Firma «— & Vorbrodt» unter Landolt nur als «Landolt»).
+- **1882:** Orell Füssli, Antiqua, gelesen auf tei im Wochenlauf 1877–1899 (Seiten über IIIF der ZB). Gemeinde hinter der Hausnummer, zum Teil mit dem Stockwerk dazwischen, wie 1877–1879. Einwohner S. 15–302 (Spaltenseite 1 «Aal» bis 288 «Zyniker»), S. 303 Avis; Berufsregister S. 307–380 (Spaltenseite 293 «Advocaten» bis 366 «Zündholz-Fabrikation»), S. 381 Strassenverzeichnis (nicht gelesen). Alle gelesenen Seiten endeten sauber. Stichprobe (Seed 1882, `data/review/weekly_1882.csv`): 16 von 20 in allen Feldern richtig, genau an der Schwelle («Köl liker» für «Kölliker», «Dorothe» für «Doroth.», «Statthalteramtsecretär», «Diggielmann» ohne Stockwerk).
+- **1883:** wie 1882. Einwohner S. 15–314 (Spaltenseite 1 «Aal» bis 312 «Zyniker»), S. 315 leer, S. 316 «Zur gefl. Beachtung», S. 317 Titel der II. Abtheilung; Berufsregister S. 319–395 (Spaltenseite 317 «Advocaten» bis 393 «Zündholzfabrikation»); der Wochenlauf hatte die Einwohner bis S. 322. Auf einigen Berufsseiten ohne Rubrikkopf (S. 374, 376, 378, 383) fehlt die Rubrik. Stichprobe (Seed 1883, `data/review/weekly_1883.csv`): 16 von 20 in allen Feldern richtig, genau an der Schwelle (Rubrik fehlt, «Stauffer» für «Staufer», «Kupferschmied mstr.», Werkstatt-Adresse neben dem Laden nicht in den Feldern).
+- **1881** nicht übernommen: Stichprobe 13 von 20 (`data/review/weekly_1881.csv`); u. a. «Hi.» nach dem Stockwerk als «III» gelesen, sodass die Gemeinde fehlt.
 - **1905, 1906 und 1908:** gelesen mit `gemini-3.8-flash` (Google, 3.12.2026), weil die Lesung mit qwen dreimal unter 80 % blieb (zuletzt 15, 14 und
   15 von 20 richtig, `data/review/regeln_2026-11-27/`). Alle 1 845 Seiten endeten sauber; Kosten 23.72 $ im Stapelbetrieb, dazu 0.70 $ für die Probe.
   Text und Felder kommen von Gemini (`data/gemini/<Jahr>/`), Telefon und Gewerbe-Verband von der qwen-Lesung, weil Gemini die Zeichen vor dem Namen
@@ -182,11 +187,11 @@ Wintsch»; «— & Schermuly» war der Vorname); der Zeilentrennstrich im Beruf 
 
 ## Gemeinden
 
-- **1859, 1867, 1875, 1877, 1878, 1879 und 1885** nennen die Stadt und die Ausgemeinden (1875: Aussersihl, Enge, Fluntern,
+- **1859, 1867, 1875, 1877, 1878, 1879, 1882, 1883 und 1885** nennen die Stadt und die Ausgemeinden (1875: Aussersihl, Enge, Fluntern,
   Hirslanden, Hottingen, Oberstrass, Riesbach, Unterstrass, Wiedikon). Sie sind seit der
   Eingemeindung 1893 Teil der Stadt; `municipality` ist darum überall «Zürich». Die alte Gemeinde
   steht im Text des Eintrags («… Rankstrasse 77 R.»), die Hausnummern sind die der alten Gemeinde.
-  1877–1879 steht oft das Stockwerk (römisch) dazwischen («Trittlig. 26 III Z.»); es gehört weder in `building_no` noch in `district`.
+  1877–1883 steht oft das Stockwerk (römisch) dazwischen («Trittlig. 26 III Z.»); es gehört weder in `building_no` noch in `district`.
 - **1900–1913 und 1914–1945** nennen den Stadtkreis vor der Strasse (1900–1913: I–V, 1914–1930: 1–8, 1935–1945: 1–11); `street_raw` steht ohne ihn,
   `district` mit ihm. 1914 setzte das Modell oft den Kreis als Hausnummer («4 Zeughausstr. 29» → 4); `convert.py`
   nimmt dann die Nummer aus der gedruckten Zeile (12 015 Einträge).
