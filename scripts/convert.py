@@ -17,6 +17,8 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from nachbarbaende import NACHBARN, neighbour_fix, rubric_fix
+
 ROOT = Path(__file__).resolve().parents[1]
 QWEN = ROOT / "data" / "qwen"
 CSV = ROOT / "data" / "csv"
@@ -61,7 +63,7 @@ OLD = {"Z": "Zürich", "Zürich": "Zürich", "A": "Aussersihl", "Aussersihl": "A
        "W": "Wiedikon", "Wiedikon": "Wiedikon", "Hli": "Hirslanden"}
 # 1877–1880 steht zum Teil das Stockwerk (römisch) zwischen Hausnummer und Gemeinde: «Trittlig. 26 III Z.»
 FLOOR = r"(?:I{1,3}|IV|VI?)"
-OLD_VOLS = ("1875", "1877", "1878", "1879", "1882", "1883", "1885")
+OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1882", "1883", "1885")
 KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
@@ -94,6 +96,13 @@ SECTIONS = {
     # 1881 nicht übernommen (Stichprobe 13/20, data/review/weekly_1881.csv); Grenzen am Bild 07.12.2026: Einwohner S. 15–281, Berufe S. 285–354.
     # 1882: S. 15 = 1 («Aal») bis S. 302 = 288 («Zyniker»), S. 303 Avis; Berufe S. 307 = 293 («Advocaten») bis S. 380 = 366
     # («Zündholz-Fabrikation»), S. 381 Strassenverzeichnis.
+    # 1880 (Wochenlauf, Grenzen am Bild 06.12.2026): Einwohner S. 17–299 (Spaltenseite 1–257); alle 18 Seiten ein farbiges
+    # Inseratblatt, das nicht dazugehört (S. 33/34, 51/52, 69/70, 87–90, …, 233/234; S. 88 ist eine zweite Aufnahme von S. 86);
+    # Berufe S. 303–370 (Spaltenseite 261–330), Spaltenseiten 318–319 fehlen im Digitalisat. Lesefehler mit den Nachbarbänden
+    # abgefangen (scripts/nachbarbaende.py): Stichprobe 15/20 ohne, 18/20 frisch gezogen mit (weekly_1880b.csv).
+    "1880": [("einwohner", a, b) for a, b in ((17, 32), (35, 50), (53, 68), (71, 86), (91, 106), (109, 124), (127, 142),
+                                              (145, 160), (163, 178), (181, 196), (199, 214), (217, 232), (235, 299))]
+            + [("berufe", 303, 370)],
     "1882": [("einwohner", 15, 302), ("berufe", 307, 380)],
     # 1883: S. 15 = 1 («Aal») bis S. 314 = 312 («Zyniker»); S. 315 leer, S. 316 «Zur gefl. Beachtung», S. 317 Titel II. Abth.,
     # S. 318 leer; Berufe S. 319 = 317 («Advocaten») bis S. 395 = 393 («Zündholzfabrikation»). Der Wochenlauf hatte Einwohner bis 322.
@@ -489,6 +498,14 @@ def main() -> None:
         berufe += [r for r in rows if r["section"] == "berufe"]
         sections += [{"volume": volume, "section": n, "page_from": a, "page_to": b} for n, a, b in SECTIONS[volume]]
         print(volume, dict(sorted(stats.items())))
+    # Lesefehler mit den Nachbarbänden abfangen (scripts/nachbarbaende.py), nur für die Bände in NACHBARN
+    for volume, near in NACHBARN.items():
+        own_b = [r for r in berufe if r["volume"] == volume]
+        own = [r for r in entries if r["volume"] == volume] + own_b
+        near_rows = [r for r in entries + berufe if r["volume"] in near]
+        stats = neighbour_fix(own, near_rows)
+        stats["nb_rubrik"] = rubric_fix(own_b)
+        print(volume, "Nachbarbände", near, dict(sorted(stats.items())))
     CSV.mkdir(parents=True, exist_ok=True)
     # je Band eine Datei: zusammen wären es über 100 MB, die Grenze von GitHub; 80–82 lesen alle 04_*.csv
     for old in (*CSV.glob("04_entries*.csv"), *CSV.glob("04_berufe*.csv")):

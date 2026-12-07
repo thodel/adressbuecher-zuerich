@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+18802,1,1880-einwohner-264-018,Tanner,Jac,Färberges.,Kratz,69,Enge,,264,1,
+18802,2,1880-berufe-325-040,Bock,Barb,,äuss. Querg,170,Unterstrass,,325,1,
+18802,3,1880-berufe-316-081,Tobler,Aloisia,,Weinpl,10 (unterm Hôtel Schwert),Zürich,,316,1,
+18802,4,1880-einwohner-082-099,Frei,J,Part.,Seefeldstr,110,Riesbach,,82,1,
+18802,5,1880-einwohner-063-079,Dietrich,Casp,Handlanger,Friesenberg,144,Wiedikon,,63,1,
+18802,6,1880-einwohner-256-036,Steiner,Wwe,Part.,a. Landstr,96,Oberstrass,,256,0,"Vorname «Wwe» (gedruckt «— -Bachofner, Wwe., Part.»): Stand als Vorname gelesen, Vorname fehlt"
+18802,7,1880-einwohner-188-061,Morf,Rud,Wirth z. Freischütz,Zeltweg,,Hottingen,,188,1,
+18802,8,1880-berufe-354-033,Rüegg,Nachfolger,,Thalacker,11,Zürich,,354,0,Firma «Rüegg-Blass Nachfolger» als Person mit Vorname «Nachfolger»
+18802,9,1880-einwohner-252-035,Stadler,Marie,Dessinateur- u. Broderiegeschäft,Stadthauspl,31,Zürich,,252,1,
+18802,10,1880-einwohner-267-043,Tribolet,Alb,Kaufm.,Seefeldstr,28,Riesbach,,267,1,
+18802,11,1880-einwohner-081-080,Frauenfelder,Jac,Coiffeurgeh.,Rolleng,1,Zürich,,81,1,
+18802,12,1880-einwohner-288-092,Winterholler,Quirin,Handlanger,Rindermarkt,22,Zürich,,288,1,
+18802,13,1880-einwohner-028-020,Baumann,Heinr,Registrator der Kreditanstalt,ob. Bürgli,66,Enge,,28,1,
+18802,14,1880-einwohner-181-081,Meier,Peter Carl,Gärtner,Landstr,80,Riesbach,,181,1,
+18802,15,1880-berufe-356-088,Bleuler,Felix,,Marktg,13,Zürich,,356,1,
+18802,16,1880-einwohner-158-051,Kunz,Joh,Bahnangestellter,Schlössli,30,Wiedikon,,158,1,
+18802,17,1880-einwohner-164-020,Lattmann,Rud,Schneidermstr.,Hinterdorf,16,Wiedikon,,164,1,
+18802,18,1880-einwohner-074-037,Ernst,Joh,Zimmermstr.,Brauerg,378,Aussersihl,,74,1,
+18802,19,1880-einwohner-032-066,Bereuter,Rud,Landwirth,Schützenstr,29,Riesbach,,32,1,
+18802,20,1880-einwohner-277-021,Weber,Clem,Dienstmann,Frankeng,555,Aussersihl,,277,1,

@@ -1,0 +1,115 @@
+"""Lesefehler eines Bandes mit den Nachbarbänden abfangen (von convert.py aufgerufen, nur für Bände in NACHBARN).
+
+Zürich 1880 scheiterte mit qwen an der Stichprobe (15/20). Zwei Regeln halten einer Durchsicht stand (7.12.2026):
+
+- **Rubrik weitergetragen** (Berufsregister): Die Rubriken stehen alphabetisch, die Namen in jeder Rubrik auch. Eine
+  Überschrift ausser der Reihe der Rubriken, unter der das Alphabet der vorigen Rubrik einfach weiterläuft, ist verlesen
+  oder verrutscht («Hutfabrikation» mitten in den Holzhandlungen); ihre Einträge bleiben in der vorigen Rubrik.
+- **Strasse**: Eine Strasse, die es in den Nachbarbänden nicht gibt, wird durch die einzige ähnliche dort ersetzt
+  («Vordeldorf» → «Vorderdorf»).
+
+Verworfen nach Durchsicht: dasselbe für Berufswörter (aus «Bettwaarenhdlr.» würde «-hdlg.», aus «Steingut röhren» «rohen»)
+und Familiennamen derselben Person in den Nachbarbänden (aus «Pfenninger» würde «Pfenniger», aus «Boss hard» «Bossard»:
+die Schreibung schwankt auch im Druck). Systematische Lesefehler, die schon in den Nachbarbänden stehen («Vordeldorf» für
+«Vorderdorf», 267-mal 1878/1879), fängt der Abgleich nicht.
+
+Jede Änderung steht in `qa_flags` («nb_strasse», «nb_rubrik»), der gelesene Text in `text` bleibt.
+"""
+from __future__ import annotations
+
+import re
+import unicodedata
+from collections import Counter, defaultdict
+
+NACHBARN = {"1880": ("1878", "1879")}
+MIN_NEIGHBOUR = 3        # so oft muss die Ersatzform in den Nachbarbänden stehen
+MAX_OWN = 2              # die verlesene Form höchstens so oft im Band selbst …
+MIN_LEN = 6              # … und mindestens so lang (kurze Wörter haben zu viele Nachbarn)
+
+
+def key(s: str) -> str:
+    s = unicodedata.normalize("NFKD", (s or "").lower()).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z]", "", s)
+
+
+def lev1(a: str, b: str) -> bool:
+    """Genau eine Ersetzung, Einfügung oder Auslassung."""
+    if a == b or abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) > len(b):
+        a, b = b, a
+    i = 0
+    while i < len(a) and a[i] == b[i]:
+        i += 1
+    return a[i + 1:] == b[i + 1:] if len(a) == len(b) else a[i:] == b[i + 1:]
+
+
+def variants(k: str) -> set[str]:
+    """Der Schlüssel und alle Formen mit einem Buchstaben weniger: zwei Wörter mit Abstand 1 teilen eine davon."""
+    return {k} | {k[:i] + k[i + 1:] for i in range(len(k))}
+
+
+def deletion_index(near: Counter) -> dict[str, set[str]]:
+    idx: dict[str, set[str]] = defaultdict(set)
+    for c, n in near.items():
+        if n >= MIN_NEIGHBOUR:
+            for v in variants(c):
+                idx[v].add(c)
+    return idx
+
+
+def lexicon_fix(word: str, own: Counter, near: Counter, idx: dict[str, set[str]]) -> str | None:
+    """Ersatzform für ein Wort, das es in den Nachbarbänden nicht gibt; nur wenn sie eindeutig ist."""
+    k = key(word)
+    if len(k) < MIN_LEN or near[k] or own[k] > MAX_OWN:
+        return None
+    cands = {c for v in variants(k) for c in idx.get(v, ()) if lev1(k, c)}
+    return next(iter(cands)) if len(cands) == 1 else None
+
+
+def rubric_fix(rows: list[dict]) -> int:
+    """Berufsregister: verrutschte Überschriften der vorigen Rubrik zurückgeben. Gibt die Zahl der Einträge zurück."""
+    runs: list[list[dict]] = []
+    for r in rows:
+        if runs and runs[-1][0]["heading"] == r["heading"]:
+            runs[-1].append(r)
+        else:
+            runs.append([r])
+    n = 0
+    for i in range(1, len(runs) - 1):
+        h0, h1, h2 = (key(runs[j][0]["heading"]) for j in (i - 1, i, i + 1))
+        if not (h0 < h2 and not h0 <= h1 <= h2):
+            continue                                  # Überschrift steht in der Reihe der Rubriken
+        names = [key(r["surname"]) for r in runs[i] if r["surname"]]
+        last0 = next((key(r["surname"]) for r in reversed(runs[i - 1]) if r["surname"]), "")
+        if not names or not last0 or names[0] < last0 or names != sorted(names):
+            continue                                  # das Alphabet beginnt neu: eigene Rubrik
+        for r in runs[i]:
+            r["qa_flags"] = ";".join(x for x in (r["qa_flags"], f"nb_rubrik:{r['heading']}") if x)
+            r["heading"] = runs[i - 1][0]["heading"]
+            n += 1
+    return n
+
+
+def neighbour_fix(rows: list[dict], near_rows: list[dict]) -> Counter:
+    """Strassen gegen die Nachbarbände prüfen (ändert `rows`)."""
+    stats: Counter = Counter()
+    own_st, near_st = Counter(key(r["street_raw"]) for r in rows), Counter(key(r["street_raw"]) for r in near_rows)
+    form_st: dict[str, Counter] = defaultdict(Counter)       # Schlüssel → gedruckte Formen in den Nachbarbänden
+    for r in near_rows:
+        form_st[key(r["street_raw"])][r["street_raw"]] += 1
+
+    idx = deletion_index(near_st)
+
+    def flag(r: dict, what: str, old: str) -> None:
+        r["qa_flags"] = ";".join(x for x in (r["qa_flags"], f"{what}:{old}") if x)
+        stats[what] += 1
+
+    for r in rows:
+        st = r["street_raw"]
+        if st and not re.search(r"\d", st):                 # mit Nummer im Feld («Fraumünsterst. 25 (Centralhof)») nicht
+            fix = lexicon_fix(st, own_st, near_st, idx)
+            if fix:
+                r["street_raw"] = form_st[fix].most_common(1)[0][0]
+                flag(r, "nb_strasse", st)
+    return stats
