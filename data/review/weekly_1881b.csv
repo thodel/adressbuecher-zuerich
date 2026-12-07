@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+18812,1,1881-einwohner-097-010,Gut,Arn,"Sohn, Glasfabrik.",Hinterdorf,77,Wiedikon,,97,1,
+18812,2,1881-einwohner-041-039,Bollinger,Sam,Spezialeihdlg.,Rosenstr,40,Hottingen,,41,0,«Spezereihdlg.» als «Spezialeihdlg.» gelesen
+18812,3,1881-einwohner-063-065,Ebner,Engelb,Packer,Strehlg,2,Zürich,,63,1,
+18812,4,1881-berufe-299-041,Bossard,Wilhms,Corsetfabrikation,Rennweg,5,Zürich,,299,0,"«Bosshard-Burkhard, Wilhme.» als «Bossard», «Wilhms»"
+18812,5,1881-berufe-305-001,Grosius,J,Geflügelhändler,Wolfbach,23,Hottingen,,305,1,
+18812,6,1881-einwohner-077-009,Frei,Alb,Handlanger,Wildbachstr,33,Riesbach,,77,1,
+18812,7,1881-einwohner-238-024,Stieger,Joh,Maurer,ob. Schmalzgrb,6,Zürich,,238,1,
+18812,8,1881-einwohner-146-078,Kunz,Joh,Glaser,Flühg,41,Riesbach,,146,1,
+18812,9,1881-einwohner-231-011,Spillmann,Heinr,Kaufm.,Steing,14,Zürich,,231,1,
+18812,10,1881-einwohner-235-089,Stehli,Gottfr,Schneidermstr.,Marktg,21,Zürich,,235,1,
+18812,11,1881-einwohner-272-054,Wiser,Joh. Dav,Eisenhdlg.,Münsterhof,1,Zürich,,272,1,
+18812,12,1881-berufe-296-059,Egli & Scheffer,,,Kirchg,48,Zürich,,296,1,
+18812,13,1881-berufe-336-106,Huber,Bernh,,Roseng,7,Zürich,,336,1,
+18812,14,1881-einwohner-147-052,Kupper,Barb,Spetterin,Preierg,22,Zürich,,147,1,
+18812,15,1881-einwohner-115-095,Hofstetter,Heinr,Anrüster,Seilerg,3,Aussersihl,,115,1,
+18812,16,1881-berufe-320-012,Streuli,Joh,,Löwenstr,59,Zürich,,320,1,
+18812,17,1881-berufe-327-040,Rupprecht,Elis,Sprachlehrer,Badenerstr,846,Aussersihl,,327,1,
+18812,18,1881-einwohner-150-065,Lautenschlager,Aug,Bahnangestellter,Werdstr,65,Aussersihl,,150,1,
+18812,19,1881-einwohner-145-021,Kuhn,Theoph,Buchhalter,Weineggstr,5,Riesbach,,145,1,
+18812,20,1881-einwohner-160-029,Marth,Heinr,Maurer,Schipfe,17,Zürich,,160,1,

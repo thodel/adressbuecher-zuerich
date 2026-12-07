@@ -21,7 +21,11 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 
-NACHBARN = {"1880": ("1878", "1879")}
+NACHBARN = {"1880": ("1878", "1879"), "1881": ("1879", "1880", "1882")}
+# Regeln je Band. 1880 ist mit «rubrik» und «strasse» geprüft und übernommen (7.12.2026); 1881 braucht dazu die verlesene
+# Rubrik («Speereihandlungen») und das fehlende Gebiet («34 I Hi.» als «34 I III»).
+REGELN = {"1880": {"rubrik", "strasse"}, "1881": {"rubrik", "strasse", "rubrikname", "gebiet", "varianten"}}
+GEBIET_SHARE = 0.9       # Gebiet aus der Strasse: so viele Einträge der Strasse in den Nachbarbänden im selben Gebiet
 MIN_NEIGHBOUR = 3        # so oft muss die Ersatzform in den Nachbarbänden stehen
 MAX_OWN = 2              # die verlesene Form höchstens so oft im Band selbst …
 MIN_LEN = 6              # … und mindestens so lang (kurze Wörter haben zu viele Nachbarn)
@@ -58,13 +62,25 @@ def deletion_index(near: Counter) -> dict[str, set[str]]:
     return idx
 
 
-def lexicon_fix(word: str, own: Counter, near: Counter, idx: dict[str, set[str]]) -> str | None:
-    """Ersatzform für ein Wort, das es in den Nachbarbänden nicht gibt; nur wenn sie eindeutig ist."""
+def spelling(k: str) -> str:
+    """Schreibung ohne die Schwankungen des Drucks: Doppelbuchstaben, th/t, c/k."""
+    k = re.sub(r"(.)\1", r"\1", k)
+    return re.sub(r"(.)\1", r"\1", k.replace("th", "t").replace("c", "k"))
+
+
+def lexicon_fix(word: str, own: Counter, near: Counter, idx: dict[str, set[str]], keep_variants: bool = False) -> str | None:
+    """Ersatzform für ein Wort, das es in den Nachbarbänden nicht gibt; nur wenn sie eindeutig ist. Mit `keep_variants`
+    bleibt eine Form, die sich nur in der Schreibung unterscheidet («Rathhauspl.», «Bonnetterie», «z. Neugut»)."""
     k = key(word)
     if len(k) < MIN_LEN or near[k] or own[k] > MAX_OWN:
         return None
     cands = {c for v in variants(k) for c in idx.get(v, ()) if lev1(k, c)}
-    return next(iter(cands)) if len(cands) == 1 else None
+    if len(cands) != 1:
+        return None
+    c = next(iter(cands))
+    if keep_variants and (spelling(c) == spelling(k) or key(re.sub(r"^z\.\s*", "", word)) == c or k == "z" + c):
+        return None                                           # nur Schreibung oder «z.» davor («z. Engehof» / «Engehof»)
+    return c
 
 
 def rubric_fix(rows: list[dict]) -> int:
@@ -91,13 +107,16 @@ def rubric_fix(rows: list[dict]) -> int:
     return n
 
 
-def neighbour_fix(rows: list[dict], near_rows: list[dict]) -> Counter:
-    """Strassen gegen die Nachbarbände prüfen (ändert `rows`)."""
+def neighbour_fix(rows: list[dict], near_rows: list[dict], rules: set[str] = frozenset({"strasse"})) -> Counter:
+    """Strassen (und je nach `rules` Rubrik und Gebiet) gegen die Nachbarbände prüfen (ändert `rows`)."""
     stats: Counter = Counter()
     own_st, near_st = Counter(key(r["street_raw"]) for r in rows), Counter(key(r["street_raw"]) for r in near_rows)
     form_st: dict[str, Counter] = defaultdict(Counter)       # Schlüssel → gedruckte Formen in den Nachbarbänden
+    area: dict[str, Counter] = defaultdict(Counter)          # Strasse → Gebiet in den Nachbarbänden
     for r in near_rows:
         form_st[key(r["street_raw"])][r["street_raw"]] += 1
+        if r["district"] and r["street_raw"]:
+            area[key(r["street_raw"])][r["district"]] += 1
 
     idx = deletion_index(near_st)
 
@@ -107,9 +126,37 @@ def neighbour_fix(rows: list[dict], near_rows: list[dict]) -> Counter:
 
     for r in rows:
         st = r["street_raw"]
-        if st and not re.search(r"\d", st):                 # mit Nummer im Feld («Fraumünsterst. 25 (Centralhof)») nicht
-            fix = lexicon_fix(st, own_st, near_st, idx)
+        if "strasse" in rules and st and not re.search(r"\d", st):   # mit Nummer im Feld nicht
+            fix = lexicon_fix(st, own_st, near_st, idx, "varianten" in rules)
             if fix:
                 r["street_raw"] = form_st[fix].most_common(1)[0][0]
                 flag(r, "nb_strasse", st)
+        if "gebiet" in rules and not r["district"] and r["street_raw"]:
+            # «Langg. 34 I Hi.» als «34 I III» gelesen: das Gebiet fehlt; die Strasse liegt in den Nachbarbänden in einem Gebiet
+            a = area.get(key(r["street_raw"]))
+            if a and sum(a.values()) >= MIN_NEIGHBOUR and a.most_common(1)[0][1] >= GEBIET_SHARE * sum(a.values()):
+                r["district"] = a.most_common(1)[0][0]
+                flag(r, "nb_gebiet", "")
+    if "rubrikname" in rules:
+        # Rubriken heissen jedes Jahr gleich: eine Rubrik, die es in den Nachbarbänden nicht gibt, wird die einzige ähnliche dort
+        near_h = Counter(key(r["heading"]) for r in near_rows if r["section"] == "berufe" and r["heading"])
+        form_h: dict[str, Counter] = defaultdict(Counter)
+        for r in near_rows:
+            if r["section"] == "berufe" and r["heading"]:
+                form_h[key(r["heading"])][r["heading"]] += 1
+        idx_h = deletion_index(near_h)
+        fixed: dict[str, str | None] = {}
+        for r in rows:
+            h = r["heading"]
+            if r["section"] != "berufe" or not h:
+                continue
+            if h not in fixed:
+                k = key(h)
+                cands = set() if near_h[k] or len(k) < MIN_LEN else {c for v in variants(k) for c in idx_h.get(v, ()) if lev1(k, c)}
+                if "varianten" in rules:
+                    cands = {c for c in cands if spelling(c) != spelling(k)}
+                fixed[h] = form_h[next(iter(cands))].most_common(1)[0][0] if len(cands) == 1 else None
+            if fixed[h]:
+                r["heading"] = fixed[h]
+                flag(r, "nb_rubrikname", h)
     return stats
