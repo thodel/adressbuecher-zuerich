@@ -13,6 +13,10 @@ und Familiennamen derselben Person in den Nachbarbänden (aus «Pfenninger» wü
 die Schreibung schwankt auch im Druck). Systematische Lesefehler, die schon in den Nachbarbänden stehen («Vordeldorf» für
 «Vorderdorf», 267-mal 1878/1879), fängt der Abgleich nicht.
 
+Seit 7.12.2026 auch für 1878, 1879 und 1881, mit den Regeln je Band in REGELN (dazu verlesene Rubriknamen, das Gebiet aus der
+Strasse und das Schonen von Schreibvarianten). Eine Durchsicht von 20 Korrekturen in 1878/1879 am Bild ergab drei Verschärfungen:
+keine Einträge in eine leere Rubrik, «u.»/«&» und Plural-e in Rubriknamen sind Schreibvarianten, Gräben der Altstadt bleiben.
+
 Jede Änderung steht in `qa_flags` («nb_strasse», «nb_rubrik»), der gelesene Text in `text` bleibt.
 """
 from __future__ import annotations
@@ -21,10 +25,16 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 
-NACHBARN = {"1880": ("1878", "1879"), "1881": ("1879", "1880", "1882")}
+# Reihenfolge zählt: ein Band sieht seine Nachbarn so, wie sie bis dahin berichtigt sind. 1880 und 1881 kommen zuerst, damit
+# sie bleiben, wie sie geprüft und übernommen sind; 1878 und 1879 (nachträglich, 7.12.2026) sehen 1880/1881 berichtigt.
+NACHBARN = {"1880": ("1878", "1879"), "1881": ("1879", "1880", "1882"),
+            "1878": ("1877", "1879", "1880"), "1879": ("1878", "1880", "1881")}
 # Regeln je Band. 1880 ist mit «rubrik» und «strasse» geprüft und übernommen (7.12.2026); 1881 braucht dazu die verlesene
 # Rubrik («Speereihandlungen») und das fehlende Gebiet («34 I Hi.» als «34 I III»).
-REGELN = {"1880": {"rubrik", "strasse"}, "1881": {"rubrik", "strasse", "rubrikname", "gebiet", "varianten"}}
+ALLE = {"rubrik", "strasse", "rubrikname", "gebiet", "varianten"}
+REGELN = {"1880": {"rubrik", "strasse"}, "1881": ALLE, "1878": ALLE, "1879": ALLE}
+# Gräben der Altstadt, gedruckt «-gr.»: nie zu einer «-g.» (Gasse) machen, auch wenn die Nachbarbände die Form nicht haben
+GRABEN = {"hirschengr", "seilergr", "schanzengr", "froschengr", "schutzengr", "wolfbachgr"}
 GEBIET_SHARE = 0.9       # Gebiet aus der Strasse: so viele Einträge der Strasse in den Nachbarbänden im selben Gebiet
 MIN_NEIGHBOUR = 3        # so oft muss die Ersatzform in den Nachbarbänden stehen
 MAX_OWN = 2              # die verlesene Form höchstens so oft im Band selbst …
@@ -80,6 +90,8 @@ def lexicon_fix(word: str, own: Counter, near: Counter, idx: dict[str, set[str]]
     c = next(iter(cands))
     if keep_variants and (spelling(c) == spelling(k) or key(re.sub(r"^z\.\s*", "", word)) == c or k == "z" + c):
         return None                                           # nur Schreibung oder «z.» davor («z. Engehof» / «Engehof»)
+    if k in GRABEN:
+        return None                                           # «Schützengr.» ist Schützengraben, nicht «Schützeng.»
     return c
 
 
@@ -96,6 +108,8 @@ def rubric_fix(rows: list[dict]) -> int:
         h0, h1, h2 = (key(runs[j][0]["heading"]) for j in (i - 1, i, i + 1))
         if not (h0 < h2 and not h0 <= h1 <= h2):
             continue                                  # Überschrift steht in der Reihe der Rubriken
+        if not runs[i - 1][0]["heading"]:
+            continue                                  # die vorige Rubrik ist leer (Seite ohne Kopf): nichts zu übernehmen
         names = [key(r["surname"]) for r in runs[i] if r["surname"]]
         last0 = next((key(r["surname"]) for r in reversed(runs[i - 1]) if r["surname"]), "")
         if not names or not last0 or names[0] < last0 or names != sorted(names):
@@ -154,7 +168,11 @@ def neighbour_fix(rows: list[dict], near_rows: list[dict], rules: set[str] = fro
                 k = key(h)
                 cands = set() if near_h[k] or len(k) < MIN_LEN else {c for v in variants(k) for c in idx_h.get(v, ()) if lev1(k, c)}
                 if "varianten" in rules:
-                    cands = {c for c in cands if spelling(c) != spelling(k)}
+                    def loose(x: str) -> str:              # «u.»/«und»/«&» und ein Plural-e sind Schreibvarianten
+                        return spelling(re.sub(r"(und|u)(?=[a-z])", "", x)).rstrip("e")
+                    raw_k = key(re.sub(r"\s(u\.|und|&)\s", " ", h))
+                    cands = {c for c in cands if spelling(c) != spelling(k) and loose(c) != loose(raw_k)
+                             and not any(loose(key(f)) == loose(raw_k) for f in form_h[c])}
                 fixed[h] = form_h[next(iter(cands))].most_common(1)[0][0] if len(cands) == 1 else None
             if fixed[h]:
                 r["heading"] = fixed[h]
