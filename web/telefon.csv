@@ -1,105 +1,319 @@
 entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,image
 1880-berufe-339-031,name,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1880-berufe-340-061,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-285-033,name,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1881-berufe-286-070,name,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1881-berufe-287-051,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-291-006,name,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1881-berufe-291-009,name,1880,"Stadler-Vogel, C.",Tiefenhof 8,,,ptt:P-260-1_Zuerich_1880:69,e18666e212e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1881-berufe-294-049,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-294-056,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-294-074,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1880-berufe-340-022,möglich,1909,"Paschoud, F.",Paradeplatz 4,1542,,ptt:P-260-1_Zuerich_1909:6431,ec54096c27b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0245.jp2/full/max/0/default.jpg
+1880-berufe-340-041,möglich,1909,Hug & Co.,Sonnenquai,1600,,ptt:P-260-1_Zuerich_1909:4270,eb8abbee729,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0191.jp2/full/max/0/default.jpg
+1880-berufe-340-061,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1880-berufe-341-047,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1880-berufe-349-033,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-berufe-285-013,wahrscheinlich,1880,"Goll, A.",Sihlstrasse 20,,,ptt:P-260-1_Zuerich_1880:21,e2b08d6b693,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-285-033,wahrscheinlich,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-286-011,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-286-015,sicher,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-286-058,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-286-070,sicher,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-berufe-287-008,wahrscheinlich,1880,Antiquariat,Kirchgasse 33,,,ptt:P-260-1_Zuerich_1880:2,e70c061fa9e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-287-037,wahrscheinlich,1880,Uhlmann,Marktgasse 6,,,ptt:P-260-1_Zuerich_1880:81,e13bcc4bdc4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-berufe-287-051,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-287-084,wahrscheinlich,1880,Müller-Scheer,Gessner-Allee 3,,,ptt:P-260-1_Zuerich_1880:43,e0383a04a7a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-288-056,sicher,1880,"Meyer, Karl",Steingasse 18,,,ptt:P-260-1_Zuerich_1880:39,e88c2abdc4f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-290-096,wahrscheinlich,1880,Kantonalbank,Bahnhofstrasse 13,,,ptt:P-260-1_Zuerich_1880:32,e9cf22bffa4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-291-006,sicher,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-291-009,sicher,1880,"Stadler-Vogel, C.",Tiefenhof 8,,,ptt:P-260-1_Zuerich_1880:69,e18666e212e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-berufe-291-068,wahrscheinlich,1880,"Fischer, Ottomar",Bahnhofstrasse 38,,,ptt:P-260-1_Zuerich_1880:17,e65c835613b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-291-074,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-294-049,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-294-056,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-294-074,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
 1881-berufe-295-014,name,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-295-061,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-295-066,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-295-035,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-berufe-295-061,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-295-066,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-297-004,wahrscheinlich,1880,"Bachmann, D.",Bahnhofstrasse 21 1/2,,,ptt:P-260-1_Zuerich_1880:4,eaae310c95d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-297-073,sicher,1880,"Wolfer, R.",Weinplatz 7,,,ptt:P-260-1_Zuerich_1880:93,eefeaeb3ccc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-berufe-298-065,wahrscheinlich,1880,"Fischer, Ottomar",Bahnhofstrasse 38,,,ptt:P-260-1_Zuerich_1880:17,e65c835613b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-298-072,sicher,1880,Hertenstein & Wirz,Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:28,e36e9d225c5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-298-077,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
 1881-berufe-299-051,name,1880,"Wagner, Fr.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:84,ebf06c76ca2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1881-berufe-301-071,name,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1881-berufe-303-031,name,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-310-084,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-316-074,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-317-019,name,1880,"Graf, E. F.",Schützengasse 19,,,ptt:P-260-1_Zuerich_1880:22,e7dbe8e9cfc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-317-026,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-317-028,name,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-317-045,name,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-319-056,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-324-012,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-332-055,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-332-058,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-332-066,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1881-berufe-338-054,name,1880,"Henneberg, G.",Unterm Hotel Baur,,,ptt:P-260-1_Zuerich_1880:27,e04727e3c1f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-342-074,name,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-301-038,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-301-071,wahrscheinlich,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-303-031,sicher,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-310-044,möglich,1909,"Burkhard-Streuli, W.",Mittelstrasse 10,991,,ptt:P-260-1_Zuerich_1909:1854,e662fbdf627,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0130.jp2/full/max/0/default.jpg
+1881-berufe-310-084,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-316-073,möglich,1909,"v. Schulthess-Rechberg, G.",Zeltweg 25,1185,,ptt:P-260-1_Zuerich_1909:8042,e726d1e71d3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0284.jp2/full/max/0/default.jpg
+1881-berufe-316-074,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-317-019,sicher,1880,"Graf, E. F.",Schützengasse 19,,,ptt:P-260-1_Zuerich_1880:22,eb7889f3ecd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-317-026,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-317-028,wahrscheinlich,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-317-045,wahrscheinlich,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-319-056,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-322-035,wahrscheinlich,1880,Uhlmann,Marktgasse 6,,,ptt:P-260-1_Zuerich_1880:81,e13bcc4bdc4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-berufe-322-083,wahrscheinlich,1880,Oettinger & Co.,Bahnhofstrasse 24,,,ptt:P-260-1_Zuerich_1880:53,e583aeb0d5b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-323-065,möglich,1909,"Müller, Martin","Bubenbergstr., Giesshübel",5276,,ptt:P-260-1_Zuerich_1909:6089,eb1afe0a168,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0236.jp2/full/max/0/default.jpg
+1881-berufe-324-012,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-324-064,sicher,1880,"Papierfabrik, Mech., a. d. Sihl",Bahnhofbrücke 1,,,ptt:P-260-1_Zuerich_1880:58,e5113dce0f8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-325-001,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-berufe-332-055,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-332-058,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-332-066,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-332-074,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-berufe-334-048,wahrscheinlich,1880,Bleuler,Grossmünsterplatz 9,,,ptt:P-260-1_Zuerich_1880:7,e59137964ba,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-338-026,sicher,1880,Luckemeyer & Schefer,In Gassen 17,,,ptt:P-260-1_Zuerich_1880:37,e0ebf12070a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-338-054,wahrscheinlich,1880,"Henneberg, G.",Unterm Hotel Baur,,,ptt:P-260-1_Zuerich_1880:27,e04727e3c1f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-338-063,wahrscheinlich,1880,Roth-Pfaffhauser,Marktgasse 2,,,ptt:P-260-1_Zuerich_1880:61,ea5fa3bf31d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-339-023,wahrscheinlich,1880,"Schaub, F.",Güterbahnhof N. O. B.,,,ptt:P-260-1_Zuerich_1880:63,eb61c35e81d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-339-038,sicher,1880,"Brunner, F.",Limmatquai 22,,,ptt:P-260-1_Zuerich_1880:10,e44113e602d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-340-081,wahrscheinlich,1880,"Morf, Karl",Kuttelgasse 1,,,ptt:P-260-1_Zuerich_1880:41,e491f515ab8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-342-074,wahrscheinlich,1880,"Grob, Wilhelm",Bahnhofstrasse 63,,,ptt:P-260-1_Zuerich_1880:24,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-berufe-345-036,möglich,1909,Winterthurer Unfallversicherungsgesellschaft,Bahnhofstrasse 73 a,4074,,ptt:P-260-1_Zuerich_1909:9958,e5b8111d04a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0332.jp2/full/max/0/default.jpg
+1881-berufe-346-060,möglich,1909,"Ammann-Rabus, A. M.",Tiefenhöfe 11,8202,,ptt:P-260-1_Zuerich_1909:736,e7c265b76af,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0102.jp2/full/max/0/default.jpg
 1881-berufe-346-067,name,1880,"Ernst, Arn.",Bärengasse 9,,,ptt:P-260-1_Zuerich_1880:15,ed6319bef63,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-berufe-346-077,name,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1881-berufe-349-089,name,1880,"Habisreutinger, Ed.",Bahnhofplatz 12,,,ptt:P-260-1_Zuerich_1880:25,e3bddadacf8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-307-033,name,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1882-berufe-308-029,name,1880,"Wintsch, H.",Augustinergasse 50,,,ptt:P-260-1_Zuerich_1880:90,e78a037ff41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1882-berufe-309-016,name,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1882-berufe-309-071,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-313-024,name,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1882-berufe-313-029,name,1880,"Stadler-Vogel, C.",Tiefenhof 8,,,ptt:P-260-1_Zuerich_1880:69,e18666e212e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1882-berufe-317-002,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-317-009,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-317-027,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-berufe-346-077,sicher,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-berufe-349-089,wahrscheinlich,1880,"Habisreutinger, Ed.",Bahnhofplatz 12,,,ptt:P-260-1_Zuerich_1880:25,e3bddadacf8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-307-005,möglich,1909,"Bertschinger, Karl",Zollikerstrasse 87,3131,,ptt:P-260-1_Zuerich_1909:1204,eca9381d26f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0114.jp2/full/max/0/default.jpg
+1882-berufe-307-015,wahrscheinlich,1880,"Goll, A.",Sihlstrasse 20,,,ptt:P-260-1_Zuerich_1880:21,e2b08d6b693,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-307-033,wahrscheinlich,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-308-007,möglich,1909,"Langmeier, J.",Dubsstrasse 41,7173,,ptt:P-260-1_Zuerich_1909:5263,e0d11811bd0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0216.jp2/full/max/0/default.jpg
+1882-berufe-308-012,möglich,1909,"Meyer, A. G.",Gerbergasse 5 / Neu Seidenhof,4062,,ptt:P-260-1_Zuerich_1909:5841,e36d55c2bbb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0230.jp2/full/max/0/default.jpg
+1882-berufe-308-015,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-308-029,sicher,1880,"Wintsch, H.",Augustinergasse 50,,,ptt:P-260-1_Zuerich_1880:90,e78a037ff41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-309-005,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-309-016,wahrscheinlich,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-309-024,wahrscheinlich,1880,Antiquariat,Kirchgasse 33,,,ptt:P-260-1_Zuerich_1880:2,e70c061fa9e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-309-054,wahrscheinlich,1880,Uhlmann,Marktgasse 6,,,ptt:P-260-1_Zuerich_1880:81,e13bcc4bdc4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-309-071,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-310-006,wahrscheinlich,1880,Müller-Scheer,Gessner-Allee 3,,,ptt:P-260-1_Zuerich_1880:43,e0383a04a7a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-310-028,möglich,1909,"Welti-Herzog, A.",Kirchgasse 27,2678,,ptt:P-260-1_Zuerich_1909:9800,ef23461f363,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0328.jp2/full/max/0/default.jpg
+1882-berufe-310-061,möglich,1909,"Meyer, Rudolf",Bahnhofplatz,6348,,ptt:P-260-1_Zuerich_1909:5876,ee529e88b59,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0231.jp2/full/max/0/default.jpg
+1882-berufe-310-062,sicher,1880,"Meyer, Karl",Steingasse 18,,,ptt:P-260-1_Zuerich_1880:39,e88c2abdc4f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-313-024,sicher,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-313-029,sicher,1880,"Stadler-Vogel, C.",Tiefenhof 8,,,ptt:P-260-1_Zuerich_1880:69,e18666e212e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-313-075,möglich,1909,"Naef, Joh. Emil",Bahnhofstrasse 54,3271,,ptt:P-260-1_Zuerich_1909:6191,efb17f15acf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0239.jp2/full/max/0/default.jpg
+1882-berufe-313-099,wahrscheinlich,1880,"Fischer, Ottomar",Bahnhofstrasse 38,,,ptt:P-260-1_Zuerich_1880:17,e65c835613b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-314-005,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-315-012,möglich,1909,Bierbrauerei Aktienbrauerei Zürich,Limmatstrasse 268,3823,,ptt:P-260-1_Zuerich_1909:1259,ea8a6a41e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0115.jp2/full/max/0/default.jpg
+1882-berufe-316-020,möglich,1909,Kissel & Rettner,Schützengasse 25,3798,,ptt:P-260-1_Zuerich_1909:4834,e29a250a054,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0205.jp2/full/max/0/default.jpg
+1882-berufe-316-034,möglich,1909,"Bundt-Etter, H.",Seestrasse 47,3434,,ptt:P-260-1_Zuerich_1909:1809,ea7dcf9fe5a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0129.jp2/full/max/0/default.jpg
+1882-berufe-316-054,möglich,1909,"Moerker, F.",Rämistrasse 44,1500,,ptt:P-260-1_Zuerich_1909:6000,e0664b463cc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0234.jp2/full/max/0/default.jpg
+1882-berufe-317-002,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-317-009,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-317-027,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-317-046,wahrscheinlich,1909,"Waser, J. H.",Limmatquai 70,4139,,ptt:P-260-1_Zuerich_1909:9589,ee659dd88f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0322.jp2/full/max/0/default.jpg
+1882-berufe-317-057,sicher,1880,Orell Füssli & Co.,Bärengasse 6,,,ptt:P-260-1_Zuerich_1880:48,ec5432592a2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-317-066,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1882-berufe-317-068,name,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-318-019,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-318-030,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1882-berufe-320-043,name,1880,"Vögeli, Rud.",Strehlgasse 12,,,ptt:P-260-1_Zuerich_1880:83,e55bc6025c5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-317-072,wahrscheinlich,1880,Nägeli-Weidmann,Bärengasse 22,,,ptt:P-260-1_Zuerich_1880:45,e70ab0bd98c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-317-092,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-318-019,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-318-021,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-318-030,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-319-058,wahrscheinlich,1880,"Bachmann, D.",Bahnhofstrasse 21 1/2,,,ptt:P-260-1_Zuerich_1880:4,eaae310c95d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-319-064,möglich,1909,"Bosshard, H.",Limmatquai 66,3982,,ptt:P-260-1_Zuerich_1909:1566,e3763d328f0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0123.jp2/full/max/0/default.jpg
+1882-berufe-319-072,möglich,1909,"Dürr, A.",Bahnhofstrasse 69,25,,ptt:P-260-1_Zuerich_1909:2217,ea0d2decbd0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0139.jp2/full/max/0/default.jpg
+1882-berufe-320-043,sicher,1880,"Vögeli, Rud.",Strehlgasse 12,,,ptt:P-260-1_Zuerich_1880:83,e55bc6025c5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-321-035,wahrscheinlich,1880,"Fischer, Ottomar",Bahnhofstrasse 38,,,ptt:P-260-1_Zuerich_1880:17,e65c835613b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-321-049,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
 1882-berufe-322-024,name,1880,"Wagner, Fr.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:84,ebf06c76ca2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1882-berufe-325-006,name,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1882-berufe-326-059,name,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-324-046,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-325-006,wahrscheinlich,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-325-027,möglich,1909,"Suter, Heinr.",Birmensdorferstrasse 133,3044,,ptt:P-260-1_Zuerich_1909:2618,eceaf096f8e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0149.jp2/full/max/0/default.jpg
+1882-berufe-326-059,wahrscheinlich,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-327-085,sicher,1880,"Brunner, F.",Limmatquai 22,,,ptt:P-260-1_Zuerich_1880:10,e44113e602d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-327-086,möglich,1910,Gasfabrik,,,,ptt:P-260-1_Zuerich_1910:3112,e146042c52a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0164.jp2/full/max/0/default.jpg
+1882-berufe-329-071,möglich,1909,"Wunderli-Volkart, Hans",Thalacker 40,2087,,ptt:P-260-1_Zuerich_1909:10040,e37cb3f8154,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0334.jp2/full/max/0/default.jpg
+1882-berufe-330-020,möglich,1909,"Schellenberg, J. R.","Sihlhofstrasse 3, Hansahof",3625,,ptt:P-260-1_Zuerich_1909:7696,e252cff6e08,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0275.jp2/full/max/0/default.jpg
+1882-berufe-331-061,wahrscheinlich,1910,"Stähelin, Julius",Schönbühlstrasse 8,473,,ptt:P-260-1_Zuerich_1910:9125,ed795d28789,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0313.jp2/full/max/0/default.jpg
+1882-berufe-332-052,sicher,1880,Orell Füssli & Co.,Bärengasse 6,,,ptt:P-260-1_Zuerich_1880:48,ec5432592a2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-334-010,möglich,1909,"Burkhard-Streuli, W.",Mittelstrasse 10,991,,ptt:P-260-1_Zuerich_1909:1854,e662fbdf627,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0130.jp2/full/max/0/default.jpg
 1882-berufe-334-042,name,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1882-berufe-334-051,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-340-070,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-341-027,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-334-051,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-336-045,möglich,1909,"Meyer, A. G.",Gerbergasse 5 / Neu Seidenhof,4062,,ptt:P-260-1_Zuerich_1909:5841,e36d55c2bbb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0230.jp2/full/max/0/default.jpg
+1882-berufe-339-017,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-340-030,möglich,1909,"Wunderli-Volkart, Hans",Thalacker 40,2087,,ptt:P-260-1_Zuerich_1909:10040,e37cb3f8154,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0334.jp2/full/max/0/default.jpg
+1882-berufe-340-070,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-341-027,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1882-berufe-341-029,name,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-341-036,sicher,1880,Orell Füssli & Co.,Bärengasse 6,,,ptt:P-260-1_Zuerich_1880:48,ec5432592a2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
 1882-berufe-341-047,name,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-343-066,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-346-073,name,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-347-003,name,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-348-050,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-357-032,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-357-035,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-berufe-357-045,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-343-066,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-344-064,möglich,1909,Kissel & Rettner,Schützengasse 25,3798,,ptt:P-260-1_Zuerich_1909:4834,e29a250a054,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0205.jp2/full/max/0/default.jpg
+1882-berufe-345-003,möglich,1909,"Suter, Heinr.",Birmensdorferstrasse 133,3044,,ptt:P-260-1_Zuerich_1909:2618,eceaf096f8e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0149.jp2/full/max/0/default.jpg
+1882-berufe-346-062,wahrscheinlich,1880,Uhlmann,Marktgasse 6,,,ptt:P-260-1_Zuerich_1880:81,e13bcc4bdc4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-346-073,sicher,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-347-003,wahrscheinlich,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-347-017,wahrscheinlich,1880,Oettinger & Co.,Bahnhofstrasse 24,,,ptt:P-260-1_Zuerich_1880:53,e583aeb0d5b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-348-010,möglich,1909,"Müller, Martin","Bubenbergstr., Giesshübel",5276,,ptt:P-260-1_Zuerich_1909:6089,eb1afe0a168,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0236.jp2/full/max/0/default.jpg
+1882-berufe-348-044,möglich,1909,"Schmid, J. C.",Universitätstrasse 38,4373,,ptt:P-260-1_Zuerich_1909:7835,ebb51154cb4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0279.jp2/full/max/0/default.jpg
+1882-berufe-348-050,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-349-030,möglich,1909,"Suter, Heinr.",Birmensdorferstrasse 133,3044,,ptt:P-260-1_Zuerich_1909:2618,eceaf096f8e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0149.jp2/full/max/0/default.jpg
+1882-berufe-349-035,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-349-045,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-349-047,wahrscheinlich,1909,"Waser, J. H.",Limmatquai 70,4139,,ptt:P-260-1_Zuerich_1909:9589,ee659dd88f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0322.jp2/full/max/0/default.jpg
+1882-berufe-352-019,möglich,1909,"Frei-Bader, Joh.",Zweierstrasse 146,692,,ptt:P-260-1_Zuerich_1909:2886,e1813cfbd2b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0156.jp2/full/max/0/default.jpg
+1882-berufe-353-005,sicher,1880,"Wintsch, H.",Augustinergasse 50,,,ptt:P-260-1_Zuerich_1880:90,e78a037ff41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-357-032,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-357-035,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-357-045,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-357-052,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-357-055,wahrscheinlich,1909,"Waser, J. H.",Limmatquai 70,4139,,ptt:P-260-1_Zuerich_1909:9589,ee659dd88f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0322.jp2/full/max/0/default.jpg
+1882-berufe-358-056,wahrscheinlich,1909,"Mertzlufft, M.",Spiegelgasse 29,2284,,ptt:P-260-1_Zuerich_1909:5812,efb2442492e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0229.jp2/full/max/0/default.jpg
+1882-berufe-359-032,wahrscheinlich,1880,Bleuler,Grossmünsterplatz 9,,,ptt:P-260-1_Zuerich_1880:7,e59137964ba,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-363-031,sicher,1880,Luckemeyer & Schefer,In Gassen 17,,,ptt:P-260-1_Zuerich_1880:37,e0ebf12070a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
 1882-berufe-363-057,name,1880,"Henneberg, G.",Unterm Hotel Baur,,,ptt:P-260-1_Zuerich_1880:27,e04727e3c1f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-363-061,wahrscheinlich,1880,Roth-Pfaffhauser,Marktgasse 2,,,ptt:P-260-1_Zuerich_1880:61,ea5fa3bf31d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-364-002,wahrscheinlich,1884,Danzas & Cie.,,,,ptt:P-260-1_Basel_1884_2:601,e91721050fd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Basel_1884_2_0037.jp2/full/max/0/default.jpg
+1882-berufe-364-023,sicher,1880,"Brunner, F.",Limmatquai 22,,,ptt:P-260-1_Zuerich_1880:10,e44113e602d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-365-073,wahrscheinlich,1880,"Morf, Karl",Kuttelgasse 1,,,ptt:P-260-1_Zuerich_1880:41,e491f515ab8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-366-082,möglich,1909,"Frei-Bader, Joh.",Zweierstrasse 146,692,,ptt:P-260-1_Zuerich_1909:2886,e1813cfbd2b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0156.jp2/full/max/0/default.jpg
+1882-berufe-367-065,möglich,1909,"Baumgartner, A.",Schweizergasse 20,3673,,ptt:P-260-1_Zuerich_1909:1064,e612b3ba19a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0110.jp2/full/max/0/default.jpg
 1882-berufe-367-077,name,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-371-002,möglich,1909,Winterthurer Unfallversicherungsgesellschaft,Bahnhofstrasse 73 a,4074,,ptt:P-260-1_Zuerich_1909:9958,e5b8111d04a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0332.jp2/full/max/0/default.jpg
 1882-berufe-372-020,name,1880,"Ernst, Arn.",Bärengasse 9,,,ptt:P-260-1_Zuerich_1880:15,ed6319bef63,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1882-berufe-372-029,name,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1882-berufe-372-034,name,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-berufe-372-034,sicher,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
 1882-berufe-375-062,name,1880,"Habisreutinger, Ed.",Bahnhofplatz 12,,,ptt:P-260-1_Zuerich_1880:25,e3bddadacf8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-berufe-376-098,möglich,1909,"Meier, Heinr.",Asylstrasse 50,5487,,ptt:P-260-1_Zuerich_1909:5721,e0492b2dd12,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0227.jp2/full/max/0/default.jpg
+1882-berufe-377-004,wahrscheinlich,1909,"Meister, J.",Limmatquai 12,4204,,ptt:P-260-1_Zuerich_1909:5779,e9362746dc3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0229.jp2/full/max/0/default.jpg
 1882-berufe-378-052,name,1880,"Siegfried, C.",Hotel Rössli,,,ptt:P-260-1_Zuerich_1880:67,e21658a03e2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-berufe-319-032,name,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1883-berufe-321-023,name,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-berufe-321-086,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-325-043,name,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1883-berufe-325-048,name,1880,"Stadler-Vogel, C.",Tiefenhof 8,,,ptt:P-260-1_Zuerich_1880:69,e18666e212e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-berufe-325-049,name,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-berufe-329-029,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-329-036,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-329-051,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-379-101,sicher,1880,Orell Füssli & Co.,Bärengasse 6,,,ptt:P-260-1_Zuerich_1880:48,ec5432592a2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-berufe-380-017,möglich,1909,"Machwuerth, J.",Tiefenhof 10,1530,,ptt:P-260-1_Zuerich_1909:5563,ebc9aaf53e2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0223.jp2/full/max/0/default.jpg
+1883-berufe-319-004,möglich,1909,"Bertschinger, Karl",Zollikerstrasse 87,3131,,ptt:P-260-1_Zuerich_1909:1204,eca9381d26f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0114.jp2/full/max/0/default.jpg
+1883-berufe-319-032,wahrscheinlich,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-319-039,wahrscheinlich,1909,"Wolfer, H.",Weinplatz 7,4833,,ptt:P-260-1_Zuerich_1909:10011,eb1450808be,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0333.jp2/full/max/0/default.jpg
+1883-berufe-321-023,wahrscheinlich,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-berufe-321-024,möglich,1909,"Westermann, Albert",Cäcilienstrasse 7,4390,,ptt:P-260-1_Zuerich_1909:9834,e47cda706e8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0329.jp2/full/max/0/default.jpg
+1883-berufe-321-031,wahrscheinlich,1909,"Mosse, Rudolf",Göthestrasse 5,660,,ptt:P-260-1_Zuerich_1909:6023,ecc5990133d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0235.jp2/full/max/0/default.jpg
+1883-berufe-321-064,wahrscheinlich,1880,Uhlmann,Marktgasse 6,,,ptt:P-260-1_Zuerich_1880:81,e13bcc4bdc4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-berufe-321-071,möglich,1913,"Nüscheler, Alb.",,52.06,,ptt:P-260-1_3_1913:28402,edeea07f3a5,
+1883-berufe-321-086,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-322-014,wahrscheinlich,1880,Müller-Scheer,Gessner-Allee 3,,,ptt:P-260-1_Zuerich_1880:43,e0383a04a7a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-322-022,möglich,1909,"Schmid, Emil",Lunastrasse 1,5321,,ptt:P-260-1_Zuerich_1909:7821,e6f41073790,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0278.jp2/full/max/0/default.jpg
+1883-berufe-322-036,möglich,1909,"Welti-Herzog, A.",Kirchgasse 27,2678,,ptt:P-260-1_Zuerich_1909:9800,ef23461f363,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0328.jp2/full/max/0/default.jpg
+1883-berufe-322-057,möglich,1909,"Egli-Sinclair, Th.",Bahnhofstrasse 82,1010,,ptt:P-260-1_Zuerich_1909:2296,e45add1c128,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0141.jp2/full/max/0/default.jpg
+1883-berufe-323-006,möglich,1909,"Meyer, Rudolf",Bahnhofplatz,6348,,ptt:P-260-1_Zuerich_1909:5876,ee529e88b59,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0231.jp2/full/max/0/default.jpg
+1883-berufe-323-007,wahrscheinlich,1880,"Meyer, Karl",Steingasse 18,,,ptt:P-260-1_Zuerich_1880:39,e88c2abdc4f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-324-038,möglich,1909,"Grüter, J",Kreuzplatz 1,5542,,ptt:P-260-1_Zuerich_1909:3422,e46ad718bd7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0170.jp2/full/max/0/default.jpg
+1883-berufe-325-043,wahrscheinlich,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-325-048,sicher,1880,"Stadler-Vogel, C.",Tiefenhof 8,,,ptt:P-260-1_Zuerich_1880:69,e18666e212e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-berufe-325-049,sicher,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-berufe-325-089,möglich,1909,"Naef, Joh. Emil",Bahnhofstrasse 54,3271,,ptt:P-260-1_Zuerich_1909:6191,efb17f15acf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0239.jp2/full/max/0/default.jpg
+1883-berufe-326-019,wahrscheinlich,1880,"Fischer, Ottomar",Bahnhofstrasse 38,,,ptt:P-260-1_Zuerich_1880:17,e65c835613b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-327-039,möglich,1909,"Hürlimann, A.",Brandschenkestrasse 150,4467,,ptt:P-260-1_Zuerich_1909:4316,edb7815f2c4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0192.jp2/full/max/0/default.jpg
+1883-berufe-328-006,möglich,1909,"Wethli, L.",Zeltweg 62,956,,ptt:P-260-1_Zuerich_1909:9836,eaf8c4da1e0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0329.jp2/full/max/0/default.jpg
+1883-berufe-328-062,möglich,1909,"Bundt-Etter, H.",Seestrasse 47,3434,,ptt:P-260-1_Zuerich_1909:1809,ea7dcf9fe5a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0129.jp2/full/max/0/default.jpg
+1883-berufe-328-080,möglich,1909,"Moerker, F.",Rämistrasse 44,1500,,ptt:P-260-1_Zuerich_1909:6000,e0664b463cc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0234.jp2/full/max/0/default.jpg
+1883-berufe-329-029,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-329-036,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-329-051,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-329-072,wahrscheinlich,1909,"Waser, J. H.",Limmatquai 70,4139,,ptt:P-260-1_Zuerich_1909:9589,ee659dd88f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0322.jp2/full/max/0/default.jpg
+1883-berufe-329-093,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1883-berufe-329-095,name,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-330-046,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-330-054,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1883-berufe-332-068,name,1880,"Vögeli, Rud.",Strehlgasse 12,,,ptt:P-260-1_Zuerich_1880:83,e55bc6025c5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-berufe-334-056,name,1880,"Wagner, Fr.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:84,ebf06c76ca2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-berufe-337-047,name,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1883-berufe-339-026,name,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-330-003,wahrscheinlich,1880,Nägeli-Weidmann,Bärengasse 22,,,ptt:P-260-1_Zuerich_1880:45,e70ab0bd98c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-330-021,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-berufe-330-046,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-330-048,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-330-054,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-331-054,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-332-002,wahrscheinlich,1880,"Bachmann, D.",Bahnhofstrasse 21 1/2,,,ptt:P-260-1_Zuerich_1880:4,eaae310c95d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-332-009,möglich,1909,"Bosshard, H.",Limmatquai 66,3982,,ptt:P-260-1_Zuerich_1909:1566,e3763d328f0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0123.jp2/full/max/0/default.jpg
+1883-berufe-332-068,sicher,1880,"Vögeli, Rud.",Strehlgasse 12,,,ptt:P-260-1_Zuerich_1880:83,e55bc6025c5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-berufe-332-074,sicher,1880,"Wolfer, R.",Weinplatz 7,,,ptt:P-260-1_Zuerich_1880:93,eefeaeb3ccc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-berufe-333-064,wahrscheinlich,1880,"Fischer, Ottomar",Bahnhofstrasse 38,,,ptt:P-260-1_Zuerich_1880:17,e65c835613b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-334-015,wahrscheinlich,1909,"Hegetschweiler, J. U.",Spiegelgasse 5,2298,,ptt:P-260-1_Zuerich_1909:3795,eb78588d4b5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0179.jp2/full/max/0/default.jpg
+1883-berufe-334-056,möglich,1913,"Wagner-Hasler, Friedr.",,111.17,,ptt:P-260-1_3_1913:31696,e139d1518cd,
+1883-berufe-334-063,möglich,1909,"Spörri, J.",Fraumünsterstrasse 21,1684,,ptt:P-260-1_Zuerich_1909:8492,e9c22d366a4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0295.jp2/full/max/0/default.jpg
+1883-berufe-336-032,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-336-081,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-337-010,wahrscheinlich,1909,"Finsler im Meiershof, A.-G.",Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1909:2771,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0153.jp2/full/max/0/default.jpg
+1883-berufe-337-047,wahrscheinlich,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-337-069,möglich,1909,"Durgiai, P. & A.",Bleicherweg 10,1653,,ptt:P-260-1_Zuerich_1909:2215,efbae436907,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0139.jp2/full/max/0/default.jpg
+1883-berufe-338-016,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-339-002,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-339-012,möglich,1909,"Rosenfeld, D.",Leonhardsgasse,1119,,ptt:P-260-1_Zuerich_1909:7421,e8f90ebc480,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0269.jp2/full/max/0/default.jpg
+1883-berufe-339-026,sicher,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-340-064,möglich,1910,Gasfabrik,,,,ptt:P-260-1_Zuerich_1910:3112,e146042c52a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0164.jp2/full/max/0/default.jpg
+1883-berufe-340-078,möglich,1909,"Bellevue au lac und Palace-Hotel, F. & A. Pohl",Sonnenquai 1,1829,,ptt:P-260-1_Zuerich_1909:4112,edce0bb8219,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0187.jp2/full/max/0/default.jpg
+1883-berufe-341-018,möglich,1911,"Victoria-Apotheke vorm. C. Haerlin,, Bahnhofstr. 71",,40.28,,ptt:P-260-1_3_1911:9663,e11b4f6f169,
+1883-berufe-342-008,möglich,1913,"Güller, (A. Güller)",,8.67,,ptt:P-260-1_3_1913:25624,e66f1c15460,
+1883-berufe-342-080,wahrscheinlich,1909,"Wunderli-v.Muralt, Hans",Glärnischstrasse 23,2077,,ptt:P-260-1_Zuerich_1909:10039,ea1bb5d0daf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0334.jp2/full/max/0/default.jpg
+1883-berufe-343-015,möglich,1909,"Schellenberg, J. R.","Sihlhofstrasse 3, Hansahof",3625,,ptt:P-260-1_Zuerich_1909:7696,e252cff6e08,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0275.jp2/full/max/0/default.jpg
+1883-berufe-344-037,möglich,1909,"Wollstatt, L.",Hornergasse 13,3457,,ptt:P-260-1_Zuerich_1909:10021,e5d070aaefd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0333.jp2/full/max/0/default.jpg
+1883-berufe-344-065,wahrscheinlich,1910,"Stähelin, Julius",Schönbühlstrasse 8,473,,ptt:P-260-1_Zuerich_1910:9125,ed795d28789,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0313.jp2/full/max/0/default.jpg
+1883-berufe-345-066,sicher,1880,Orell Füssli & Co.,Bärengasse 6,,,ptt:P-260-1_Zuerich_1880:48,ec5432592a2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-346-025,möglich,1909,"Koch, H.",Militärstrasse 52,4805,,ptt:P-260-1_Zuerich_1909:4914,ea22322a63f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0207.jp2/full/max/0/default.jpg
+1883-berufe-346-079,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-347-048,möglich,1909,"Burkhard-Streuli, W.",Mittelstrasse 10,991,,ptt:P-260-1_Zuerich_1909:1854,e662fbdf627,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0130.jp2/full/max/0/default.jpg
+1883-berufe-347-062,wahrscheinlich,1909,"Moser, Robert",Feldeggstrasse 69,1172,,ptt:P-260-1_Zuerich_1909:6016,e319a9d96d3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0234.jp2/full/max/0/default.jpg
 1883-berufe-347-084,name,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-berufe-354-034,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-354-072,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-354-074,name,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-355-003,name,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-360-052,name,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-360-076,name,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-362-045,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-363-039,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1883-berufe-371-106,name,1880,"Carpentier, Ferd.",Löwenstrasse,,,ptt:P-260-1_Zuerich_1880:11,e9620618d8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-371-109,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-372-007,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-348-003,möglich,1909,"Lincke-Weber, A. R. Max",Bleicherweg 1,8268,,ptt:P-260-1_Zuerich_1909:5423,e87a767d03c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0220.jp2/full/max/0/default.jpg
+1883-berufe-348-004,möglich,1909,"Lincke, Paul",Ilgenstrasse 16,787,,ptt:P-260-1_Zuerich_1909:5422,ed29a4f6789,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0220.jp2/full/max/0/default.jpg
+1883-berufe-348-008,möglich,1911,"Schmid, Albert",,36.16,,ptt:P-260-1_3_1911:7999,eb1822e88f4,
+1883-berufe-348-034,möglich,1909,Schöller & Cie.,Falkenburg,865,,ptt:P-260-1_Zuerich_1909:7977,e2e6db70928,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0282.jp2/full/max/0/default.jpg
+1883-berufe-349-084,möglich,1909,"Meyer, A. G.",Gerbergasse 5 / Neu Seidenhof,4062,,ptt:P-260-1_Zuerich_1909:5841,e36d55c2bbb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0230.jp2/full/max/0/default.jpg
+1883-berufe-353-061,wahrscheinlich,1909,"Wunderli-v.Muralt, Hans",Glärnischstrasse 23,2077,,ptt:P-260-1_Zuerich_1909:10039,ea1bb5d0daf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0334.jp2/full/max/0/default.jpg
+1883-berufe-354-032,möglich,1909,Wintsch-Frey,Hochstrasse 99,4520,,ptt:P-260-1_Zuerich_1909:9961,e75d56d865c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0332.jp2/full/max/0/default.jpg
+1883-berufe-354-034,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-354-072,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-354-074,wahrscheinlich,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-354-080,sicher,1880,Orell Füssli & Co.,Bärengasse 6,,,ptt:P-260-1_Zuerich_1880:48,ec5432592a2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-355-003,wahrscheinlich,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-356-017,möglich,1909,"Spörri, J.",Fraumünsterstrasse 21,1684,,ptt:P-260-1_Zuerich_1909:8492,e9c22d366a4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0295.jp2/full/max/0/default.jpg
+1883-berufe-356-022,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-356-027,möglich,1909,"Wethli, L.",Zeltweg 62,956,,ptt:P-260-1_Zuerich_1909:9836,eaf8c4da1e0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0329.jp2/full/max/0/default.jpg
+1883-berufe-356-031,möglich,1909,"Schmid, A.",an der Sihl,3514,,ptt:P-260-1_Zuerich_1909:7810,e421066759a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0278.jp2/full/max/0/default.jpg
+1883-berufe-356-044,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-358-082,möglich,1909,"Bundt-Etter, H.",Seestrasse 47,3434,,ptt:P-260-1_Zuerich_1909:1809,ea7dcf9fe5a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0129.jp2/full/max/0/default.jpg
+1883-berufe-358-083,wahrscheinlich,1909,"Burkhard, Hermann",Fleischhalle,3368,,ptt:P-260-1_Zuerich_1909:1846,ea8838af24e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0129.jp2/full/max/0/default.jpg
+1883-berufe-360-038,wahrscheinlich,1880,Uhlmann,Marktgasse 6,,,ptt:P-260-1_Zuerich_1880:81,e13bcc4bdc4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-berufe-360-052,sicher,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-360-076,sicher,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-362-004,möglich,1909,Maggi & Cie.,zur Stadtmühle,3946,,ptt:P-260-1_Zuerich_1909:5581,eabb4f1a560,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0224.jp2/full/max/0/default.jpg
+1883-berufe-362-005,möglich,1909,"Müller, Martin","Bubenbergstr., Giesshübel",5276,,ptt:P-260-1_Zuerich_1909:6089,eb1afe0a168,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0236.jp2/full/max/0/default.jpg
+1883-berufe-362-039,möglich,1909,"Schmid, J. C.",Universitätstrasse 38,4373,,ptt:P-260-1_Zuerich_1909:7835,ebb51154cb4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0279.jp2/full/max/0/default.jpg
+1883-berufe-362-045,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-362-075,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-363-039,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-363-043,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-berufe-363-046,wahrscheinlich,1909,"Waser, J. H.",Limmatquai 70,4139,,ptt:P-260-1_Zuerich_1909:9589,ee659dd88f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0322.jp2/full/max/0/default.jpg
+1883-berufe-363-053,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-366-038,möglich,1909,"Frei-Bader, Joh.",Zweierstrasse 146,692,,ptt:P-260-1_Zuerich_1909:2886,e1813cfbd2b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0156.jp2/full/max/0/default.jpg
+1883-berufe-367-029,möglich,1909,Wintsch-Frey,Hochstrasse 99,4520,,ptt:P-260-1_Zuerich_1909:9961,e75d56d865c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0332.jp2/full/max/0/default.jpg
+1883-berufe-369-029,wahrscheinlich,1909,"Keller-Trueb, C. & Söhne",Reitergasse 1,3586,,ptt:P-260-1_Zuerich_1909:4764,e8632000c85,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0204.jp2/full/max/0/default.jpg
+1883-berufe-371-106,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-371-109,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-372-007,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-372-019,wahrscheinlich,1909,"Waser, J. H.",Limmatquai 70,4139,,ptt:P-260-1_Zuerich_1909:9589,ee659dd88f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0322.jp2/full/max/0/default.jpg
+1883-berufe-373-001,möglich,1909,"Mertzlufft, M.",Spiegelgasse 29,2284,,ptt:P-260-1_Zuerich_1909:5812,efb2442492e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0229.jp2/full/max/0/default.jpg
+1883-berufe-373-087,wahrscheinlich,1880,Bleuler,Grossmünsterplatz 9,,,ptt:P-260-1_Zuerich_1880:7,e59137964ba,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-376-014,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-376-035,wahrscheinlich,1909,"Appenzeller, E.",Tiefenhöfe 6,1961,,ptt:P-260-1_Zuerich_1909:778,e98b7532e10,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0103.jp2/full/max/0/default.jpg
+1883-berufe-376-067,wahrscheinlich,1909,"Appenzeller, E.",Tiefenhöfe 6,1961,,ptt:P-260-1_Zuerich_1909:778,e98b7532e10,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0103.jp2/full/max/0/default.jpg
+1883-berufe-376-093,möglich,1909,"Naef, Hans",neue Beckenhofstrasse 23,4004,,ptt:P-260-1_Zuerich_1909:6188,eccac855234,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0239.jp2/full/max/0/default.jpg
+1883-berufe-377-021,möglich,1909,"Blatter, C.",Seefeldquai-Zürichhorn,979,,ptt:P-260-1_Zuerich_1909:1362,e71c64a59f3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0118.jp2/full/max/0/default.jpg
+1883-berufe-377-056,sicher,1880,Luckemeyer & Schefer,In Gassen 17,,,ptt:P-260-1_Zuerich_1880:37,e0ebf12070a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-377-073,möglich,1909,"Spörri, J.",Fraumünsterstrasse 21,1684,,ptt:P-260-1_Zuerich_1909:8492,e9c22d366a4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0295.jp2/full/max/0/default.jpg
+1883-berufe-377-089,wahrscheinlich,1880,Roth-Pfaffhauser,Marktgasse 2,,,ptt:P-260-1_Zuerich_1880:61,ea5fa3bf31d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-377-093,möglich,1909,"Spörri, J.",Fraumünsterstrasse 21,1684,,ptt:P-260-1_Zuerich_1909:8492,e9c22d366a4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0295.jp2/full/max/0/default.jpg
+1883-berufe-378-009,möglich,1909,"Steinfels, Fr.",Hardstrasse,3948,,ptt:P-260-1_Zuerich_1909:8837,e2da3e6e216,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0303.jp2/full/max/0/default.jpg
+1883-berufe-378-029,wahrscheinlich,1884,Danzas & Cie.,,,,ptt:P-260-1_Basel_1884_2:601,e91721050fd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Basel_1884_2_0037.jp2/full/max/0/default.jpg
+1883-berufe-378-032,wahrscheinlich,1885,"Fuog, Théophile",Linthescherstr. 23,,,ptt:P-260-1_Geneve_Lausanne_1885_1:2229,e9e259fe2f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1885_1_0106.jp2/full/max/0/default.jpg
+1883-berufe-378-036,möglich,1909,"Walther, H.",Rämistrasse 3,4036,,ptt:P-260-1_Zuerich_1909:9565,e762f334ec3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0322.jp2/full/max/0/default.jpg
+1883-berufe-378-051,sicher,1880,"Brunner, F.",Limmatquai 22,,,ptt:P-260-1_Zuerich_1880:10,e44113e602d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-381-024,möglich,1909,"Frei-Bader, Joh.",Zweierstrasse 146,692,,ptt:P-260-1_Zuerich_1909:2886,e1813cfbd2b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0156.jp2/full/max/0/default.jpg
+1883-berufe-382-010,möglich,1909,"Baumgartner, A.",Schweizergasse 20,3673,,ptt:P-260-1_Zuerich_1909:1064,e612b3ba19a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0110.jp2/full/max/0/default.jpg
 1883-berufe-382-023,name,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-382-078,wahrscheinlich,1910,Finsler im Meiershof,Münstergasse 18,2302,,ptt:P-260-1_Zuerich_1910:2782,e54c2f62a77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0155.jp2/full/max/0/default.jpg
+1883-berufe-386-022,möglich,1913,"Nüscheler, Alb.",,52.06,,ptt:P-260-1_3_1913:28402,edeea07f3a5,
+1883-berufe-386-056,möglich,1909,"Doelly, Reinh.",Splügenstrasse 10,5076,,ptt:P-260-1_Zuerich_1909:2145,ebe6b0e56b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0137.jp2/full/max/0/default.jpg
 1883-berufe-386-058,name,1880,"Ernst, Arn.",Bärengasse 9,,,ptt:P-260-1_Zuerich_1880:15,ed6319bef63,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-berufe-386-067,name,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1883-berufe-386-072,name,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-berufe-390-028,name,1880,"Habisreutinger, Ed.",Bahnhofplatz 12,,,ptt:P-260-1_Zuerich_1880:25,e3bddadacf8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-386-067,wahrscheinlich,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-386-072,sicher,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-berufe-387-072,möglich,1909,Steinmann-Vollmer,Ausstellungsstrasse 104,3691,,ptt:P-260-1_Zuerich_1909:8845,eb422448c45,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0304.jp2/full/max/0/default.jpg
+1883-berufe-390-028,sicher,1880,"Habisreutinger, Ed.",Bahnhofplatz 12,,,ptt:P-260-1_Zuerich_1880:25,e3bddadacf8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-berufe-391-085,wahrscheinlich,1909,"Meister, J.",Limmatquai 12,4204,,ptt:P-260-1_Zuerich_1909:5779,e9362746dc3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0229.jp2/full/max/0/default.jpg
+1883-berufe-392-041,möglich,1909,"Pohl, F. & A.",Sonnenquai 1,1829,,ptt:P-260-1_Zuerich_1909:6649,e873519b4d5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0250.jp2/full/max/0/default.jpg
+1883-berufe-394-083,möglich,1909,Schöller & Cie.,Falkenburg,865,,ptt:P-260-1_Zuerich_1909:7977,e2e6db70928,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0282.jp2/full/max/0/default.jpg
+1883-berufe-394-088,sicher,1880,Orell Füssli & Co.,Bärengasse 6,,,ptt:P-260-1_Zuerich_1880:48,ec5432592a2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-berufe-395-007,möglich,1909,"Machwuerth, J.",Tiefenhof 10,1530,,ptt:P-260-1_Zuerich_1909:5563,ebc9aaf53e2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0223.jp2/full/max/0/default.jpg
 1885-berufe-335-004,möglich,1909,"Bertschinger, Karl",Zollikerstrasse 87,3131,,ptt:P-260-1_Zuerich_1909:1204,eca9381d26f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0114.jp2/full/max/0/default.jpg
 1885-berufe-335-015,wahrscheinlich,1880,"Goll, A.",Sihlstrasse 20,,,ptt:P-260-1_Zuerich_1880:21,e2b08d6b693,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1885-berufe-335-036,name,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
@@ -39506,7 +39720,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1912-berufe-655-004,nummer,1912,"Brettauer, Alfr.",,14.69,1469,ptt:P-260-1_3_1912:20154,e6eba223dca,
 1912-berufe-655-005,sicher,1912,"Briner, O.",,33.33,,ptt:P-260-1_3_1912:20162,edf845584e4,
 1912-berufe-655-006,name,1912,"Brunner, Friedr. Dr.",,48.61,,ptt:P-260-1_3_1912:20202,e0227acd956,
-1912-berufe-655-008,wahrscheinlich,1912,"Bucher-Sonntag, Theodat",,97.39,,ptt:P-260-1_3_1912:20275,e3396a36c2d,
+1912-berufe-655-008,sicher,1912,"Bucher-Sonntag, Theodat",,97.39,,ptt:P-260-1_3_1912:20275,e3396a36c2d,
 1912-berufe-655-009,sicher,1910,"Bühler, A.",Plattenstrasse 32,6249,,ptt:P-260-1_Zuerich_1910:1771,e0b015a6ed7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0129.jp2/full/max/0/default.jpg
 1912-berufe-655-011,sicher,1912,"Cloetta-Locher, Frau M.",,50.08,,ptt:P-260-1_3_1912:21057,e24a3e94b03,
 1912-berufe-655-012,sicher,1912,"Custer, Gust.",,5.02,,ptt:P-260-1_3_1912:21134,e9e339ff5a9,
@@ -45428,6 +45642,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1913-berufe-655-043,nummer,1913,"Brettauer, Alfr.",,14.69,1469,ptt:P-260-1_3_1913:21923,e6eba223dca,
 1913-berufe-655-044,sicher,1913,"Briner, O.",,33.33,,ptt:P-260-1_3_1913:21933,edf845584e4,
 1913-berufe-655-045,sicher,1913,"Brunner, Friedr.",,48.61,,ptt:P-260-1_3_1913:21977,e0227acd956,
+1913-berufe-655-047,wahrscheinlich,1913,"Bucher-Sonntag, Theodat",,97.39,,ptt:P-260-1_3_1913:22053,e3396a36c2d,
 1913-berufe-655-048,sicher,1910,"Bühler, A.",Plattenstrasse 32,6249,,ptt:P-260-1_Zuerich_1910:1771,e0b015a6ed7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0129.jp2/full/max/0/default.jpg
 1913-berufe-655-050,sicher,1913,"Cloetta-Locher, Frau M.",,50.08,,ptt:P-260-1_3_1913:22871,e24a3e94b03,
 1913-berufe-655-051,sicher,1913,"Custer, Gust.",,5.02,,ptt:P-260-1_3_1913:22962,e9e339ff5a9,
@@ -50889,7 +51104,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1914-berufe-667-050,nummer,1914,"Bollag, Sigm.",,78.45,7845,ptt:P-260-1_3_1914:22954,eed81213e45,
 1914-berufe-667-052,nummer,1914,"Brettauer, Alfr.",,14.69,1469,ptt:P-260-1_3_1914:23191,e6eba223dca,
 1914-berufe-667-054,sicher,1914,"Brunner, Friedr.",,48.61,,ptt:P-260-1_3_1914:23247,e0227acd956,
-1914-berufe-667-056,wahrscheinlich,1914,"Bucher-Sonntag, Theodat",,97.39,,ptt:P-260-1_3_1914:23324,e3396a36c2d,
+1914-berufe-667-056,sicher,1914,"Bucher-Sonntag, Theodat",,97.39,,ptt:P-260-1_3_1914:23324,e3396a36c2d,
 1914-berufe-667-057,sicher,1910,"Bühler, A.",Plattenstrasse 32,6249,,ptt:P-260-1_Zuerich_1910:1771,e0b015a6ed7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0129.jp2/full/max/0/default.jpg
 1914-berufe-667-059,sicher,1914,"Cloetta-Locher, Frau M.",,50.08,,ptt:P-260-1_3_1914:24170,e24a3e94b03,
 1914-berufe-667-060,sicher,1914,"Custer, Gust.",,5.02,,ptt:P-260-1_3_1914:24259,e9e339ff5a9,
@@ -69472,67 +69687,289 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1919-berufe-926-063,name,1914,"Feldmann, J.",,47.75,,ptt:P-260-1_3_1914:24970,e498fd47a75,
 1919-berufe-926-067,name,1914,"Wormser, Jos.",,12.37,,ptt:P-260-1_3_1914:34143,e9ee66eb464,
 1919-berufe-926-071,name,1914,"Münzenmayer, Alb.",,87.75,,ptt:P-260-1_3_1914:29787,e00fe8a9b32,
-1880-einwohner-169-081,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1880-einwohner-169-081,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-019-048,wahrscheinlich,1880,Antiquariat,Kirchgasse 33,,,ptt:P-260-1_Zuerich_1880:2,e70c061fa9e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-021-088,wahrscheinlich,1880,"Bachmann, D.",Bahnhofstrasse 21 1/2,,,ptt:P-260-1_Zuerich_1880:4,eaae310c95d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1881-einwohner-035-057,name,1880,"Binder, J. J.",Obere Zäune 8,,,ptt:P-260-1_Zuerich_1880:5,ed9e5b44206,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-einwohner-040-066,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-einwohner-068-072,name,1880,"Ernst, Arn.",Bärengasse 9,,,ptt:P-260-1_Zuerich_1880:15,ed6319bef63,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-einwohner-079-051,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-einwohner-082-073,name,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-einwohner-091-006,name,1880,"Graf, E. F.",Schützengasse 19,,,ptt:P-260-1_Zuerich_1880:22,e7dbe8e9cfc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-einwohner-093-073,name,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-einwohner-109-076,name,1880,"Henneberg, G.",Unterm Hotel Baur,,,ptt:P-260-1_Zuerich_1880:27,e04727e3c1f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1881-einwohner-130-088,name,1880,"Karcher, Th.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:33,e1955c7b55b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1881-einwohner-138-069,name,1880,"Knopfli, Johannes",Gessnerallee 1,,,ptt:P-260-1_Zuerich_1880:34,e1cb9cafa16,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1881-einwohner-156-001,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1881-einwohner-196-003,name,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1881-einwohner-199-006,name,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1881-einwohner-205-016,name,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-040-066,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-048-069,sicher,1880,"Brunner, F.",Limmatquai 22,,,ptt:P-260-1_Zuerich_1880:10,e44113e602d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-053-052,möglich,1909,"Burkhard-Streuli, W.",Mittelstrasse 10,991,,ptt:P-260-1_Zuerich_1909:1854,e662fbdf627,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0130.jp2/full/max/0/default.jpg
+1881-einwohner-058-077,wahrscheinlich,1909,"Denzler, David",Schweizergasse 4,3216,,ptt:P-260-1_Zuerich_1909:2065,e444fbcc5db,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0135.jp2/full/max/0/default.jpg
+1881-einwohner-067-021,wahrscheinlich,1880,Elsasser,Münstergasse 32,,,ptt:P-260-1_Zuerich_1880:14,ef6b88174b7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-068-072,wahrscheinlich,1880,"Ernst, Arn.",Bärengasse 9,,,ptt:P-260-1_Zuerich_1880:15,ed6319bef63,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-073-056,möglich,1909,"Fierz, Carl",Haldeneggsteig 4,4765,,ptt:P-260-1_Zuerich_1909:2742,ea1cc4961d6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0152.jp2/full/max/0/default.jpg
+1881-einwohner-074-084,wahrscheinlich,1880,"Fischer, Ottomar",Bahnhofstrasse 38,,,ptt:P-260-1_Zuerich_1880:17,e65c835613b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-079-051,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-082-073,sicher,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-089-064,wahrscheinlich,1880,"Goll, A.",Sihlstrasse 20,,,ptt:P-260-1_Zuerich_1880:21,e2b08d6b693,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-091-006,name,1880,"Graf, E. F.",Schützengasse 19,,,ptt:P-260-1_Zuerich_1880:22,eb7889f3ecd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-093-073,wahrscheinlich,1880,"Grob, Wilhelm",Bahnhofstrasse 63,,,ptt:P-260-1_Zuerich_1880:24,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-101-057,wahrscheinlich,1880,"Hagenbuch, Marie","Spinnhof 1, Kratz",,,ptt:P-260-1_Zuerich_1880:26,ee094c56d00,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-109-076,wahrscheinlich,1880,"Henneberg, G.",Unterm Hotel Baur,,,ptt:P-260-1_Zuerich_1880:27,e04727e3c1f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-110-061,sicher,1880,Hertenstein & Wirz,Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:28,e36e9d225c5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-112-071,sicher,1880,"Hiltpold, R.",Beatengasse 9,,,ptt:P-260-1_Zuerich_1880:29,e9a0b9a270f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1881-einwohner-130-088,wahrscheinlich,1880,"Karcher, Th.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:33,e1955c7b55b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-138-069,wahrscheinlich,1880,"Knopfli, Johannes",Gessnerallee 1,,,ptt:P-260-1_Zuerich_1880:34,e1cb9cafa16,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-156-001,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-156-052,sicher,1880,Luckemeyer & Schefer,In Gassen 17,,,ptt:P-260-1_Zuerich_1880:37,e0ebf12070a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-169-080,wahrscheinlich,1909,"Meister, J.",Limmatquai 12,4204,,ptt:P-260-1_Zuerich_1909:5779,e9362746dc3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0229.jp2/full/max/0/default.jpg
+1881-einwohner-173-034,wahrscheinlich,1880,"Morf, Karl",Kuttelgasse 1,,,ptt:P-260-1_Zuerich_1880:41,e491f515ab8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-177-039,möglich,1909,"Müller, Martin","Bubenbergstr., Giesshübel",5276,,ptt:P-260-1_Zuerich_1909:6089,eb1afe0a168,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0236.jp2/full/max/0/default.jpg
+1881-einwohner-178-048,wahrscheinlich,1880,Müller-Scheer,Gessner-Allee 3,,,ptt:P-260-1_Zuerich_1880:43,e0383a04a7a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-183-053,sicher,1880,"Nötzli, J.",Ankengasse 1,,,ptt:P-260-1_Zuerich_1880:47,e9f136d1b34,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-186-090,wahrscheinlich,1880,Oettinger & Co.,Bahnhofstrasse 24,,,ptt:P-260-1_Zuerich_1880:53,e583aeb0d5b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-187-009,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-187-014,sicher,1880,"Papierfabrik, Mech., a. d. Sihl",Bahnhofbrücke 1,,,ptt:P-260-1_Zuerich_1880:58,e5113dce0f8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-189-007,sicher,1880,"Peter-Hüni, R.",Laternengasse 1,,,ptt:P-260-1_Zuerich_1880:55,ea1db0e878d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-196-003,wahrscheinlich,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-199-006,sicher,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-201-050,wahrscheinlich,1880,Roth-Pfaffhauser,Marktgasse 2,,,ptt:P-260-1_Zuerich_1880:61,ea5fa3bf31d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-205-016,wahrscheinlich,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-208-086,wahrscheinlich,1880,"Schaub, F.",Güterbahnhof N. O. B.,,,ptt:P-260-1_Zuerich_1880:63,eb61c35e81d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1881-einwohner-214-090,möglich,1909,"Schmid, J. C.",Universitätstrasse 38,4373,,ptt:P-260-1_Zuerich_1909:7835,ebb51154cb4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0279.jp2/full/max/0/default.jpg
 1881-einwohner-228-003,name,1880,"Siegfried, C.",Hotel Rössli,,,ptt:P-260-1_Zuerich_1880:67,e21658a03e2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1881-einwohner-243-079,name,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-232-021,wahrscheinlich,1880,Sprüngli,Werdmühlegasse 20,,,ptt:P-260-1_Zuerich_1880:72,edd92d4098b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-232-022,möglich,1909,"Sprüngli, D. Rob.",Paradeplatz 19,1347,,ptt:P-260-1_Zuerich_1909:8510,eafb86c76a1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0295.jp2/full/max/0/default.jpg
+1881-einwohner-232-034,wahrscheinlich,1880,"Spühler, Th.",Bahnhofstrasse 13,,,ptt:P-260-1_Zuerich_1880:75,efee6ca48e6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-232-080,sicher,1880,"Stadler-Vogel, C.",Schönberggasse 15,,,ptt:P-260-1_Zuerich_1880:70,eb8e1080fe4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-234-078,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-243-079,sicher,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-244-050,möglich,1909,"Suter-Strehler, H.",Seidengasse 17,3688,,ptt:P-260-1_Zuerich_1909:9079,e756a39d988,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0309.jp2/full/max/0/default.jpg
 1881-einwohner-244-080,name,1880,"Syz, Joh.",„Greifenstein“,,,ptt:P-260-1_Zuerich_1880:79,e1c732a62cb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1881-einwohner-253-036,name,1880,"Vögeli, Rud.",Strehlgasse 12,,,ptt:P-260-1_Zuerich_1880:83,e55bc6025c5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1881-einwohner-260-021,name,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1881-einwohner-269-093,name,1880,"Wild-Glutz, C.",Kirchgasse 16,,,ptt:P-260-1_Zuerich_1880:87,eb24a02ba77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-245-046,möglich,1909,"Telephongesellschaft, Zürcher",ob. Hirschengraben 14,2241,,ptt:P-260-1_Zuerich_1909:9140,ec5c3b6f89d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0311.jp2/full/max/0/default.jpg
+1881-einwohner-249-094,wahrscheinlich,1880,Uhlmann,Marktgasse 6,,,ptt:P-260-1_Zuerich_1880:81,e13bcc4bdc4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-253-036,sicher,1880,"Vögeli, Rud.",Strehlgasse 12,,,ptt:P-260-1_Zuerich_1880:83,e55bc6025c5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-255-096,sicher,1880,"Walcher, E.",Münsterhof 18,,,ptt:P-260-1_Zuerich_1880:91,ec9f5435b07,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-259-040,möglich,1909,"Weber, Heinr.",Seestrasse 340,3037,,ptt:P-260-1_Zuerich_1909:2611,ee26290bd0c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0149.jp2/full/max/0/default.jpg
+1881-einwohner-260-021,sicher,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-269-086,wahrscheinlich,1909,"Wild, Paul",Bleicherweg 11,3025,,ptt:P-260-1_Zuerich_1909:2597,e80b8056051,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0149.jp2/full/max/0/default.jpg
+1881-einwohner-269-093,sicher,1880,"Wild-Glutz, C.",Kirchgasse 16,,,ptt:P-260-1_Zuerich_1880:87,eb24a02ba77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-269-098,sicher,1880,"Wild-Wirth, H.",Gessner-Allee 9,,,ptt:P-260-1_Zuerich_1880:88,ed8c08d1e19,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1881-einwohner-278-024,möglich,1880,Zimmerleuten,Rathhausquai 10,,,ptt:P-260-1_Zuerich_1880:94,e54579eb6da,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-019-070,wahrscheinlich,1880,Antiquariat,Kirchgasse 33,,,ptt:P-260-1_Zuerich_1880:2,e70c061fa9e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-022-049,wahrscheinlich,1880,"Bachmann, D.",Bahnhofstrasse 21 1/2,,,ptt:P-260-1_Zuerich_1880:4,eaae310c95d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-025-083,möglich,1909,"Bareiss, Arthur",Stockerstrasse 8,1524,,ptt:P-260-1_Zuerich_1909:965,e9f0e727aa9,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0108.jp2/full/max/0/default.jpg
+1882-einwohner-027-001,möglich,1909,"Bäuerlein-Moerker, Gustav",Rämistrasse 44,1500,,ptt:P-260-1_Zuerich_1909:1006,e19a3e11685,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0109.jp2/full/max/0/default.jpg
+1882-einwohner-029-023,möglich,1909,"Baumgartner, A.",Schweizergasse 20,3673,,ptt:P-260-1_Zuerich_1909:1064,e612b3ba19a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0110.jp2/full/max/0/default.jpg
+1882-einwohner-034-026,möglich,1909,"Bertschinger, Karl",Zollikerstrasse 87,3131,,ptt:P-260-1_Zuerich_1909:1204,eca9381d26f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0114.jp2/full/max/0/default.jpg
 1882-einwohner-036-078,name,1880,"Binder, J. J.",Obere Zäune 8,,,ptt:P-260-1_Zuerich_1880:5,ed9e5b44206,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-einwohner-042-033,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-einwohner-073-019,name,1880,"Ernst, Arn.",Bärengasse 9,,,ptt:P-260-1_Zuerich_1880:15,ed6319bef63,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-einwohner-084-074,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-einwohner-088-017,name,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-einwohner-097-007,name,1880,"Graf, E. F.",Schützengasse 19,,,ptt:P-260-1_Zuerich_1880:22,e7dbe8e9cfc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-038-006,möglich,1909,"Blass-Kitt, F.",Hirschengraben 42,4528,,ptt:P-260-1_Zuerich_1909:1360,ef52e2a370d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0118.jp2/full/max/0/default.jpg
+1882-einwohner-042-033,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-045-021,möglich,1909,"Bosshard, H.",Limmatquai 66,3982,,ptt:P-260-1_Zuerich_1909:1566,e3763d328f0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0123.jp2/full/max/0/default.jpg
+1882-einwohner-050-095,sicher,1880,"Brunner, F.",Limmatquai 22,,,ptt:P-260-1_Zuerich_1880:10,e44113e602d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-054-080,möglich,1909,"Bundt-Etter, H.",Seestrasse 47,3434,,ptt:P-260-1_Zuerich_1909:1809,ea7dcf9fe5a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0129.jp2/full/max/0/default.jpg
+1882-einwohner-056-032,möglich,1909,"Burkhard-Streuli, W.",Mittelstrasse 10,991,,ptt:P-260-1_Zuerich_1909:1854,e662fbdf627,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0130.jp2/full/max/0/default.jpg
+1882-einwohner-057-053,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-060-078,wahrscheinlich,1884,Danzas & Cie.,,,,ptt:P-260-1_Basel_1884_2:601,e91721050fd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Basel_1884_2_0037.jp2/full/max/0/default.jpg
+1882-einwohner-065-059,möglich,1909,"Dreifus, Louis",Florhofgasse 1,851,,ptt:P-260-1_Zuerich_1909:2163,e273b87fbc6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0138.jp2/full/max/0/default.jpg
+1882-einwohner-071-041,wahrscheinlich,1880,Elsasser,Münstergasse 32,,,ptt:P-260-1_Zuerich_1880:14,ef6b88174b7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-073-019,wahrscheinlich,1880,"Ernst, Arn.",Bärengasse 9,,,ptt:P-260-1_Zuerich_1880:15,ed6319bef63,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-078-044,möglich,1909,"Fierz, Carl",Haldeneggsteig 4,4765,,ptt:P-260-1_Zuerich_1909:2742,ea1cc4961d6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0152.jp2/full/max/0/default.jpg
+1882-einwohner-079-083,wahrscheinlich,1880,"Fischer, Ottomar",Bahnhofstrasse 38,,,ptt:P-260-1_Zuerich_1880:17,e65c835613b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-082-089,möglich,1909,"Frei-Bader, Joh.",Zweierstrasse 146,692,,ptt:P-260-1_Zuerich_1909:2886,e1813cfbd2b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0156.jp2/full/max/0/default.jpg
+1882-einwohner-084-074,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-088-017,wahrscheinlich,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-095-055,wahrscheinlich,1880,"Goll, A.",Sihlstrasse 20,,,ptt:P-260-1_Zuerich_1880:21,e2b08d6b693,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-097-007,sicher,1880,"Graf, E. F.",Schützengasse 19,,,ptt:P-260-1_Zuerich_1880:22,eb7889f3ecd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1882-einwohner-099-073,name,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-einwohner-106-053,name,1880,"Habisreutinger, Ed.",Bahnhofplatz 12,,,ptt:P-260-1_Zuerich_1880:25,e3bddadacf8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-einwohner-116-085,name,1880,"Henneberg, G.",Unterm Hotel Baur,,,ptt:P-260-1_Zuerich_1880:27,e04727e3c1f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-106-053,sicher,1880,"Habisreutinger, Ed.",Bahnhofplatz 12,,,ptt:P-260-1_Zuerich_1880:25,e3bddadacf8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-108-009,wahrscheinlich,1880,"Hagenbuch, Marie","Spinnhof 1, Kratz",,,ptt:P-260-1_Zuerich_1880:26,ee094c56d00,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1882-einwohner-110-064,möglich,1909,"Hardmeyer-Jenny, J.",Pelikanstrasse 4,3997,,ptt:P-260-1_Zuerich_1909:3696,ed2839b8652,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0177.jp2/full/max/0/default.jpg
+1882-einwohner-116-085,wahrscheinlich,1880,"Henneberg, G.",Unterm Hotel Baur,,,ptt:P-260-1_Zuerich_1880:27,e04727e3c1f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1882-einwohner-122-023,name,1880,"Hofer, J.",Augustinergasse 5,,,ptt:P-260-1_Zuerich_1880:30,ed373673e41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1882-einwohner-139-078,name,1880,"Karcher, Th.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:33,e1955c7b55b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1882-einwohner-148-003,name,1880,"Knopfli, Johannes",Gessnerallee 1,,,ptt:P-260-1_Zuerich_1880:34,e1cb9cafa16,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1882-einwohner-166-075,name,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1882-einwohner-209-066,name,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-131-070,möglich,1909,Hug & Co.,Sonnenquai,1600,,ptt:P-260-1_Zuerich_1909:4270,eb8abbee729,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0191.jp2/full/max/0/default.jpg
+1882-einwohner-139-078,wahrscheinlich,1880,"Karcher, Th.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:33,e1955c7b55b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-141-026,wahrscheinlich,1909,"Keller-Trueb, C. & Söhne",Reitergasse 1,3586,,ptt:P-260-1_Zuerich_1909:4764,e8632000c85,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0204.jp2/full/max/0/default.jpg
+1882-einwohner-145-032,möglich,1909,"Kisling, S.",Münsterhäuser,1609,,ptt:P-260-1_Zuerich_1909:4832,e7cded1e6b8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0205.jp2/full/max/0/default.jpg
+1882-einwohner-145-035,möglich,1909,Kissel & Rettner,Schützengasse 25,3798,,ptt:P-260-1_Zuerich_1909:4834,e29a250a054,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0205.jp2/full/max/0/default.jpg
+1882-einwohner-148-003,wahrscheinlich,1880,"Knopfli, Johannes",Gessnerallee 1,,,ptt:P-260-1_Zuerich_1880:34,e1cb9cafa16,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-160-032,möglich,1909,"Langmeier, J.",Dubsstrasse 41,7173,,ptt:P-260-1_Zuerich_1909:5263,e0d11811bd0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0216.jp2/full/max/0/default.jpg
+1882-einwohner-166-054,möglich,1909,Locher-Habich,neue Beckenhofstrasse 3,631,,ptt:P-260-1_Zuerich_1909:5457,eafcb2e4953,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0221.jp2/full/max/0/default.jpg
+1882-einwohner-166-075,wahrscheinlich,1880,"Lohbauer, Adolf",Bahnhofstrasse 20,,,ptt:P-260-1_Zuerich_1880:36,ea4b420def7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-167-050,sicher,1880,Luckemeyer & Schefer,In Gassen 17,,,ptt:P-260-1_Zuerich_1880:37,e0ebf12070a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-169-031,möglich,1909,"Machwuerth, J.",Tiefenhof 10,1530,,ptt:P-260-1_Zuerich_1909:5563,ebc9aaf53e2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0223.jp2/full/max/0/default.jpg
+1882-einwohner-176-008,möglich,1909,"Meier, Heinr.",Asylstrasse 50,5487,,ptt:P-260-1_Zuerich_1909:5721,e0492b2dd12,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0227.jp2/full/max/0/default.jpg
+1882-einwohner-176-062,möglich,1909,"Meyer, A. G.",Gerbergasse 5 / Neu Seidenhof,4062,,ptt:P-260-1_Zuerich_1909:5841,e36d55c2bbb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0230.jp2/full/max/0/default.jpg
+1882-einwohner-180-043,sicher,1880,"Meyer, Karl",Steingasse 18,,,ptt:P-260-1_Zuerich_1880:39,e88c2abdc4f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-181-087,wahrscheinlich,1909,"Meister, J.",Limmatquai 12,4204,,ptt:P-260-1_Zuerich_1909:5779,e9362746dc3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0229.jp2/full/max/0/default.jpg
+1882-einwohner-182-071,wahrscheinlich,1909,"Mertzlufft, M.",Spiegelgasse 29,2284,,ptt:P-260-1_Zuerich_1909:5812,efb2442492e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0229.jp2/full/max/0/default.jpg
+1882-einwohner-185-066,wahrscheinlich,1880,"Morf, Karl",Kuttelgasse 1,,,ptt:P-260-1_Zuerich_1880:41,e491f515ab8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-185-081,möglich,1909,"Moerker, F.",Rämistrasse 44,1500,,ptt:P-260-1_Zuerich_1909:6000,e0664b463cc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0234.jp2/full/max/0/default.jpg
+1882-einwohner-187-046,möglich,1909,"Müller, Carl",Höschgasse 41,684,,ptt:P-260-1_Zuerich_1909:6055,e84d6ca0dd1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0235.jp2/full/max/0/default.jpg
+1882-einwohner-190-012,möglich,1909,"Müller, Martin","Bubenbergstr., Giesshübel",5276,,ptt:P-260-1_Zuerich_1909:6089,eb1afe0a168,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0236.jp2/full/max/0/default.jpg
+1882-einwohner-191-031,wahrscheinlich,1880,Müller-Scheer,Gessner-Allee 3,,,ptt:P-260-1_Zuerich_1880:43,e0383a04a7a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-193-006,möglich,1909,"Naef, Joh. Emil",Bahnhofstrasse 54,3271,,ptt:P-260-1_Zuerich_1909:6191,efb17f15acf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0239.jp2/full/max/0/default.jpg
+1882-einwohner-194-062,möglich,1909,"Neeser-Wirz, C.",Pelikanstr. 6,3325,,ptt:P-260-1_Zuerich_1909:6235,ec29a0f622b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0240.jp2/full/max/0/default.jpg
+1882-einwohner-196-059,wahrscheinlich,1880,"Nötzli, J.",Ankengasse 1,,,ptt:P-260-1_Zuerich_1880:47,e9f136d1b34,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-200-031,wahrscheinlich,1880,Oettinger & Co.,Bahnhofstrasse 24,,,ptt:P-260-1_Zuerich_1880:53,e583aeb0d5b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-200-057,sicher,1880,Palmert & Co.,Münsterhof 13,,,ptt:P-260-1_Zuerich_1880:57,e257c8574a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-202-045,sicher,1880,"Peter-Hüni, R.",Laternengasse 1,,,ptt:P-260-1_Zuerich_1880:55,ea1db0e878d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-209-049,möglich,1909,"Reinhart-Fenner, Ph.",Utoschloss,1175,,ptt:P-260-1_Zuerich_1909:6800,e63cedf21a1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0254.jp2/full/max/0/default.jpg
+1882-einwohner-209-066,wahrscheinlich,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
 1882-einwohner-213-001,name,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1882-einwohner-219-082,name,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-215-064,wahrscheinlich,1880,Roth-Pfaffhauser,Marktgasse 2,,,ptt:P-260-1_Zuerich_1880:61,ea5fa3bf31d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-219-082,wahrscheinlich,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-223-076,wahrscheinlich,1880,"Schaub, F.",Güterbahnhof N. O. B.,,,ptt:P-260-1_Zuerich_1880:63,eb61c35e81d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1882-einwohner-225-019,möglich,1909,"Schellenberg, J. R.","Sihlhofstrasse 3, Hansahof",3625,,ptt:P-260-1_Zuerich_1909:7696,e252cff6e08,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0275.jp2/full/max/0/default.jpg
+1882-einwohner-230-003,möglich,1909,"Schmid, J. C.",Universitätstrasse 38,4373,,ptt:P-260-1_Zuerich_1909:7835,ebb51154cb4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0279.jp2/full/max/0/default.jpg
+1882-einwohner-237-089,möglich,1909,"Schulthess, Jakob",Rennweg 29,4160,,ptt:P-260-1_Zuerich_1909:8036,e70f2dc96d8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0283.jp2/full/max/0/default.jpg
 1882-einwohner-244-054,name,1880,"Siegfried, C.",Hotel Rössli,,,ptt:P-260-1_Zuerich_1880:67,e21658a03e2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1882-einwohner-261-083,name,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-248-069,möglich,1909,"Sprecher Wirth, Th.",Zeltweg 65,6530,,ptt:P-260-1_Zuerich_1909:8501,e72b10155f0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0295.jp2/full/max/0/default.jpg
+1882-einwohner-249-007,wahrscheinlich,1880,Sprüngli,Werdmühlegasse 20,,,ptt:P-260-1_Zuerich_1880:72,edd92d4098b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-249-008,möglich,1909,"Sprüngli, D. Rob.",Paradeplatz 19,1347,,ptt:P-260-1_Zuerich_1909:8510,eafb86c76a1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0295.jp2/full/max/0/default.jpg
+1882-einwohner-249-023,wahrscheinlich,1880,"Spühler, Th.",Bahnhofstrasse 13,,,ptt:P-260-1_Zuerich_1880:75,efee6ca48e6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-249-073,sicher,1880,"Stadler-Vogel, C.",Tiefenhof 8,,,ptt:P-260-1_Zuerich_1880:69,e18666e212e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-250-055,wahrscheinlich,1910,"Stähelin, Julius",Schönbühlstrasse 8,473,,ptt:P-260-1_Zuerich_1910:9125,ed795d28789,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0313.jp2/full/max/0/default.jpg
+1882-einwohner-252-010,sicher,1880,Staub & Co.,Waaggasse 9,,,ptt:P-260-1_Zuerich_1880:71,e6a3380b6a3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-254-083,möglich,1909,Steinmann-Vollmer,Ausstellungsstrasse 104,3691,,ptt:P-260-1_Zuerich_1909:8845,eb422448c45,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0304.jp2/full/max/0/default.jpg
+1882-einwohner-261-083,sicher,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-262-064,möglich,1909,"Suter, Heinr.",Birmensdorferstrasse 133,3044,,ptt:P-260-1_Zuerich_1909:2618,eceaf096f8e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0149.jp2/full/max/0/default.jpg
 1882-einwohner-262-096,name,1880,"Syz, Joh.",„Greifenstein“,,,ptt:P-260-1_Zuerich_1880:79,e1c732a62cb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1882-einwohner-279-074,name,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-263-060,möglich,1909,"Telephon-Gesellschaft, Privat A.-G.",Röthelstrasse 30,7772,,ptt:P-260-1_Zuerich_1909:9141,ecc5e487f78,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0311.jp2/full/max/0/default.jpg
+1882-einwohner-268-042,wahrscheinlich,1880,Uhlmann,Marktgasse 6,,,ptt:P-260-1_Zuerich_1880:81,e13bcc4bdc4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-275-006,sicher,1880,"Walcher, E.",Münsterhof 18,,,ptt:P-260-1_Zuerich_1880:91,ec9f5435b07,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-277-037,wahrscheinlich,1909,"Waser, J. H.",Limmatquai 70,4139,,ptt:P-260-1_Zuerich_1909:9589,ee659dd88f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0322.jp2/full/max/0/default.jpg
+1882-einwohner-278-092,möglich,1909,"Weber, Hch.",Rindermarkt 7,2287,,ptt:P-260-1_Zuerich_1909:9622,eb6d43d017d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0323.jp2/full/max/0/default.jpg
+1882-einwohner-279-074,wahrscheinlich,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
 1882-einwohner-279-075,name,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1882-einwohner-290-004,name,1880,"Wild-Glutz, C.",Kirchgasse 16,,,ptt:P-260-1_Zuerich_1880:87,eb24a02ba77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-einwohner-043-035,name,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-einwohner-075-009,name,1880,"Ernst, Arn.",Bärengasse 9,,,ptt:P-260-1_Zuerich_1880:15,ed6319bef63,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-einwohner-087-053,name,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-einwohner-090-065,name,1885,"Fuog, Théophile",Linthescherstr. 23,,,ptt:P-260-1_Geneve_Lausanne_1885_1:2229,e9e259fe2f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1885_1_0106.jp2/full/max/0/default.jpg
-1883-einwohner-091-007,name,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-einwohner-100-058,name,1880,"Graf, E. F.",Schützengasse 19,,,ptt:P-260-1_Zuerich_1880:22,e7dbe8e9cfc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-einwohner-103-065,name,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-einwohner-110-074,name,1880,"Habisreutinger, Ed.",Bahnhofplatz 12,,,ptt:P-260-1_Zuerich_1880:25,e3bddadacf8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
-1883-einwohner-153-038,name,1880,"Knopfli, Johannes",Gessnerallee 1,,,ptt:P-260-1_Zuerich_1880:34,e1cb9cafa16,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1883-einwohner-217-052,name,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1883-einwohner-220-091,name,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1883-einwohner-227-091,name,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
-1883-einwohner-271-037,name,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-285-011,möglich,1909,"Welti-Herzog, A.",Kirchgasse 27,2678,,ptt:P-260-1_Zuerich_1909:9800,ef23461f363,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0328.jp2/full/max/0/default.jpg
+1882-einwohner-286-024,möglich,1909,"Westermann, Albert",Cäcilienstrasse 7,4390,,ptt:P-260-1_Zuerich_1909:9834,e47cda706e8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0329.jp2/full/max/0/default.jpg
+1882-einwohner-289-089,wahrscheinlich,1909,"Wild, Paul",Bleicherweg 11,3025,,ptt:P-260-1_Zuerich_1909:2597,e80b8056051,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0149.jp2/full/max/0/default.jpg
+1882-einwohner-290-004,wahrscheinlich,1880,"Wild-Glutz, C.",Kirchgasse 16,,,ptt:P-260-1_Zuerich_1880:87,eb24a02ba77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-290-009,sicher,1880,"Wild-Wirth, H.",Gessner-Allee 9,,,ptt:P-260-1_Zuerich_1880:88,ed8c08d1e19,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-298-066,möglich,1880,Zimmerleuten,Rathhausquai 10,,,ptt:P-260-1_Zuerich_1880:94,e54579eb6da,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1882-einwohner-301-063,möglich,1912,"» Zürcherhof, (P. Doebeli)",,50.03,,ptt:P-260-1_3_1912:20958,e419a912b04,
+1883-einwohner-020-025,möglich,1880,Antiquariat,Kirchgasse 33,,,ptt:P-260-1_Zuerich_1880:2,e70c061fa9e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-022-087,wahrscheinlich,1880,"Bachmann, D.",Bahnhofstrasse 21 1/2,,,ptt:P-260-1_Zuerich_1880:4,eaae310c95d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-026-043,möglich,1909,"Bareiss, Arthur",Stockerstrasse 8,1524,,ptt:P-260-1_Zuerich_1909:965,e9f0e727aa9,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0108.jp2/full/max/0/default.jpg
+1883-einwohner-027-056,möglich,1909,"Bäuerlein-Moerker, Gustav",Rämistrasse 44,1500,,ptt:P-260-1_Zuerich_1909:1006,e19a3e11685,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0109.jp2/full/max/0/default.jpg
+1883-einwohner-029-042,möglich,1909,"Baumann, J. & Müller",an der Sihl,581,,ptt:P-260-1_Zuerich_1909:1038,eb44303153b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0109.jp2/full/max/0/default.jpg
+1883-einwohner-031-047,möglich,1913,"Beder-Stoll, & Co.",,20.56,,ptt:P-260-1_3_1913:21190,e17cd2c7737,
+1883-einwohner-035-008,möglich,1909,"Bertschinger, Karl",Zollikerstrasse 87,3131,,ptt:P-260-1_Zuerich_1909:1204,eca9381d26f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0114.jp2/full/max/0/default.jpg
+1883-einwohner-038-089,möglich,1909,"Blass-Kitt, F.",Hirschengraben 42,4528,,ptt:P-260-1_Zuerich_1909:1360,ef52e2a370d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0118.jp2/full/max/0/default.jpg
+1883-einwohner-039-017,möglich,1909,"Blatter, C.",Seefeldquai-Zürichhorn,979,,ptt:P-260-1_Zuerich_1909:1362,e71c64a59f3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0118.jp2/full/max/0/default.jpg
+1883-einwohner-043-035,sicher,1880,"Boller-Hafner, S. J.",Falkenau,,,ptt:P-260-1_Zuerich_1880:9,e370e02bbd8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-043-038,möglich,1909,"Boller, J. & Söhne",Bahnhofplatz,3771,,ptt:P-260-1_Zuerich_1909:1502,eb13cbb9d54,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0121.jp2/full/max/0/default.jpg
+1883-einwohner-043-040,möglich,1909,"Boller, Hans",Schützengasse 31,4198,,ptt:P-260-1_Zuerich_1909:1500,ec755bbaa60,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0121.jp2/full/max/0/default.jpg
+1883-einwohner-046-029,möglich,1909,"Bosshard, H.",Limmatquai 66,3982,,ptt:P-260-1_Zuerich_1909:1566,e3763d328f0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0123.jp2/full/max/0/default.jpg
+1883-einwohner-048-060,möglich,1909,"Brandt, E. H.",Südstrasse 38,1321,,ptt:P-260-1_Zuerich_1909:1630,ea69d5b51b3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0124.jp2/full/max/0/default.jpg
+1883-einwohner-052-024,sicher,1880,"Brunner, F.",Limmatquai 22,,,ptt:P-260-1_Zuerich_1880:10,e44113e602d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-056-003,möglich,1909,"Bundt-Etter, H.",Seestrasse 47,3434,,ptt:P-260-1_Zuerich_1909:1809,ea7dcf9fe5a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0129.jp2/full/max/0/default.jpg
+1883-einwohner-057-013,wahrscheinlich,1909,"Burkhard, Hermann",Fleischhalle,3368,,ptt:P-260-1_Zuerich_1909:1846,ea8838af24e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0129.jp2/full/max/0/default.jpg
+1883-einwohner-057-056,möglich,1909,"Burkhard-Streuli, W.",Mittelstrasse 10,991,,ptt:P-260-1_Zuerich_1909:1854,e662fbdf627,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0130.jp2/full/max/0/default.jpg
+1883-einwohner-058-084,sicher,1880,"Carpentier, Ferd.",Beatengasse,,,ptt:P-260-1_Zuerich_1880:12,e47dac4702d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-062-050,wahrscheinlich,1884,Danzas & Cie.,,,,ptt:P-260-1_Basel_1884_2:601,e91721050fd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Basel_1884_2_0037.jp2/full/max/0/default.jpg
+1883-einwohner-067-031,möglich,1909,"Dreifus, Louis",Florhofgasse 1,851,,ptt:P-260-1_Zuerich_1909:2163,e273b87fbc6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0138.jp2/full/max/0/default.jpg
+1883-einwohner-068-028,möglich,1909,"Durgiai, P. & A.",Bleicherweg 10,1653,,ptt:P-260-1_Zuerich_1909:2215,efbae436907,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0139.jp2/full/max/0/default.jpg
+1883-einwohner-068-042,möglich,1910,"Dürr, Adolf",Falkenstrasse 22,8749,,ptt:P-260-1_Zuerich_1910:2216,e9cac4aaa3f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0141.jp2/full/max/0/default.jpg
+1883-einwohner-071-026,möglich,1909,"Egolf, J.",Thalstrasse 17,2072,,ptt:P-260-1_Zuerich_1909:2301,e43182edfa7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0141.jp2/full/max/0/default.jpg
+1883-einwohner-073-021,wahrscheinlich,1880,Elsasser,Münstergasse 32,,,ptt:P-260-1_Zuerich_1880:14,ef6b88174b7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-075-009,wahrscheinlich,1880,"Ernst, Arn.",Bärengasse 9,,,ptt:P-260-1_Zuerich_1880:15,ed6319bef63,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-080-057,möglich,1909,"Fierz, Anna",Kirchgasse 42,1809,,ptt:P-260-1_Zuerich_1909:2739,e7c9754472e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0152.jp2/full/max/0/default.jpg
+1883-einwohner-080-082,möglich,1909,"Fierz, Theodor",Zürichbergstrasse 8,6655,,ptt:P-260-1_Zuerich_1909:2745,ebb4bb55c4e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0153.jp2/full/max/0/default.jpg
+1883-einwohner-080-089,möglich,1909,"Fierz, Carl",Haldeneggsteig 4,4765,,ptt:P-260-1_Zuerich_1909:2742,ea1cc4961d6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0152.jp2/full/max/0/default.jpg
+1883-einwohner-080-091,möglich,1909,"Fierz-Wirz, Ed.",Mühlebachstrasse 119,1164,,ptt:P-260-1_Zuerich_1909:2754,e5b04718966,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0153.jp2/full/max/0/default.jpg
+1883-einwohner-082-030,wahrscheinlich,1880,"Fischer, Ottomar",Bahnhofstrasse 38,,,ptt:P-260-1_Zuerich_1880:17,e65c835613b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-085-066,möglich,1909,"Frei-Bader, Joh.",Zweierstrasse 146,692,,ptt:P-260-1_Zuerich_1909:2886,e1813cfbd2b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0156.jp2/full/max/0/default.jpg
+1883-einwohner-087-053,wahrscheinlich,1880,"Fretz, Rud.",Schipfe 11 u. 13,,,ptt:P-260-1_Zuerich_1880:19,e31b94fd8bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-090-065,wahrscheinlich,1885,"Fuog, Théophile",Linthescherstr. 23,,,ptt:P-260-1_Geneve_Lausanne_1885_1:2229,e9e259fe2f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1885_1_0106.jp2/full/max/0/default.jpg
+1883-einwohner-091-007,sicher,1880,"Furrer, Jacob",Bärengasse 29,,,ptt:P-260-1_Zuerich_1880:20,e6e09320b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-096-051,wahrscheinlich,1909,"Giesker, Ernst",Bleicherweg 72,1656,,ptt:P-260-1_Zuerich_1909:3231,ec171b97fb0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0165.jp2/full/max/0/default.jpg
+1883-einwohner-099-001,wahrscheinlich,1880,"Goll, A.",Sihlstrasse 20,,,ptt:P-260-1_Zuerich_1880:21,e2b08d6b693,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-100-058,sicher,1880,"Graf, E. F.",Schützengasse 19,,,ptt:P-260-1_Zuerich_1880:22,eb7889f3ecd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-103-065,sicher,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-105-013,möglich,1909,"Grüter, J",Kreuzplatz 1,5542,,ptt:P-260-1_Zuerich_1909:3422,e46ad718bd7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0170.jp2/full/max/0/default.jpg
+1883-einwohner-107-008,möglich,1913,"Güller, (A. Güller)",,8.67,,ptt:P-260-1_3_1913:25624,e66f1c15460,
+1883-einwohner-110-074,sicher,1880,"Habisreutinger, Ed.",Bahnhofplatz 12,,,ptt:P-260-1_Zuerich_1880:25,e3bddadacf8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-112-034,wahrscheinlich,1880,"Hagenbuch, Marie","Spinnhof 1, Kratz",,,ptt:P-260-1_Zuerich_1880:26,ee094c56d00,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-114-084,möglich,1909,Hardmeyer-Bleuler,Gemeindestrasse 26,2184,,ptt:P-260-1_Zuerich_1909:3695,e4dddb851c8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0177.jp2/full/max/0/default.jpg
+1883-einwohner-114-087,möglich,1909,"Hardmeyer-Jenny, J.",Pelikanstrasse 4,3997,,ptt:P-260-1_Zuerich_1909:3696,ed2839b8652,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0177.jp2/full/max/0/default.jpg
+1883-einwohner-119-062,wahrscheinlich,1909,"Hegetschweiler, J. U.",Spiegelgasse 5,2298,,ptt:P-260-1_Zuerich_1909:3795,eb78588d4b5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0179.jp2/full/max/0/default.jpg
+1883-einwohner-124-067,sicher,1880,"Hiltpold, R.",Beatengasse 9,,,ptt:P-260-1_Zuerich_1880:29,e9a0b9a270f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1883-einwohner-125-008,wahrscheinlich,1909,Hinnen & Cie.,Höschgasse 75,1313,,ptt:P-260-1_Zuerich_1909:3937,e25d8cb575b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0183.jp2/full/max/0/default.jpg
+1883-einwohner-126-079,möglich,1909,"Hofammann-Kaemmer, A.",Plattenstrasse 50,6638,,ptt:P-260-1_Zuerich_1909:3977,eba21b8f29e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0184.jp2/full/max/0/default.jpg
+1883-einwohner-137-074,möglich,1909,"Hürlimann, A.",Brandschenkestrasse 150,4467,,ptt:P-260-1_Zuerich_1909:4316,edb7815f2c4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0192.jp2/full/max/0/default.jpg
+1883-einwohner-146-053,wahrscheinlich,1909,"Keller-Trueb, C. & Söhne",Reitergasse 1,3586,,ptt:P-260-1_Zuerich_1909:4764,e8632000c85,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0204.jp2/full/max/0/default.jpg
+1883-einwohner-150-059,wahrscheinlich,1909,Kissel & Rettner,Schützengasse 25,3798,,ptt:P-260-1_Zuerich_1909:4834,e29a250a054,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0205.jp2/full/max/0/default.jpg
+1883-einwohner-153-038,sicher,1880,"Knopfli, Johannes",Gessnerallee 1,,,ptt:P-260-1_Zuerich_1880:34,e1cb9cafa16,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-einwohner-153-081,möglich,1909,"Knüsli, Jakob",Badenerstrasse 440,676,,ptt:P-260-1_Zuerich_1909:4905,e998e4b3c16,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0207.jp2/full/max/0/default.jpg
+1883-einwohner-154-024,möglich,1909,"Koch, H.",Militärstrasse 52,4805,,ptt:P-260-1_Zuerich_1909:4914,ea22322a63f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0207.jp2/full/max/0/default.jpg
+1883-einwohner-165-081,möglich,1909,"Langmeier, J.",Dubsstrasse 41,7173,,ptt:P-260-1_Zuerich_1909:5263,e0d11811bd0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0216.jp2/full/max/0/default.jpg
+1883-einwohner-168-085,wahrscheinlich,1909,"Letsche, J. M.",Kirchgasse 8,1677,,ptt:P-260-1_Zuerich_1909:5363,e1aed6ae983,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0218.jp2/full/max/0/default.jpg
+1883-einwohner-171-039,möglich,1910,"Lips, Albert",Hofstrasse 73,8660,,ptt:P-260-1_Zuerich_1910:5600,e9916dcb415,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0226.jp2/full/max/0/default.jpg
+1883-einwohner-173-030,sicher,1880,Luckemeyer & Schefer,In Gassen 17,,,ptt:P-260-1_Zuerich_1880:37,e0ebf12070a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-einwohner-176-004,möglich,1909,"Maienfisch, E.",Stadthausquai 1,1914,,ptt:P-260-1_Zuerich_1909:5585,e71b9f22ad2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0224.jp2/full/max/0/default.jpg
+1883-einwohner-182-093,möglich,1909,"Meyer, A. G.",Gerbergasse 5 / Neu Seidenhof,4062,,ptt:P-260-1_Zuerich_1909:5841,e36d55c2bbb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0230.jp2/full/max/0/default.jpg
+1883-einwohner-186-022,möglich,1909,"Meyer, Rudolf",Bahnhofplatz,6348,,ptt:P-260-1_Zuerich_1909:5876,ee529e88b59,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0231.jp2/full/max/0/default.jpg
+1883-einwohner-188-032,wahrscheinlich,1909,"Meister, J.",Limmatquai 12,4204,,ptt:P-260-1_Zuerich_1909:5779,e9362746dc3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0229.jp2/full/max/0/default.jpg
+1883-einwohner-189-021,möglich,1909,"Mertzlufft, M.",Spiegelgasse 29,2284,,ptt:P-260-1_Zuerich_1909:5812,efb2442492e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0229.jp2/full/max/0/default.jpg
+1883-einwohner-192-021,wahrscheinlich,1880,"Morf, Karl",Kuttelgasse 1,,,ptt:P-260-1_Zuerich_1880:41,e491f515ab8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-einwohner-192-040,möglich,1909,"Moerker, F.",Rämistrasse 44,1500,,ptt:P-260-1_Zuerich_1909:6000,e0664b463cc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0234.jp2/full/max/0/default.jpg
+1883-einwohner-192-063,wahrscheinlich,1909,"Moser, Robert",Feldeggstrasse 69,1172,,ptt:P-260-1_Zuerich_1909:6016,e319a9d96d3,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0234.jp2/full/max/0/default.jpg
+1883-einwohner-192-071,wahrscheinlich,1909,"Mosse, Rudolf",Göthestrasse 5,660,,ptt:P-260-1_Zuerich_1909:6023,ecc5990133d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0235.jp2/full/max/0/default.jpg
+1883-einwohner-196-087,möglich,1909,"Müller, Martin","Bubenbergstr., Giesshübel",5276,,ptt:P-260-1_Zuerich_1909:6089,eb1afe0a168,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0236.jp2/full/max/0/default.jpg
+1883-einwohner-198-011,wahrscheinlich,1880,Müller-Scheer,Gessner-Allee 3,,,ptt:P-260-1_Zuerich_1880:43,e0383a04a7a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-einwohner-199-013,wahrscheinlich,1909,"v. Muralt-Locher, Robert",Seestrasse 203,497,,ptt:P-260-1_Zuerich_1909:6166,e9210cf1b12,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0238.jp2/full/max/0/default.jpg
+1883-einwohner-199-057,möglich,1909,Nabholz-Reinacher,Freigutstrasse 15,4527,,ptt:P-260-1_Zuerich_1909:6182,e430294d329,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0238.jp2/full/max/0/default.jpg
+1883-einwohner-199-075,möglich,1909,"Naef, Joh. Emil",Bahnhofstrasse 54,3271,,ptt:P-260-1_Zuerich_1909:6191,efb17f15acf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0239.jp2/full/max/0/default.jpg
+1883-einwohner-200-021,möglich,1909,"Naef, Hans",neue Beckenhofstrasse 23,4004,,ptt:P-260-1_Zuerich_1909:6188,eccac855234,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0239.jp2/full/max/0/default.jpg
+1883-einwohner-201-051,möglich,1909,"Neeser-Wirz, C.",Pelikanstr. 6,3325,,ptt:P-260-1_Zuerich_1909:6235,ec29a0f622b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0240.jp2/full/max/0/default.jpg
+1883-einwohner-203-043,wahrscheinlich,1880,"Nötzli, J.",Ankengasse 1,,,ptt:P-260-1_Zuerich_1880:47,e9f136d1b34,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-einwohner-203-059,möglich,1913,"Nüscheler, Alb.",,52.06,,ptt:P-260-1_3_1913:28402,edeea07f3a5,
+1883-einwohner-204-054,möglich,1909,"Oechsli, Rud.",Zürichbergstrasse 45,2921,,ptt:P-260-1_Zuerich_1909:6328,eadcc07c4b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0242.jp2/full/max/0/default.jpg
+1883-einwohner-205-046,sicher,1880,Orell Füssli & Co.,Bärengasse 6,,,ptt:P-260-1_Zuerich_1880:48,ec5432592a2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-einwohner-206-076,möglich,1909,"Ott, Heinrich",Hottingerstrasse 37,5223,,ptt:P-260-1_Zuerich_1909:6395,e9f69afbf3b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0244.jp2/full/max/0/default.jpg
+1883-einwohner-207-078,möglich,1909,"Paschoud, F.",Paradeplatz 4,1542,,ptt:P-260-1_Zuerich_1909:6431,ec54096c27b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0245.jp2/full/max/0/default.jpg
+1883-einwohner-212-084,möglich,1909,"Pohl, F. & A.",Sonnenquai 1,1829,,ptt:P-260-1_Zuerich_1909:6649,e873519b4d5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0250.jp2/full/max/0/default.jpg
+1883-einwohner-216-078,möglich,1909,"Reiff-Huber, Frau",Tödistrasse 23,6755,,ptt:P-260-1_Zuerich_1909:6793,e36ec3aaaf9,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0254.jp2/full/max/0/default.jpg
+1883-einwohner-217-034,möglich,1909,"Reinhart-Fenner, Ph.",Utoschloss,1175,,ptt:P-260-1_Zuerich_1909:6800,e63cedf21a1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0254.jp2/full/max/0/default.jpg
+1883-einwohner-217-052,wahrscheinlich,1880,"Reishauer, G.",Niederdorfstrasse 32,,,ptt:P-260-1_Zuerich_1880:59,e10b68a9c3a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-einwohner-220-091,wahrscheinlich,1880,"Ritter, J.",Rennweg 23,,,ptt:P-260-1_Zuerich_1880:60,e99cf141aff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-einwohner-222-087,möglich,1909,"Rosenfeld, D.",Leonhardsgasse,1119,,ptt:P-260-1_Zuerich_1909:7421,e8f90ebc480,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0269.jp2/full/max/0/default.jpg
+1883-einwohner-223-077,wahrscheinlich,1880,Roth-Pfaffhauser,Marktgasse 2,,,ptt:P-260-1_Zuerich_1880:61,ea5fa3bf31d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-einwohner-224-014,möglich,1909,"Rübel, A.",Bahnhofstrasse 27,1991,,ptt:P-260-1_Zuerich_1909:7471,e1e79e7faaa,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0270.jp2/full/max/0/default.jpg
+1883-einwohner-227-091,wahrscheinlich,1880,"Ryf, J.",Tiefenhöfe,,,ptt:P-260-1_Zuerich_1880:62,e42bcfd90b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
+1883-einwohner-233-053,möglich,1909,"Schellenberg, J. R.","Sihlhofstrasse 3, Hansahof",3625,,ptt:P-260-1_Zuerich_1909:7696,e252cff6e08,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0275.jp2/full/max/0/default.jpg
+1883-einwohner-237-059,möglich,1911,"Schmid, Albert",,36.16,,ptt:P-260-1_3_1911:7999,eb1822e88f4,
+1883-einwohner-238-076,möglich,1909,"Schmid, J. C.",Universitätstrasse 38,4373,,ptt:P-260-1_Zuerich_1909:7835,ebb51154cb4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0279.jp2/full/max/0/default.jpg
+1883-einwohner-239-081,möglich,1909,"Schmid, Emil",Lunastrasse 1,5321,,ptt:P-260-1_Zuerich_1909:7821,e6f41073790,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0278.jp2/full/max/0/default.jpg
+1883-einwohner-244-051,möglich,1909,Schöller & Cie.,Falkenburg,865,,ptt:P-260-1_Zuerich_1909:7977,e2e6db70928,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0282.jp2/full/max/0/default.jpg
+1883-einwohner-247-011,möglich,1909,"Schulthess, Jakob",Rennweg 29,4160,,ptt:P-260-1_Zuerich_1909:8036,e70f2dc96d8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0283.jp2/full/max/0/default.jpg
+1883-einwohner-249-064,möglich,1909,"Schwarzenbach, Robert",Thalstrasse 8,8406,,ptt:P-260-1_Zuerich_1909:8095,e6584d3316a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0285.jp2/full/max/0/default.jpg
+1883-einwohner-257-054,möglich,1909,"Spörri, J.",Fraumünsterstrasse 21,1684,,ptt:P-260-1_Zuerich_1909:8492,e9c22d366a4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0295.jp2/full/max/0/default.jpg
+1883-einwohner-258-019,wahrscheinlich,1880,Sprüngli,Werdmühlegasse 20,,,ptt:P-260-1_Zuerich_1880:72,edd92d4098b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-einwohner-258-020,möglich,1909,"Sprüngli, D. Rob.",Paradeplatz 19,1347,,ptt:P-260-1_Zuerich_1909:8510,eafb86c76a1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0295.jp2/full/max/0/default.jpg
+1883-einwohner-258-035,wahrscheinlich,1880,"Spühler, Th.",Bahnhofstrasse 13,,,ptt:P-260-1_Zuerich_1880:75,efee6ca48e6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-einwohner-258-078,sicher,1880,"Stadler-Vogel, C.",Schönberggasse 15,,,ptt:P-260-1_Zuerich_1880:70,eb8e1080fe4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-einwohner-259-076,wahrscheinlich,1910,"Stähelin, Julius",Schönbühlstrasse 8,473,,ptt:P-260-1_Zuerich_1910:9125,ed795d28789,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0313.jp2/full/max/0/default.jpg
+1883-einwohner-262-002,möglich,1909,"Steffen, Rudolf",Zollikerstrasse 127,1474,,ptt:P-260-1_Zuerich_1909:8790,ee23aa5f703,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0302.jp2/full/max/0/default.jpg
+1883-einwohner-263-062,möglich,1909,"Steiner-Schweizer, A.",Zürichbergstrasse,2205,,ptt:P-260-1_Zuerich_1909:8830,ef6955f6be7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0303.jp2/full/max/0/default.jpg
+1883-einwohner-263-067,möglich,1909,"Steinfels, Fr.",Hardstrasse,3948,,ptt:P-260-1_Zuerich_1909:8837,e2da3e6e216,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0303.jp2/full/max/0/default.jpg
+1883-einwohner-271-037,sicher,1880,"Suter, E.",Tiefenhöfe 10,,,ptt:P-260-1_Zuerich_1880:78,eac5d525e31,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-einwohner-271-042,möglich,1910,"Suter-Knüsli, Emil",Unter-Leimbach,5917,,ptt:P-260-1_Zuerich_1910:9477,e7042033a8f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0322.jp2/full/max/0/default.jpg
+1883-einwohner-272-024,möglich,1909,"Suter, Heinr.",Birmensdorferstrasse 133,3044,,ptt:P-260-1_Zuerich_1909:2618,eceaf096f8e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0149.jp2/full/max/0/default.jpg
 1883-einwohner-272-057,name,1880,"Syz, Joh.",„Greifenstein“,,,ptt:P-260-1_Zuerich_1880:79,e1c732a62cb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-einwohner-282-030,name,1880,"Vögeli, Rud.",Strehlgasse 12,,,ptt:P-260-1_Zuerich_1880:83,e55bc6025c5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-einwohner-290-043,name,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-einwohner-273-033,möglich,1909,"Telephongesellschaft, Zürcher",ob. Hirschengraben 14,2241,,ptt:P-260-1_Zuerich_1909:9140,ec5c3b6f89d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0311.jp2/full/max/0/default.jpg
+1883-einwohner-275-005,wahrscheinlich,1909,"Tobler, A.",Winkelwiese 4,1810,,ptt:P-260-1_Zuerich_1909:9234,e4bb9e88c85,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0313.jp2/full/max/0/default.jpg
+1883-einwohner-275-083,möglich,1909,"Tonhalle W'hofen, H.",Wollishofen,3037,,ptt:P-260-1_Zuerich_1909:7243,eb43ef80077,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0264.jp2/full/max/0/default.jpg
+1883-einwohner-282-030,sicher,1880,"Vögeli, Rud.",Strehlgasse 12,,,ptt:P-260-1_Zuerich_1880:83,e55bc6025c5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-einwohner-285-001,möglich,1913,"Wagner-Hasler, Friedr.",,111.17,,ptt:P-260-1_3_1913:31696,e139d1518cd,
+1883-einwohner-285-030,sicher,1880,"Walcher, E.",Münsterhof 18,,,ptt:P-260-1_Zuerich_1880:91,ec9f5435b07,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-einwohner-287-089,wahrscheinlich,1909,"Waser, J. H.",Limmatquai 70,4139,,ptt:P-260-1_Zuerich_1909:9589,ee659dd88f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0322.jp2/full/max/0/default.jpg
+1883-einwohner-289-065,möglich,1909,"Weber, Hch.",Rindermarkt 7,2287,,ptt:P-260-1_Zuerich_1909:9622,eb6d43d017d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0323.jp2/full/max/0/default.jpg
+1883-einwohner-290-043,wahrscheinlich,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
 1883-einwohner-290-044,name,1880,"Weber, Julius",Wolfbachgasse 1,,,ptt:P-260-1_Zuerich_1880:92,ee4a23f83fb,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
-1883-einwohner-301-017,name,1880,"Wild-Glutz, C.",Kirchgasse 16,,,ptt:P-260-1_Zuerich_1880:87,eb24a02ba77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-einwohner-292-034,möglich,1909,"Wehrli-Thielen, Carl",Kurhausstrasse 10,6069,,ptt:P-260-1_Zuerich_1909:9694,e20f0472c4d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0325.jp2/full/max/0/default.jpg
+1883-einwohner-297-018,möglich,1909,"Westermann, Albert",Cäcilienstrasse 7,4390,,ptt:P-260-1_Zuerich_1909:9834,e47cda706e8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0329.jp2/full/max/0/default.jpg
+1883-einwohner-297-034,möglich,1909,"Wethli, L.",Zeltweg 62,956,,ptt:P-260-1_Zuerich_1909:9836,eaf8c4da1e0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0329.jp2/full/max/0/default.jpg
+1883-einwohner-301-010,wahrscheinlich,1909,"Wild, Paul",Bleicherweg 11,3025,,ptt:P-260-1_Zuerich_1909:2597,e80b8056051,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0149.jp2/full/max/0/default.jpg
+1883-einwohner-301-017,wahrscheinlich,1880,"Wild-Glutz, C.",Kirchgasse 16,,,ptt:P-260-1_Zuerich_1880:87,eb24a02ba77,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-einwohner-301-021,sicher,1880,"Wild-Wirth, H.",Gessner-Allee 9,,,ptt:P-260-1_Zuerich_1880:88,ed8c08d1e19,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1883-einwohner-302-083,möglich,1909,Wintsch-Frey,Hochstrasse 99,4520,,ptt:P-260-1_Zuerich_1909:9961,e75d56d865c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0332.jp2/full/max/0/default.jpg
+1883-einwohner-305-061,wahrscheinlich,1909,"Wolfer, H.",Weinplatz 7,4833,,ptt:P-260-1_Zuerich_1909:10011,eb1450808be,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0333.jp2/full/max/0/default.jpg
+1883-einwohner-306-050,wahrscheinlich,1909,"Wunderli-v.Muralt, Hans",Glärnischstrasse 23,2077,,ptt:P-260-1_Zuerich_1909:10039,ea1bb5d0daf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0334.jp2/full/max/0/default.jpg
+1883-einwohner-308-058,möglich,1909,"Zangger, Emil",Pestalozzistrasse 24,5566,,ptt:P-260-1_Zuerich_1909:10099,eab1a7b4284,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0335.jp2/full/max/0/default.jpg
+1883-einwohner-310-012,möglich,1880,Zimmerleuten,Rathhausquai 10,,,ptt:P-260-1_Zuerich_1880:94,e54579eb6da,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
 1885-einwohner-020-086,wahrscheinlich,1909,"Appenzeller, E.",Tiefenhöfe 6,1961,,ptt:P-260-1_Zuerich_1909:778,e98b7532e10,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0103.jp2/full/max/0/default.jpg
 1885-einwohner-025-071,möglich,1909,"Bannwart, A.",Tödistrasse 65,3582,,ptt:P-260-1_Zuerich_1909:944,ef118f72914,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0107.jp2/full/max/0/default.jpg
 1885-einwohner-029-039,möglich,1909,"Baumann, J. & Müller",an der Sihl,581,,ptt:P-260-1_Zuerich_1909:1038,eb44303153b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0109.jp2/full/max/0/default.jpg
@@ -69588,7 +70025,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1885-einwohner-100-019,wahrscheinlich,1912,"Gölden, Hubert",,42.41,,ptt:P-260-1_3_1912:22648,eb2246b65e4,
 1885-einwohner-100-041,wahrscheinlich,1880,"Goll, A.",Sihlstrasse 20,,,ptt:P-260-1_Zuerich_1880:21,e2b08d6b693,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1885-einwohner-101-053,möglich,1909,"Götz-Etter, K.",Hallwylstrasse 27,5053,,ptt:P-260-1_Zuerich_1909:3327,e7b22ade7ff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0168.jp2/full/max/0/default.jpg
-1885-einwohner-102-014,name,1880,"Graf, E. F.",Schützengasse 19,,,ptt:P-260-1_Zuerich_1880:22,e7dbe8e9cfc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
+1885-einwohner-102-014,name,1880,"Graf, E. F.",Schützengasse 19,,,ptt:P-260-1_Zuerich_1880:22,eb7889f3ecd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1885-einwohner-105-021,name,1880,"Grob, Wilhelm",Thalgasse 39,,,ptt:P-260-1_Zuerich_1880:23,ed145cfedb2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1885-einwohner-112-066,sicher,1880,"Habisreutinger, Ed.",Bahnhofplatz 12,,,ptt:P-260-1_Zuerich_1880:25,e3bddadacf8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0003.jp2/full/max/0/default.jpg
 1885-einwohner-113-096,möglich,1909,"Hafter, A.",Cäcilienstrasse 3,471,,ptt:P-260-1_Zuerich_1909:3610,e9e04caa2ff,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0175.jp2/full/max/0/default.jpg
@@ -90303,7 +90740,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-einwohner-096-007,wahrscheinlich,1909,"Brusa, Lorenz",Bremgartnerstrasse 74,4430,,ptt:P-260-1_Zuerich_1909:1754,ef9c98441b4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0127.jp2/full/max/0/default.jpg
 1907-einwohner-096-038,sicher,1909,"Brutschin, G.",Oberdorfstrasse 8,1553,,ptt:P-260-1_Zuerich_1909:1757,ea044c61a22,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0127.jp2/full/max/0/default.jpg
 1907-einwohner-096-051,sicher,1909,Buchdruckerei Berichthaus,Zwingliplatz 3,4232,,ptt:P-260-1_Zuerich_1909:1763,e978cc06d1d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0127.jp2/full/max/0/default.jpg
-1907-einwohner-096-100,möglich,1912,"Bucher-Sonntag, Theodat",,97.39,,ptt:P-260-1_3_1912:20275,e3396a36c2d,
+1907-einwohner-096-100,name,1909,"Bucher, J. J.",Löwenstrasse 66,3500,,ptt:P-260-1_Zuerich_1909:1769,ed9fff81a16,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0128.jp2/full/max/0/default.jpg
 1907-einwohner-097-079,wahrscheinlich,1909,"Büchi, Jac.",Rotbuchstrasse 1,5247,,ptt:P-260-1_Zuerich_1909:1781,e36eb008103,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0128.jp2/full/max/0/default.jpg
 1907-einwohner-097-080,sicher,1909,"Büchi, A.",Gartenhofstrasse 7,5410,,ptt:P-260-1_Zuerich_1909:1779,e8128362088,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0128.jp2/full/max/0/default.jpg
 1907-einwohner-097-093,wahrscheinlich,1912,"Büchi, Frau",,75.32,,ptt:P-260-1_3_1912:20282,ec131f34848,
@@ -98583,7 +99020,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1909-einwohner-100-104,sicher,1909,Brütsch & Co.,"Löwenstrasse 53, H'haus",3682,,ptt:P-260-1_Zuerich_1909:1756,e3b2f3101b0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0127.jp2/full/max/0/default.jpg
 1909-einwohner-101-003,sicher,1909,"Brutschin, G.",Oberdorfstrasse 8,1553,,ptt:P-260-1_Zuerich_1909:1757,ea044c61a22,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0127.jp2/full/max/0/default.jpg
 1909-einwohner-101-017,sicher,1909,Buchdruckerei Berichthaus,Zwingliplatz 3,4232,,ptt:P-260-1_Zuerich_1909:1763,e978cc06d1d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0127.jp2/full/max/0/default.jpg
-1909-einwohner-101-062,möglich,1912,"Bucher-Sonntag, Theodat",,97.39,,ptt:P-260-1_3_1912:20275,e3396a36c2d,
+1909-einwohner-101-062,name,1909,"Bucher, J. J.",Löwenstrasse 66,3500,,ptt:P-260-1_Zuerich_1909:1769,ed9fff81a16,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0128.jp2/full/max/0/default.jpg
 1909-einwohner-101-114,name,1909,"Bucher, Th.",Zürichbergstrasse 4,4047,,ptt:P-260-1_Zuerich_1909:1773,e215d296193,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0128.jp2/full/max/0/default.jpg
 1909-einwohner-102-005,sicher,1909,"Bucher, Wilhelm",Limmatstrasse 192,730,,ptt:P-260-1_Zuerich_1909:1774,e730c3a8e7c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0128.jp2/full/max/0/default.jpg
 1909-einwohner-102-008,sicher,1909,"Gömöry, N.",Löwenstrasse 66,4488,,ptt:P-260-1_Zuerich_1909:3304,e38dc4c971f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0167.jp2/full/max/0/default.jpg
@@ -125938,7 +126375,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1914-einwohner-110-096,name,1914,"Bucher, J. J.",,44.88,,ptt:P-260-1_3_1914:23317,ed9fff81a16,
 1914-einwohner-110-103,sicher,1914,"Bucher, Joh.",,75.71,,ptt:P-260-1_3_1914:23319,ea854e260ef,
 1914-einwohner-111-041,sicher,1914,"Bucher, Th.",,40.47,,ptt:P-260-1_3_1914:23321,e215d296193,
-1914-einwohner-111-048,wahrscheinlich,1914,"Bucher-Sonntag, Theodat",,97.39,,ptt:P-260-1_3_1914:23324,e3396a36c2d,
+1914-einwohner-111-048,sicher,1914,"Bucher-Sonntag, Theodat",,97.39,,ptt:P-260-1_3_1914:23324,e3396a36c2d,
 1914-einwohner-111-049,sicher,1914,"Bucher, Wilhelm",,7.30,,ptt:P-260-1_3_1914:23322,e730c3a8e7c,
 1914-einwohner-111-053,sicher,1914,"Bucher, J. J.",,44.88,,ptt:P-260-1_3_1914:23317,ed9fff81a16,
 1914-einwohner-111-060,sicher,1914,"Bücher-Fabrik Zürich, Paul Carpentier Söhne",,35.72,,ptt:P-260-1_3_1914:23323,e19c785764c,
