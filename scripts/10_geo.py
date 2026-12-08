@@ -7,7 +7,7 @@ Jeder Eintrag bekommt ein **Gebiet** (`area`): die Spalte `district` aus scripts
 die Gemeinde. Ohne die Spalte gilt dieselbe Regel aus dem gedruckten Text:
 
 - 1859: «g» bzw. «k» an der Hausnummer → Grosse Stadt (rechts der Limmat) bzw. Kleine Stadt (links).
-- 1875, 1877–1888: die alte Gemeinde hinter der Hausnummer («Rankstrasse 77 R.» → Riesbach; Z. = Stadt Zürich).
+- 1875, 1877–1889: die alte Gemeinde hinter der Hausnummer («Rankstrasse 77 R.» → Riesbach; Z. = Stadt Zürich).
 - 1900–1913: der Stadtkreis I–V vor der Strasse; 1914–1930: der Kreis 1–8; 1935–1945: der Kreis 1–11 (Eingemeindung 1934).
 
 Verortet wird je (Gebiet, Strasse), nie die Hausnummer: die Nummern von 1859 (g/k) und die der Ausgemeinden
@@ -116,7 +116,7 @@ def area(r: dict) -> str:
     if v == "1859":
         gk = re.sub(r"[^gk]", "", no)
         return {"g": "Grosse Stadt", "k": "Kleine Stadt"}.get(gk, "")
-    if v in ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888"):
+    if v in ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889"):
         i = t.rfind(no) if no else -1
         tail = t[i + len(no):] if i >= 0 else (t[t.find(st) + len(st):] if st and st in t else "")
         m = re.match(r"[\s.]*([A-ZÄÖÜ][a-zäöü]{0,11})\.?", tail)

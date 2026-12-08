@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1889,1,1889-einwohner-224-098,Morf,Casp,Landwirth,Wylstr,6,Wiedikon,,224,1,
+1889,2,1889-berufe-425-018,Lohbauer,Ad,Papierhandel,Bahnhofstr,20,Zürich,1,425,1,
+1889,3,1889-einwohner-154-062,Huber,Anna,Schneiderin,Mittlerhof,27,Enge,,154,1,
+1889,4,1889-einwohner-019-095,Allamand,Jos,Commis,Zähringerstr,23,Zürich,,19,1,
+1889,5,1889-berufe-419-039,Keller,Joh. Georg,,Bederstr,91,Enge,,419,1,
+1889,6,1889-einwohner-061-095,Bühler,Herm,Dienstbote,Hochwachtstr,32,Oberstrass,,61,1,
+1889,7,1889-einwohner-302-089,Simon,Abrah,Kaufm.,Königeng,2,Zürich,,302,0,"gedruckt «Köngeng.», gelesen «Königeng.»"
+1889,8,1889-einwohner-251-071,Probst,Karl,Zimmermann,Delphinstr,11,Riesbach,,251,1,
+1889,9,1889-einwohner-032-002,Baumann,Joh,Landwirth,ob. Hegibach,25,Hirslanden,,32,1,
+1889,10,1889-einwohner-278-068,Scherer,H. A,Wollgarne,Gessnerallee,9,Zürich,1,278,0,«(a. d. Sihl)» als Herkunft statt Teil des Firmennamens; Geschäftslokal Sihlstr. 61 fehlt
+1889,11,1889-einwohner-180-040,Koch,Jos,Maurer,Neufrankeng,22,Aussersihl,,180,1,
+1889,12,1889-einwohner-059-030,Bruppacher,Kasp,Anrüster,Zürichbergstr,17,Fluntern,,59,1,
+1889,13,1889-einwohner-092-004,Fichtel,Sophie,Speisewirthin,Stüssihofst,16,Zürich,,92,1,
+1889,14,1889-einwohner-088-038,Fäh,Luise Elis,Näherin,Römerg,7,Zürich,,88,1,
+1889,15,1889-einwohner-258-066,Rieder,Hugo,Handlgr.,Limmatstr,195,Industriequartier,,258,1,
+1889,16,1889-einwohner-260-078,Ritter,Jak,Maurer,Langstr,8,Aussersihl,,260,1,
+1889,17,1889-einwohner-362-002,Wolff,Wilh,Gärtner,Zürichbergstr,17,Fluntern,,362,1,
+1889,18,1889-berufe-429-015,Langenbach,Lorenz,,Winterthurerstr,15,Oberstrass,,429,1,
+1889,19,1889-einwohner-365-012,Zacchi,Joh,Dek.-Maler,Hohlstr,179,Aussersihl,,365,1,
+1889,20,1889-einwohner-244-072,Paur,Wwe,Part.,Bleicherweg,30,Zürich,,244,0,"«— -Stadler, Wwe.» (Paur-Stadler): Vorname «Wwe» statt leer"

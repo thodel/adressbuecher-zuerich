@@ -63,10 +63,10 @@ OLD = {"Z": "Zürich", "Zürich": "Zürich", "A": "Aussersihl", "Aussersihl": "A
        "W": "Wiedikon", "Wiedikon": "Wiedikon", "Hli": "Hirslanden"}
 # 1877–1880 steht zum Teil das Stockwerk (römisch) zwischen Hausnummer und Gemeinde: «Trittlig. 26 III Z.»
 FLOOR = r"(?:I{1,3}|IV|VI?)"
-# Ab 1887 steht «J.» für das Industriequartier (Teil der Gemeinde Aussersihl), laut Abkürzungsliste der Bände 1887/1888
+# Ab 1887 steht «J.» für das Industriequartier (Teil der Gemeinde Aussersihl), laut Abkürzungsliste der Bände 1887–1889
 OLD_J = {**OLD, "J": "Industriequartier"}
 OLD_J_FROM = "1887"
-OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888")
+OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889")
 KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
@@ -129,6 +129,9 @@ SECTIONS = {
     # 349–352 (Anfang der II. Abth.) fehlen im Digitalisat; Berufe S. 351 = 353 («Architekten», «Aerzte») bis S. 420 = 422
     # («Zuckerfabrikation u. -Handel»). Der Wochenlauf hatte Einwohner bis S. 352 und Berufe ab S. 353.
     "1888": [("einwohner", 15, 349), ("berufe", 351, 420)],
+    # 1889: S. 17 = 13 («Aal») bis S. 371 = 367 («Zysweiler»); S. 372 = 368 Avis; Berufe S. 385 = 371 («Abzahlungsgeschäfte»)
+    # bis S. 455 = 443 («Zündhölzer»). Die Spaltenseiten 399–400 (Berufe «Kaffee» bis «Konditoreien») fehlen im Digitalisat.
+    "1889": [("einwohner", 17, 371), ("berufe", 385, 455)],
     "1900": [("einwohner", 33, 534)],  # ohne Berufsregister
     # S. 30–32: Inserate; S. 570 endet mit dem «Avis» der Redaktion; S. 571–576: Inserate und Titel der II. Abteilung
     # (Berufsregister beginnt mit Spaltenseite 3); S. 689: unten Inserate (Orell Füssli), ab S. 690 Inserate, Häuser
