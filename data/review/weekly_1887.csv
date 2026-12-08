@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1887,1,1887-einwohner-289-074,Schärer,Joha,Part.,Trittlig,20,Zürich,,289,1,
+1887,2,1887-berufe-406-047,Bolleter,Emil,,Hallenstr,24,Riesbach,,406,1,
+1887,3,1887-berufe-464-031,Duschanek,Karl,Rechenmaschinen-Reparaturwerkstätte,Stüssihofst,18,Zürich,,464,1,
+1887,4,1887-einwohner-261-078,Pfenniger,Barb,Part.,Rietlig,7,Enge,,261,1,
+1887,5,1887-berufe-425-037,Weltin,Th,,Napfg,6,Zürich,,425,1,
+1887,6,1887-berufe-414-065,Weber,Elis,,Häringspl,5,Zürich,,414,0,Rubrik fehlt (Seite ohne Rubrikkopf)
+1887,7,1887-einwohner-182-067,Keller,Barb,Part.,Müllerstr,43,Aussersihl,,182,1,
+1887,8,1887-einwohner-338-076,Süss,Ulr,Commis,Schwaneng,6,Zürich,,338,1,
+1887,9,1887-berufe-484-004,Weber,J. H,,Rathausquai,2,Zürich,,484,0,Strasse «Rathausquai» statt gedruckt «Rathhausquai»
+1887,10,1887-einwohner-064-019,Bruggmann,Joh. Konr,Krankenwärter,Plattenstr,48,Fluntern,,64,1,
+1887,11,1887-einwohner-024-070,Angst,Gottl,Gärtner,mittl. Forchstr,23,Hirslanden,,24,1,
+1887,12,1887-einwohner-061-079,Breitschmid,Jos,Fabrikarb.,Schulstr,17,Wiedikon,,61,1,
+1887,13,1887-einwohner-068-001,Bucher,Wilh,Commis,Niederdorfstr,74,Zürich,,68,1,
+1887,14,1887-einwohner-228-014,Meier,Joh,Einnehmer N.-O.-B.,Josefstr,16,Aussersihl,,228,1,
+1887,15,1887-einwohner-274-045,Riniker,Jak,Commis,Froschaug,20,Zürich,,274,1,
+1887,16,1887-einwohner-097-033,Fahrner,Jos. Ant,Maler,Dolderstr,32,Hottingen,,97,1,
+1887,17,1887-einwohner-159-005,Hofmann,Edu,Beamter d. N.-O.-B.,Zürichbergstr,42,Fluntern,,159,1,
+1887,18,1887-einwohner-302-079,Schneebeli,Thom,Metzger,Dammstr,12,Industriequartier,,302,1,
+1887,19,1887-einwohner-260-001,Peter,Heinr,Waibel b. Stadtammannamt,Rüdenpl,1,Zürich,,260,1,
+1887,20,1887-einwohner-248-027,Nachod,Gust,Kaufm.,Sonnenquai,16,Zürich,,248,1,

@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1886,1,1886-einwohner-044-045,Billeter,Wilh,Glaserges.,Langstr,14,Aussersihl,,44,1,
+1886,2,1886-berufe-417-004,Fromm,S,,Schützeng,17,Zürich,,417,1,
+1886,3,1886-einwohner-268-090,Schneebeli,Joh,Maurer,unt. Schmalzgrube,9,Zürich,,268,1,
+1886,4,1886-einwohner-167-089,Kienast,Heinr,Zeitungsbote,Berglistr,3,Riesbach,,167,1,
+1886,5,1886-einwohner-093-058,Fischer,Arn,Kaufm.,Rüdenpl,5,Zürich,,93,1,
+1886,6,1886-einwohner-267-011,Schmid,Jul,Speisewirth z. Schwyzcrhüsli,Wytikoncrstr,8,Hirslanden,,267,0,"Beruf «Schwyzcrhüsli» und Strasse «Wytikoncrstr» statt «Schwyzerhüsli», «Wytikonerstr.»"
+1886,7,1886-berufe-375-057,Fröhlich,Konr,Tretpress-Geschäft,Werdstr,12,Aussersihl,,375,1,
+1886,8,1886-einwohner-234-052,Pfanner,Alb,Wirth z. Grütti,Seestr,36,Enge,,234,0,Beruf «Wirth z. Grütti» statt «Grütli»
+1886,9,1886-einwohner-212-032,Meyerhans,Aug,Advocat,Bahnhofstr,108,Zürich,,212,1,
+1886,10,1886-berufe-434-077,Müller,Henri,,Asylstr,11,Hottingen,,434,1,
+1886,11,1886-berufe-369-052,Suter,,,Lagerg,13,Aussersihl,,369,1,
+1886,12,1886-einwohner-216-091,Müller,Carl,Maurer,Militärstr,94,Aussersihl,,216,1,
+1886,13,1886-einwohner-227-019,Nötzli,Bernh,Handlgr.,Ackerstr,25,Aussersihl,,227,1,
+1886,14,1886-berufe-381-083,Sprenger,Arn,Drechsler,Münsterg,17,Zürich,,381,1,
+1886,15,1886-berufe-403-026,Scholder,H,,Bahnhofstr,48,Zürich,1,403,0,Rubrik «Liegen schaftsvermittlung» mit Leerzeichen
+1886,16,1886-einwohner-156-017,Jäggli,Conr,Gemeindeweibel,ob. Klusstr,13,Hirslanden,,156,1,
+1886,17,1886-berufe-411-061,Hardmeier,Jak,,Neumarkt,3,Zürich,,411,1,
+1886,18,1886-einwohner-256-001,Sax,Gust,Taglöhner,Fierzg,29,Aussersihl,,256,1,
+1886,19,1886-einwohner-203-068,Meier,Hans Ulr,Schreiner,Steinbockg,7,Zürich,,203,1,
+1886,20,1886-einwohner-035-081,Baumgartner,Remig,Heizer,Flühg,7,Riesbach,,35,1,

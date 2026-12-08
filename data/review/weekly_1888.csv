@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1888,1,1888-berufe-351-041,Wolff,Otto,,Freienstr,294,Fluntern,,351,1,
+1888,2,1888-einwohner-018-061,Altorfer,Rud,Landwirth,Hinterbergstr,84,Fluntern,,18,1,
+1888,3,1888-einwohner-124-096,Hämig,Ado,Handlgr.,Militärstr,94,Aussersihl,,124,1,
+1888,4,1888-einwohner-260-088,Schelhaas,D,Bijoutier,Geigerg,1,Zürich,1,260,1,
+1888,5,1888-einwohner-184-073,Leemann,Joh,"Sohn, Landwirth",Utostr,3,Enge,,184,1,
+1888,6,1888-einwohner-120-100,Gysi,Joh,Bahnarb.,Schöneggstr,10,Aussersihl,,120,1,
+1888,7,1888-berufe-383-099,Wagner,Aug,,Bahnhofstr,92,Zürich,,383,1,
+1888,8,1888-einwohner-293-030,Steck,Jak,Küfer,Winklg,7,Aussersihl,,293,0,Strasse «Winklg» statt «Winkelg.»
+1888,9,1888-einwohner-185-071,Leippert,Engelb,Schuster,Zürichbergstr,11,Fluntern,,185,1,
+1888,10,1888-einwohner-337-078,Wioland,Phil,Spenglerinstr.,Augustinerg,6,Zürich,,337,0,Beruf «Spenglerinstr.» statt «Spenglermstr.»
+1888,11,1888-einwohner-040-073,Birkle,Ant,Fabrikaufseher,Langstr,242,Aussersihl,,40,1,
+1888,12,1888-einwohner-050-089,Böttcher,Gust. Heinr,Eisenhldr.,Schwaneng,5,Zürich,,50,0,Beruf «Eisenhldr.» statt «Eisenhdlr.»
+1888,13,1888-einwohner-299-063,Streuli,Ado,Feilenhauerei,Pflanzschulstr,33,Aussersihl,,299,1,"Wohnadresse (Pflanzschulstr. 33 A.) in den Feldern, Geschäft Preyerg. 24 Z. nur im Text"
+1888,14,1888-berufe-402-033,Simmendinger,Otto,,Riedtlistr,3,Enge,,402,1,
+1888,15,1888-einwohner-262-076,Schenker,Pet,Gemeinde-Ingenieur,Florastr,28,Riesbach,,262,1,
+1888,16,1888-einwohner-170-040,Koch,Friedr,Fabrikant,Bahnhofstr,83,Zürich,,170,1,
+1888,17,1888-berufe-397-048,Isler,Gottfr,,Sonnenquai,24,Zürich,,397,1,
+1888,18,1888-einwohner-201-041,Meier,Heinr,Schuhwichser,Sihlhallestr,13,Aussersihl,,201,1,
+1888,19,1888-einwohner-080-041,Elsasser,,(Orell Füssli & Co.),Münstererg,32,Zürich,1,80,0,Strasse «Münstererg» statt «Münsterg.»
+1888,20,1888-einwohner-242-081,Richi,Ado,Handlgr.,Nieteng,5,Aussersihl,,242,1,

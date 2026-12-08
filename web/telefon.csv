@@ -584,6 +584,14 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1885-berufe-415-016,wahrscheinlich,1909,"Bodmer, Carl",Uetlibergstrasse 140,1350,,ptt:P-260-1_Zuerich_1909:1450,eedf9955d2b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0120.jp2/full/max/0/default.jpg
 1885-berufe-415-049,sicher,1880,Orell Füssli & Co.,Bärengasse 6,,,ptt:P-260-1_Zuerich_1880:48,ec5432592a2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0004.jp2/full/max/0/default.jpg
 1885-berufe-415-057,wahrscheinlich,1910,"Schoch, Julius & Cie.",Schwarzhorn und Hard,881,,ptt:P-260-1_Zuerich_1910:8277,e39101ca7e2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1910_0292.jp2/full/max/0/default.jpg
+1886-berufe-394-071,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
+1886-berufe-405-059,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
+1887-berufe-439-071,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
+1887-berufe-451-064,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
+1887-berufe-460-063,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
+1888-berufe-376-012,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
+1888-berufe-384-031,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
+1888-berufe-391-002,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
 1901-berufe-577-008,sicher,1909,"Armaturenfabrik Zürich, Happ & Co.",Ankerstrasse 110,214,,ptt:P-260-1_Zuerich_1909:802,ec89cfdb9ec,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0103.jp2/full/max/0/default.jpg
 1901-berufe-577-012,wahrscheinlich,1909,"Wegmann, Arnold",Hauptbahnhof,5588,,ptt:P-260-1_Zuerich_1909:9668,e2e5c3852ad,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0324.jp2/full/max/0/default.jpg
 1901-berufe-577-016,sicher,1909,"Bachofen, Alb.",Löwenstrasse 37,3720,,ptt:P-260-1_Zuerich_1909:902,e556adb8546,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0106.jp2/full/max/0/default.jpg
@@ -70227,6 +70235,12 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1885-einwohner-315-012,möglich,1909,"Zangger, Emil",Pestalozzistrasse 24,5566,,ptt:P-260-1_Zuerich_1909:10099,eab1a7b4284,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0335.jp2/full/max/0/default.jpg
 1885-einwohner-315-045,möglich,1909,"Zehnder-Simmen, Carl",Leonhardstrasse 8,4904,,ptt:P-260-1_Zuerich_1909:10110,e86da2fbe25,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0335.jp2/full/max/0/default.jpg
 1885-einwohner-316-050,möglich,1880,Zimmerleuten,Rathhausquai 10,,,ptt:P-260-1_Zuerich_1880:94,e54579eb6da,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zürich_1880_0005.jp2/full/max/0/default.jpg
+1886-einwohner-048-005,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
+1886-einwohner-103-024,name,1886,"Fuog, Théophile",Linthescherstr. 23,,,ptt:P-260-1_Bern_Burgdorf_1886:607,e9e259fe2f1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0047.jp2/full/max/0/default.jpg
+1887-einwohner-050-033,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
+1887-einwohner-112-082,name,1887,"Fuog, Théophile",Linthescherstr. 23,,,ptt:P-260_Bern_ValdeTravers_1887:1209,e9e259fe2f1,https://iiif.ptt-archiv.ch/iiif/3/P-260_Bern_ValdeTravers_1887_0079.jp2/full/max/0/default.jpg
+1888-einwohner-043-021,name,1886,"Blum, E.",Lintheschergasse,,,ptt:P-260-1_Bern_Burgdorf_1886:873,e037afda960,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Bern_Burgdorf_1886_0067.jp2/full/max/0/default.jpg
+1888-einwohner-099-053,name,1887,"Fuog, Théophile",Linthescherstr. 23,,,ptt:P-260_Bern_ValdeTravers_1887:1209,e9e259fe2f1,https://iiif.ptt-archiv.ch/iiif/3/P-260_Bern_ValdeTravers_1887_0079.jp2/full/max/0/default.jpg
 1900-einwohner-033-004,wahrscheinlich,1909,Abdecker,Gerbergasse 1,600,,ptt:P-260-1_Zuerich_1909:620,edd54e0e899,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0099.jp2/full/max/0/default.jpg
 1900-einwohner-034-002,sicher,1909,"Aeberli, Friedr.",Bienenstrasse 31,6900,,ptt:P-260-1_Zuerich_1909:2724,e2d79e68cbd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0152.jp2/full/max/0/default.jpg
 1900-einwohner-034-033,sicher,1909,"Aeberli, J.",Rindermarkt 11,2285,,ptt:P-260-1_Zuerich_1909:636,eaabe143f49,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Zuerich_1909_0099.jp2/full/max/0/default.jpg
