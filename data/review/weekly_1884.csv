@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1884,1,1884-einwohner-103-024,Graf,Jac,Knecht,Seefeld,87,Riesbach,,103,1,
+1884,2,1884-einwohner-305-042,Widmer,Alois,Portier,Thalg,1,Zürich,,305,1,
+1884,3,1884-einwohner-224-004,Renich,Ludw,,,,,,224,0,Teilhaberzeile unter der Firma «Renich-Helbling & Cayenz» als eigener Eintrag ohne Adresse
+1884,4,1884-einwohner-028-075,Baumann,Elis,Möbelfabrikant,Napfg,4,Zürich,,28,0,"Bild «Möbelarbeiterin», gelesen «Möbelfabrikant»"
+1884,5,1884-einwohner-175-085,Liebreich,Joh. Friedr,Verwalter z. Schweizerhof,Militärstr,,Aussersihl,,175,1,
+1884,6,1884-einwohner-204-008,Müller,Alb,Leinwandhdlr.,Kartoffelmarkt,5,Zürich,,204,1,
+1884,7,1884-einwohner-257-032,Schweizer,Felix,Kaufm.,Mercurstr,21,Hottingen,,257,0,"Bild «-Styhl», gelesen «Stuhl»"
+1884,8,1884-einwohner-178-055,Lötzscher,Carol,Schneiderin,Fortunag,36,Zürich,,178,0,"Bild «Lötscher», gelesen «Lötzscher»"
+1884,9,1884-berufe-361-023,Dreyfus & Cie.,Emil,,Waisenhausg,,Zürich,,361,1,
+1884,10,1884-einwohner-281-021,Theiler,Carl,Mehlhdlr.,Niederdorfstr,3,Zürich,,281,1,
+1884,11,1884-einwohner-136-021,Huber,Carl Heinr,Erdarb.,Utostr,35,Enge,,136,1,
+1884,12,1884-berufe-390-035,Letsch,Alb,,Plattenstr,2,Hottingen,,390,1,
+1884,13,1884-einwohner-222-044,Rehm,Fridol,Maurer,Militärstr,102,Aussersihl,,222,1,
+1884,14,1884-einwohner-196-042,Mohl,Friedr,Schustermstr.,Krugg,10,Zürich,,196,1,
+1884,15,1884-einwohner-221-031,Rasi,Reg,Seidenwinderin,Zurlindenstr,426,Wiedikon,,221,1,
+1884,16,1884-einwohner-179-077,Lütolf,Jos,Schlosser u. Kochherdfabrikant,Merkurstr,13,Hottingen,,179,1,
+1884,17,1884-einwohner-173-012,Leemann,Wilh,Taglöhner,Mittelberg,56,Fluntern,,173,1,
+1884,18,1884-einwohner-222-078,Reif,Jul,Schusterges.,Frankeng,3,Zürich,,222,1,
+1884,19,1884-einwohner-164-057,Kuhn,Anna,Spetterin,Niederdorfstr,60,Zürich,,164,1,
+1884,20,1884-berufe-365-083,Weiss & Schwarber,,Mehlhandlungen.,Kirchg,16,Zürich,,365,1,

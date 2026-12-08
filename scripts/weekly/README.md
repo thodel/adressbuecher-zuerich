@@ -46,6 +46,8 @@ ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
   erste Stichprobe damit 14/20, frische Stichprobe 18/20 (`weekly_1881b.csv`), zusammen 32/40.
 - **1882** und **1883** übernommen am 7.12.2026 (Stichprobe je 16/20, genau an der Schwelle). Seitenbereiche am Bild geprüft; 1883 hatte der
   Wochenlauf die Einwohner bis S. 322 statt 314. Einige Berufsseiten ohne Rubrikkopf haben keine Rubrik.
+- **1884** übernommen am 8.12.2026 (Stichprobe 16/20 vom 7.12., genau an der Schwelle; ohne Abgleich). Am Bild: Einwohner S. 15–320 (Spaltenseite 13–318),
+  Berufe S. 325–403 (323–401). Der Wochenlauf hatte die Einwohner nur bis S. 319; S. 320 («Zürcher Ing.- u. Arch.-Verein» bis «Zwipf») ist nicht gelesen.
 - Danach warten noch die Bände von Strom A ab 1921; dafür den cron auf den Wochenlauf ohne `--years` zurückstellen.
 
 ## Ablauf
