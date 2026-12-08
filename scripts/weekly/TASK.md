@@ -30,9 +30,23 @@ den Wochenlauf fort, den `README.md` beschreibt. Zeiten in MEZ. Nie einen Schlü
       - bis 1892: alte Gemeinde hinter der Hausnummer, wie 1875/1885;
       - 1893–1913: Kreis I–V als römische Zahl vor der Strasse, wie 1900;
       - ab 1913/1914: Kreis 1–8, ab 1934 mehr Kreise.
-      Ab 1925 steht der Allianzname in Klammern (`ALLIANCE_PAREN_FROM`). `python3 scripts/convert.py`,
-      `python3 -m unittest discover -s tests`.
-   5. **Stichprobe:** 20 zufällige Einträge (Seed = Jahr) gegen das Seitenbild prüfen. Voll korrekt
+      Ab 1925 steht der Allianzname in Klammern (`ALLIANCE_PAREN_FROM`).
+      **Abgleich mit den Nachbarbänden** (seit 8.12.2026 für jeden Band, `scripts/nachbarbaende.py`):
+      - den Band in `NACHBARN` eintragen, mit bis zu zwei übernommenen Bänden davor und danach
+        (z. B. `"1891": ("1889", "1890")`), und in `REGELN` mit `ALLE`; neue Einträge ans Ende der
+        beiden Wörterbücher (die Reihenfolge zählt: ein Band sieht seine Nachbarn so, wie sie bis
+        dahin berichtigt sind);
+      - beim Vorgängerband (und dem davor) den neuen Band als Nachbarn ergänzen, solange er noch keine
+        zwei Bände danach hat. Das ändert dessen Daten leicht; im selben Commit mitnehmen und in
+        `ingested.csv` vermerken;
+      - erst dann `python3 scripts/convert.py` (dauert rund 7 Minuten) und
+        `python3 -m unittest discover -s tests`. Die Ausgabe nennt je Band die Zahl der Korrekturen
+        («nb_rubrik», «nb_gebiet», «nb_strasse», «nb_rubrikname»; Vermerk in `qa_flags`). Prüfen, dass
+        alle übrigen `04_*.csv` unverändert bleiben (`git status`).
+      - Fällt eine Regel bei einem Band auffällig aus (viel mehr Korrekturen als bei den Nachbarn), fünf
+        davon am Seitenbild ansehen, bevor die Stichprobe gezogen wird; bei Fehlern die Regel für diesen
+        Band in `REGELN` weglassen und im Bericht melden.
+   5. **Stichprobe:** erst nach dem Abgleich. 20 zufällige Einträge (Seed = Jahr) gegen das Seitenbild prüfen. Voll korrekt
       heisst: alle Felder. In `data/review/weekly_<Jahr>.csv` festhalten. Unter 80 %: nicht übernehmen.
    6. **Tabellen und Seite:**
       - `data/csv/01_iiif_volumes.csv` und `01_iiif_pages.csv` um den Band ergänzen (aus `queue.csv`
