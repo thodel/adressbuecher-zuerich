@@ -53,6 +53,8 @@ ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
   im Digitalisat. Ab 1887 «J.» = Industriequartier hinter der Hausnummer (`OLD_J` in `convert.py`).
 - **1889** übernommen am 8.12.2026 (Stichprobe 17/20; ohne Abgleich). Seitenbereiche des Wochenlaufs stimmen; die Spaltenseiten
   399–400 fehlen im Digitalisat, S. 243, 369, 403, 409 endeten nicht sauber.
+- **1890** übernommen am 8.12.2026 (Stichprobe 19/20; ohne Abgleich). Seitenbereiche des Wochenlaufs stimmen (Einwohner 42–412,
+  Berufe 426–499), keine Lücke im Digitalisat, alle Seiten sauber beendet. Neu «Wd.» = Wiedikon, «Wp.» = Wipkingen (`OLD_W` in `convert.py`).
 - Danach warten noch die Bände von Strom A ab 1921; dafür den cron auf den Wochenlauf ohne `--years` zurückstellen.
 
 ## Ablauf

@@ -102,7 +102,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1887-berufe-406-037,1887,406,berufe,37,37,person,,0,Attinger,,,,Hans Georg,,,,,,,1,,Universitätsstrasse,117,,Agentur- & Commissionsgeschäfte,"qwen3.8-27b, Bild 2x",high,,"Attinger, Hans Georg, Universitätsstrasse 117 O.",Zürich,,Oberstrass
 1887-berufe-406-038,1887,406,berufe,38,38,person,,0,Bareiss,,,,Arthur,,,,,,,1,,Linthescherstr,6,1,Agentur- & Commissionsgeschäfte,"qwen3.8-27b, Bild 2x",high,,"☎ Bareiss, Arthur, Linthescherstr. 6 Z.",Zürich,,Zürich
 1887-berufe-406-039,1887,406,berufe,39,39,person,,0,Baumer,,,,C,,,,,,,1,,Stockerstr,39,,Agentur- & Commissionsgeschäfte,"qwen3.8-27b, Bild 2x",high,,"Baumer, C., Stockerstr. 39 Z.",Zürich,,Zürich
-1887-berufe-406-040,1887,406,berufe,40,40,person,,0,Beerli,,,,Werner,,,,,,,1,,Dammstr,126 J,,Agentur- & Commissionsgeschäfte,"qwen3.8-27b, Bild 2x",high,,"Beerli, Werner, Dammstr. 126 J.",Zürich,,
+1887-berufe-406-040,1887,406,berufe,40,40,person,,0,Beerli,,,,Werner,,,,,,,1,,Dammstr,126,,Agentur- & Commissionsgeschäfte,"qwen3.8-27b, Bild 2x",high,,"Beerli, Werner, Dammstr. 126 J.",Zürich,,Industriequartier
 1887-berufe-406-041,1887,406,berufe,41,41,person,,0,Benz,,,,Heinr,,,,,,,1,,Häringsg,16,,Agentur- & Commissionsgeschäfte,"qwen3.8-27b, Bild 2x",high,,"Benz, Heinr., Häringsg. 16 Z.",Zürich,,Zürich
 1887-berufe-406-042,1887,406,berufe,42,42,person,,0,Bindschedler,,,,F. R,,,,,,,1,,Zeltweg,36,,Agentur- & Commissionsgeschäfte,"qwen3.8-27b, Bild 2x",high,,"Bindschedler, F. R., Zeltweg 36 Ho.",Zürich,,Hottingen
 1887-berufe-406-043,1887,406,berufe,43,43,person,,0,Biron,,,,H,,,,,,,1,,Glasmalerg,5,,Agentur- & Commissionsgeschäfte,"qwen3.8-27b, Bild 2x",high,,"Biron, H., Glasmalerg. 5 A.",Zürich,,Aussersihl
@@ -3981,13 +3981,13 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1887-berufe-451-036,1887,451,berufe,36,36,person,,0,Scheller,,Bodmer,,,,,,,,,1,,Bahnhofstr,54,,Manufakturwaren.,"qwen3.8-27b, Bild 2x",medium,,"Scheller-Bodmer, Bahnhofstr. 54 Z.",Zürich,surname_split,Zürich
 1887-berufe-451-037,1887,451,berufe,37,37,firma,,0,Scherrer & Söhne,,,,J. B,,,,,,,1,,Niederdorfstr,31,,Manufakturwaren.,"qwen3.8-27b, Bild 2x",high,,"Scherrer & Söhne, J. B., Niederdorfstr. 31 Z.",Zürich,,Zürich
 1887-berufe-451-038,1887,451,berufe,38,38,person,,0,Schmutz,,,,Karl,,,,,,,1,,a. Beckenhofstr,1,,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",high,,"Schmutz, Karl, a. Beckenhofstr. 1 U.",Zürich,,Unterstrass
-1887-berufe-451-039,1887,451,berufe,39,39,person,,0,Schwab,,Ris,,B,,,,,,,1,,Konradstr,1 J,,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",medium,,"Schwab-Ris, B., Konradstr. 1 J.",Zürich,surname_split,
+1887-berufe-451-039,1887,451,berufe,39,39,person,,0,Schwab,,Ris,,B,,,,,,,1,,Konradstr,1,,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",medium,,"Schwab-Ris, B., Konradstr. 1 J.",Zürich,surname_split,Industriequartier
 1887-berufe-451-040,1887,451,berufe,40,40,person,,0,Spörri,,,,J,,,,,,,1,,Poststr,9 (Centralhof) Z,1,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",high,,"☎Spörri, J., Poststr. 9 (Centralhof) Z.",Zürich,,
 1887-berufe-451-041,1887,451,berufe,41,41,person,,0,Städeli Sohn,,,,C,,,,,,,1,,Sihlstr,20,,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",high,,"Städeli Sohn, C., Sihlstr. 20 Z. (en gros.)",Zürich,,Zürich
 1887-berufe-451-042,1887,451,berufe,42,42,person,,0,Steffen,,,,J,,,,,,,1,,Zähringerstr,37,,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",high,,"Steffen, J., Zähringerstr. 37 Z.",Zürich,,Zürich
 1887-berufe-451-043,1887,451,berufe,43,43,firma,,0,Steiner & Briner,,,,,,,,,,,1,,Thalg,32,,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",high,,"Steiner & Briner, Thalg. 32 Z.",Zürich,,Zürich
 1887-berufe-451-044,1887,451,berufe,44,44,firma,,0,Thomann & Schuppisser,,,,,,,,,,,1,,Rennweg,59,1,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",high,,"☎Thomann & Schuppisser, Rennweg 59 Z.",Zürich,,Zürich
-1887-berufe-451-045,1887,451,berufe,45,45,person,,0,Wanger,,,,Kasp,,,,,,,1,,Dammstr,22 J,,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",high,,"Wanger, Kasp., Dammstr. 22 J.",Zürich,,
+1887-berufe-451-045,1887,451,berufe,45,45,person,,0,Wanger,,,,Kasp,,,,,,,1,,Dammstr,22,,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",high,,"Wanger, Kasp., Dammstr. 22 J.",Zürich,,Industriequartier
 1887-berufe-451-046,1887,451,berufe,46,46,person,,0,Wartmann,,Isler,,,,,,,,,1,,Augustinerg,19,,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",medium,,"Wartmann-Isler, Augustinerg. 19 Z.",Zürich,surname_split,Zürich
 1887-berufe-451-047,1887,451,berufe,47,47,firma,,0,"Wyler, M. & J.",,,,,,,,,,,1,,Rindermarkt,17,,Siehe Inserat Nr. 20.,"qwen3.8-27b, Bild 2x",high,,"Wyler, M. & J., Rindermarkt 17 Z.",Zürich,,Zürich
 1887-berufe-451-048,1887,451,berufe,48,48,firma,,0,Finsler im Meiershof,,,,J,,,,,,,1,,Münsterg,18,1,Margarin-Butter.,"qwen3.8-27b, Bild 2x",high,,"☎Finsler im Meiershof, J., Münster g. 18 Z. (Fabrik in Oerlikon.)",Zürich,,Zürich
@@ -6297,7 +6297,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1887-berufe-476-059,1887,476,berufe,59,59,person,,0,Michnewitsch,,,,Schwestern,,,,,,,1,,Marktg,15,,Seidenbänder.,"qwen3.8-27b, Bild 2x",high,,"Michnewitsch, Schwestern, Marktg. 15 Z.",Zürich,,Zürich
 1887-berufe-476-060,1887,476,berufe,60,60,person,,0,Pfrunder,,,,A,,,,,,,1,,Kappelerg,18,,Seidenbänder.,"qwen3.8-27b, Bild 2x",high,,"Pfrunder, A., Kappeler g. 18 Z.",Zürich,,Zürich
 1887-berufe-476-061,1887,476,berufe,61,61,person,,0,Wyl er,,,,Leopold Mayer,,,,,,,1,,Oetenbachg,17,,Seidenbänder.,"qwen3.8-27b, Bild 2x",high,,"Wyl er, Leopold Mayer, Oetenbachg. 17 Z. (en gros.)",Zürich,,Zürich
-1887-berufe-476-062,1887,476,berufe,62,62,firma,,0,Seiden-Strickwaaren-Fabrik Zürich,,,,,,,,,,,1,,Conradstr,32 J,1,Seidenstrickwaarenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"☎Seiden-Strickwaaren-Fabrik Zürich, Conradstr. 32 J.",Zürich,,
+1887-berufe-476-062,1887,476,berufe,62,62,firma,,0,Seiden-Strickwaaren-Fabrik Zürich,,,,,,,,,,,1,,Conradstr,32,1,Seidenstrickwaarenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"☎Seiden-Strickwaaren-Fabrik Zürich, Conradstr. 32 J.",Zürich,,Industriequartier
 1887-berufe-476-063,1887,476,berufe,63,63,firma,,0,Finsler im Meiershof,,,,J,,,,,,,1,,Münsterg,18,1,Seifen- und Kerzenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"☎Finsler im Meiershof, J., Münsterg. 18 Z. (Fabrik in Oerlikon.)",Zürich,,Zürich
 1887-berufe-476-064,1887,476,berufe,64,64,person,,0,Gross,,,,Ida,,,,,,,1,,Rennweg,30,,Seifen- und Kerzenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"Gross, Ida, Rennweg 30 Z. (Fleckseife.)",Zürich,,Zürich
 1887-berufe-476-065,1887,476,berufe,65,65,person,,0,Höflinger,,Fretz,,Bab,,,,,,,1,,Schipfe,43,,Seifen- und Kerzenfabrikation.,"qwen3.8-27b, Bild 2x",high,,"Höflinger-Fretz, Bab., Schipfe 43 Z.",Zürich,,Zürich

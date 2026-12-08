@@ -22,6 +22,7 @@ Telefonbüchern und den anderen Adressbüchern verknüpft werden.
 | 1887, Orell Füssli | 665 | 31 350 | 8 026 | Einwohner 19–390, Berufe 405–496 |
 | 1888, Orell Füssli | 564 | 32 024 | 6 416 | Einwohner 15–349, Berufe 351–420 (Spaltenseiten 349–352 fehlen im Digitalisat) |
 | 1889, Orell Füssli | 622 | 33 892 | 6 398 | Einwohner 17–371, Berufe 385–455 (Spaltenseiten 399–400 fehlen im Digitalisat) |
+| 1890, Orell Füssli | 658 | 35 552 | 6 618 | Einwohner 42–412, Berufe 426–499 |
 | 1900 | 768 | 60 729 | – | Einwohner 33–534 (kein Berufsregister im Band) |
 | 1901 | 1 084 | 64 102 | 12 347 | Einwohner 33–570, Berufe 577–689 |
 | 1902 | 1 062 | 56 954 | 12 632 | Einwohner 33–528, Berufe 537–653 |
@@ -146,6 +147,7 @@ prüft Strasse, Hausnummer und Familienname.
 - **1887:** wie 1886. Einwohner S. 19–390 (Spaltenseite 13 «Aachmann» bis 384 «Zysweiler»), danach Strassenverzeichnis; Berufsregister S. 405–496 (Spaltenseite 389 «Abzahlungsgeschäfte» bis 480). Ab 1887 steht hinter der Hausnummer auch **«J.» für das Industriequartier** (Teil der Gemeinde Aussersihl, laut Abkürzungsliste); `district` ist dann «Industriequartier» (1887: 1 661 Einträge, 1888: 1 889). Fünf Seiten endeten nicht sauber. Stichprobe (Seed 1887, `data/review/weekly_1887.csv`): 18 von 20 (Rubrik fehlt auf einer Seite ohne Rubrikkopf, «Rathausquai» für «Rathhausquai»).
 - **1888:** wie 1887. Einwohner S. 15–349 (Spaltenseite 13 «Aal» bis 347 «Zysweiler», darunter Avis), S. 350 «Zur gefl. Beachtung»; Berufsregister S. 351–420 (Spaltenseite 353 «Architekten» bis 422 «Zuckerfabrikation u. -Handel»). **Es fehlen** die Spaltenseiten 349–352 (Anfang der II. Abtheilung) im Digitalisat. Der Wochenlauf hatte die Einwohner bis S. 352; S. 351/352 gehören zum Berufsregister. Zwei Seiten endeten nicht sauber (S. 159, 286). Stichprobe (Seed 1888, `data/review/weekly_1888.csv`): 16 von 20, genau an der Schwelle («Winklg», «Spenglerinstr.», «Eisenhldr.», «Münstererg»).
 - **1889:** wie 1888. Einwohner S. 17–371 (Spaltenseite 13 «Aal» bis 367 «Zysweiler»), S. 372 Avis; Berufsregister S. 385–455 (Spaltenseite 371 «Abzahlungsgeschäfte» bis 443 «Zündhölzer»). **Es fehlen** die Spaltenseiten 399–400 (Berufe von «Juteleinen» bis «Konditoreien») im Digitalisat. Vier Seiten endeten nicht sauber und fehlen (S. 243, 369, 403, 409). Stichprobe (Seed 1889, `data/review/weekly_1889.csv`): 17 von 20 in allen Feldern richtig («Königeng.» für gedrucktes «Köngeng.», «(a. d. Sihl)» als Herkunft, «Wwe» als Vorname).
+- **1890:** wie 1889. Einwohner S. 42–412 (Spaltenseite 13 «Aal» bis 383 «Zysweiler»), S. 413 Avis; Berufsregister S. 426–499 (Spaltenseite 387 «Abzahlungsgeschäfte» bis 460 «Zuckerfabrikation u. -Handel»), ab S. 500 Verzeichnis der Telephon-Abonnenten. Keine Lücke im Digitalisat, alle Seiten sauber beendet. Neu unter den Ausgemeinden ist **Wipkingen** («Wp.»), Wiedikon heisst jetzt «Wd.» (Abkürzungsliste S. 38); ohne diese Regel hätten 2 165 Einträge kein Gebiet. Stichprobe (Seed 1890, `data/review/weekly_1890.csv`): 19 von 20 in allen Feldern richtig («Horneegg» für «Hornegg»).
 - **1881:** Orell Füssli, Antiqua, gelesen auf tei im Wochenlauf 1877–1899 (Seiten über IIIF der ZB). Einwohner S. 15–281 (Spaltenseite 1–267), S. 282–284 ungelesen; Berufsregister S. 285–354 (Spaltenseite 271–340), S. 312 ohne Lesung, S. 355 Waaren-Verzeichnis. Die erste Stichprobe (`data/review/weekly_1881.csv`) ergab 13 von 20; u. a. «Hi.» nach dem Stockwerk als «III» gelesen, sodass die Gemeinde fehlt. Darum Abgleich mit 1879, 1880 und 1882 (`scripts/nachbarbaende.py`, Vermerk in `qa_flags`): Rubriken aus dem Kolumnentitel (215 Einträge), unbekannte Strassen durch die einzige ähnliche, Schreibvarianten ausgenommen (102), verlesene Rubriknamen («Speereihandlungen» → «Spezereihandlungen», 119), fehlendes Gebiet aus der Strasse, wenn sie in den Nachbarbänden zu mindestens 90 % in einem Gebiet liegt (209). Die erste Stichprobe steigt damit auf 14 von 20; frische Stichprobe (Seed 18812, `data/review/weekly_1881b.csv`) 18 von 20 («Spezialeihdlg.» für «Spezereihdlg.»; «Bossard, Wilhms» für «Bosshard-Burkhard, Wilhme.»); zusammen 32 von 40, genau 80 %.
 - **1905, 1906 und 1908:** gelesen mit `gemini-3.8-flash` (Google, 3.12.2026), weil die Lesung mit qwen dreimal unter 80 % blieb (zuletzt 15, 14 und
   15 von 20 richtig, `data/review/regeln_2026-11-27/`). Alle 1 845 Seiten endeten sauber; Kosten 23.72 $ im Stapelbetrieb, dazu 0.70 $ für die Probe.
@@ -200,11 +202,12 @@ Wintsch»; «— & Schermuly» war der Vorname); der Zeilentrennstrich im Beruf 
 
 ## Gemeinden
 
-- **1859, 1867, 1875, 1877–1889** nennen die Stadt und die Ausgemeinden (1875: Aussersihl, Enge, Fluntern,
+- **1859, 1867, 1875, 1877–1890** nennen die Stadt und die Ausgemeinden (1875: Aussersihl, Enge, Fluntern,
   Hirslanden, Hottingen, Oberstrass, Riesbach, Unterstrass, Wiedikon). Sie sind seit der
   Eingemeindung 1893 Teil der Stadt; `municipality` ist darum überall «Zürich». Die alte Gemeinde
   steht im Text des Eintrags («… Rankstrasse 77 R.»), die Hausnummern sind die der alten Gemeinde.
-  1877–1889 steht oft das Stockwerk (römisch) dazwischen («Trittlig. 26 III Z.»); es gehört weder in `building_no` noch in `district`.
+  Ab 1887 steht «J.» für das Industriequartier, ab 1890 «Wd.» für Wiedikon und «Wp.» für Wipkingen (neu unter den Ausgemeinden).
+  1877–1890 steht oft das Stockwerk (römisch) dazwischen («Trittlig. 26 III Z.»); es gehört weder in `building_no` noch in `district`.
 - **1900–1913 und 1914–1945** nennen den Stadtkreis vor der Strasse (1900–1913: I–V, 1914–1930: 1–8, 1935–1945: 1–11); `street_raw` steht ohne ihn,
   `district` mit ihm. 1914 setzte das Modell oft den Kreis als Hausnummer («4 Zeughausstr. 29» → 4); `convert.py`
   nimmt dann die Nummer aus der gedruckten Zeile (12 015 Einträge).
