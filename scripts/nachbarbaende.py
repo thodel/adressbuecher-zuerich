@@ -17,6 +17,10 @@ Seit 7.12.2026 auch für 1878, 1879 und 1881, mit den Regeln je Band in REGELN (
 Strasse und das Schonen von Schreibvarianten). Eine Durchsicht von 20 Korrekturen in 1878/1879 am Bild ergab drei Verschärfungen:
 keine Einträge in eine leere Rubrik, «u.»/«&» und Plural-e in Rubriknamen sind Schreibvarianten, Gräben der Altstadt bleiben.
 
+Seit 8.12.2026 auch für 1884 und 1886–1890 (je bis zu zwei Bände davor und danach). Durchsicht von 20 Korrekturen am Bild:
+19 richtig; falsch «Feldgütli» → «Feldgütlig». Eine Regel gegen ein angehängtes «g» wurde verworfen: qwen lässt das «g» von
+«Seilerg.» oft weg, die Regel hätte solche richtigen Korrekturen rückgängig gemacht.
+
 Jede Änderung steht in `qa_flags` («nb_strasse», «nb_rubrik»), der gelesene Text in `text` bleibt.
 """
 from __future__ import annotations
@@ -28,11 +32,16 @@ from collections import Counter, defaultdict
 # Reihenfolge zählt: ein Band sieht seine Nachbarn so, wie sie bis dahin berichtigt sind. 1880 und 1881 kommen zuerst, damit
 # sie bleiben, wie sie geprüft und übernommen sind; 1878 und 1879 (nachträglich, 7.12.2026) sehen 1880/1881 berichtigt.
 NACHBARN = {"1880": ("1878", "1879"), "1881": ("1879", "1880", "1882"),
-            "1878": ("1877", "1879", "1880"), "1879": ("1878", "1880", "1881")}
+            "1878": ("1877", "1879", "1880"), "1879": ("1878", "1880", "1881"),
+            # 1884–1890 nachträglich (8.12.2026): je bis zu zwei Bände davor und danach
+            "1884": ("1882", "1883", "1885", "1886"), "1886": ("1884", "1885", "1887", "1888"),
+            "1887": ("1885", "1886", "1888", "1889"), "1888": ("1886", "1887", "1889", "1890"),
+            "1889": ("1887", "1888", "1890"), "1890": ("1888", "1889")}
 # Regeln je Band. 1880 ist mit «rubrik» und «strasse» geprüft und übernommen (7.12.2026); 1881 braucht dazu die verlesene
 # Rubrik («Speereihandlungen») und das fehlende Gebiet («34 I Hi.» als «34 I III»).
 ALLE = {"rubrik", "strasse", "rubrikname", "gebiet", "varianten"}
-REGELN = {"1880": {"rubrik", "strasse"}, "1881": ALLE, "1878": ALLE, "1879": ALLE}
+REGELN = {"1880": {"rubrik", "strasse"}, "1881": ALLE, "1878": ALLE, "1879": ALLE,
+          "1884": ALLE, "1886": ALLE, "1887": ALLE, "1888": ALLE, "1889": ALLE, "1890": ALLE}
 # Gräben der Altstadt, gedruckt «-gr.»: nie zu einer «-g.» (Gasse) machen, auch wenn die Nachbarbände die Form nicht haben
 GRABEN = {"hirschengr", "seilergr", "schanzengr", "froschengr", "schutzengr", "wolfbachgr"}
 GEBIET_SHARE = 0.9       # Gebiet aus der Strasse: so viele Einträge der Strasse in den Nachbarbänden im selben Gebiet
