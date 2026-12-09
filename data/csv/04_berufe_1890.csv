@@ -2958,7 +2958,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-berufe-460-039,1890,460,berufe,39,39,firma,,0,Levi,,,,Gebrüder,,,,,,,1,,Lagerg,5,1,Fabrikation u. Handel.,"qwen3.8-27b, Bild 2x",high,,"§Levi, Gebrüder, Lagerg. 5 A.",Zürich,,Aussersihl
 1890-berufe-460-040,1890,460,berufe,40,40,person,,0,Reif,,,,H,,,,,,,1,,Claridenstr,35,,Fabrikation u. Handel.,"qwen3.8-27b, Bild 2x",high,,"Reif, H., Claridenstr. 35 Z.",Zürich,,Zürich
 1890-berufe-460-041,1890,460,berufe,41,41,firma,,0,Rieser,,,,Gebrüder,,,,,,,1,,Waldmannstr,10,,Fabrikation u. Handel.,"qwen3.8-27b, Bild 2x",high,,"Rieser, Gebrüder, Waldmannstr. 10 Z.",Zürich,nb_rubrik:Maler und Lackirer.,Zürich
-1890-berufe-460-042,1890,460,berufe,42,42,firma,,0,Thaysen & Cie.,,,,H,,,,,,,1,,Werdmühleg,15,,Fabrikation u. Handel.,"qwen3.8-27b, Bild 2x",medium,,"Thaysen & Cie., H., Verdmühleg. 15 Z.",Zürich,street_rare;nb_strasse:Verdmühleg;nb_rubrik:Maler und Lackirer.,Zürich
+1890-berufe-460-042,1890,460,berufe,42,42,firma,,0,Thaysen & Cie.,,,,H,,,,,,,1,,Verdmühleg,15,,Fabrikation u. Handel.,"qwen3.8-27b, Bild 2x",medium,,"Thaysen & Cie., H., Verdmühleg. 15 Z.",Zürich,street_rare;nb_rubrik:Maler und Lackirer.,Zürich
 1890-berufe-460-043,1890,460,berufe,43,43,person,,0,Zwicky,,,,Jak,,,,,,,1,,Langg,117,,Fabrikation u. Handel.,"qwen3.8-27b, Bild 2x",high,,"Zwicky, Jak., Langg. 117 A.",Zürich,nb_rubrik:Maler und Lackirer.,Aussersihl
 1890-berufe-460-044,1890,460,berufe,44,44,person,,0,Baumgartner,,,,Jak,,,,,,,1,,Kirchg,38,,Lithograph. Anstalten und Steindruckereien.,"qwen3.8-27b, Bild 2x",high,,"Baumgartner, Jak., Kirch g. 38 Z.",Zürich,,Zürich
 1890-berufe-460-045,1890,460,berufe,45,45,person,,0,Bickel,,,,G,,,,,,,1,,Zähringerstr,45,,Lithograph. Anstalten und Steindruckereien.,"qwen3.8-27b, Bild 2x",high,,"Bickel, G., Zähringerstr. 45 Z.",Zürich,,Zürich
@@ -3945,7 +3945,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-berufe-471-077,1890,471,berufe,77,77,firma,,0,Roth & Annathan,,,,,,,,,,,1,,Mühlesteg,6,,Reiseartikel.,"qwen3.8-27b, Bild 2x",medium,,"Roth & Annathan, unt. Mühlesteg 6 Z. (gros).",Zürich,street_rare,Zürich
 1890-berufe-471-078,1890,471,berufe,78,78,firma,,0,Scherrer & Söhne,,,,J. B,,,,,,,1,,Niederdorf,29/31,,Reiseartikel.,"qwen3.8-27b, Bild 2x",high,,"Scherrer & Söhne, J. B., Niederdorf 29/31 Z.",Zürich,,Zürich
 1890-berufe-471-080,1890,471,berufe,80,80,person,,0,Seckstein,,,,Alb,,,,,,,1,,Limmatstr,45,,Reiseartikel.,"qwen3.8-27b, Bild 2x",high,,"Seckstein, Alb., Limmatstr. 45 J.",Zürich,,Industriequartier
-1890-berufe-471-081,1890,471,berufe,81,81,person,,0,Gattiker,,,,H,,,,,,,1,,Löwenstr,59,,Reise-Bureau.,"qwen3.8-27b, Bild 2x",high,,"Gattiker, H., Löwenstr. 59 Z.",Zürich,,Zürich
+1890-berufe-471-081,1890,471,berufe,81,81,person,,0,Gattiker,,,,H,,,,,,,1,,Löwenstr,59,,Reise-Bureaux.,"qwen3.8-27b, Bild 2x",high,,"Gattiker, H., Löwenstr. 59 Z.",Zürich,nb_rubrikname:Reise-Bureau.,Zürich
 1890-berufe-471-082,1890,471,berufe,82,82,person,,0,Privat-Reitanstalt,,,,,,,,,,,1,,St. Jacobsquartier,,1,Reitanstalt.,"qwen3.8-27b, Bild 2x",medium,,"☎ Privat-Reitanstalt, St. Jacobsquartier A.",Zürich,street_rare,Aussersihl
 1890-berufe-471-083,1890,471,berufe,83,83,person,,0,Brupbacher,,,,H,,,,,,,1,,Bahnhofstr,35,1,Rideaux.,"qwen3.8-27b, Bild 2x",high,,"☎ Brupbacher, H., Bahnhofstr. 35 Z.",Zürich,,Zürich
 1890-berufe-471-084,1890,471,berufe,84,84,firma,,0,Schinz & Bär,,,,,,,,,,,1,,Waagg,6,1,Röhrenhandlung.,"qwen3.8-27b, Bild 2x",high,,"☎ Schinz & Bär, Waagg. 6 Z.",Zürich,,Zürich

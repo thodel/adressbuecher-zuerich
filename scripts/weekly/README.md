@@ -62,6 +62,9 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   Berufe 426–499), keine Lücke im Digitalisat, alle Seiten sauber beendet. Neu «Wd.» = Wiedikon, «Wp.» = Wipkingen (`OLD_W` in `convert.py`).
 - **1891** übernommen am 8.12.2026 (Stichprobe 18/20; mit dem Abgleich gegen 1889/1890, der erste Band mit Abgleich vor der Stichprobe).
   Seitenbereiche des Wochenlaufs stimmen (Einwohner 23–366, Berufe 379–457), keine Lücke im Digitalisat, S. 75 nicht sauber beendet.
+- **1892** und **1893** übernommen am 9.12.2026 (Stichprobe 17/20 und 19/20; mit dem Abgleich). 1892: Seitenbereiche des Wochenlaufs
+  stimmen, neu «Wo.» = Wollishofen; auf S. 485 zwölf erfundene Einträge. 1893: Wochenlauf hatte die Einwohner bis S. 434, S. 425–435 sind
+  das Telefonverzeichnis (berichtigt auf 25–424).
 - Danach Strom A 1921–1944, sobald der cron auf `--years 1877-1944` steht (siehe oben).
 
 ## Ablauf

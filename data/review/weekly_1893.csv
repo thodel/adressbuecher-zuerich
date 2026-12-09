@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1893,1,1893-einwohner-296-031,Rebsamen,Ida,Schneiderin,Strehlg,18,Zürich,,296,1,
+1893,2,1893-einwohner-402-060,Werthmüller,Sus,Näherin,Grüng,6,Aussersihl,,402,1,
+1893,3,1893-einwohner-169-017,Hessemer,Karl,Ingenieur,Weyerstr,30,Riesbach,,169,1,
+1893,4,1893-einwohner-200-028,Kederer,Eug. Valent,Kaufm.,Badenerstr,137,Wiedikon,,200,1,
+1893,5,1893-berufe-520-064,Burkhard,E,,Beateng,13,Zürich,1,520,1,
+1893,6,1893-einwohner-086-029,Corrodi,Emil,Lokomotivführer,Birmensdorferstr,13,Wiedikon,,86,1,
+1893,7,1893-berufe-518-045,Gröner & Cie.,Herm,,Limmatstr,189,Industriequartier,1,518,1,gedruckt «Grœner»
+1893,8,1893-einwohner-180-016,Hotz,J. Rud,Bäckerei,Kappelerg,17,Zürich,,180,1,
+1893,9,1893-einwohner-383-057,Vogel,Conr,Sattlermstr.,Sihlstr,51,Zürich,,383,1,
+1893,10,1893-einwohner-311-068,Rütschi,Sal,Schlosser,Dorf,2,Wipkingen,,311,1,
+1893,11,1893-einwohner-349-068,Sonntag,Fried,Schmied,an der Limmat,1,Wipkingen,,349,1,
+1893,12,1893-einwohner-253-097,Meier,Rud,Dreher,Hochstr,2,Fluntern,,253,1,
+1893,13,1893-einwohner-156-080,Häny,Max,Commis,Kirchg,31,Zürich,,156,1,
+1893,14,1893-berufe-449-044,Ribbeck,Ferd,,Thorg,6,Zürich,,449,1,
+1893,15,1893-einwohner-274-010,Näf,Kath,Spezerereihdlg.,Zürcherstr,25,Wiedikon,,274,0,Beruf «Spezerereihdlg.» für gedrucktes «Spezereihdlg.»
+1893,16,1893-einwohner-263-038,Morf,Rud,Adjunkt des schweiz. Arbeitersekretariats,Neumarkt,10,Zürich,,263,1,
+1893,17,1893-einwohner-032-062,Arbenz,Elis,Modistin u. Hutgeschäft,inn. Forchstr,20,Hirslanden,,32,1,
+1893,18,1893-einwohner-228-064,Laubscher,Emma,Verkäuferin,Strehlg,13,Zürich,,228,1,
+1893,19,1893-berufe-462-084,Bock & Lutz,,,Josephstr,22,Industriequartier,,462,1,
+1893,20,1893-einwohner-111-054,Fiedler,Wilh,Professor am Polytechnikum,Klosbachstr,63,Hottingen,,111,1,

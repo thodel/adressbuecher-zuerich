@@ -123,7 +123,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-einwohner-043-040,1890,43,einwohner,40,40,person,,1,Ackeret,1,,,Joh,,,,Buchbinder,,,1,,Niederdorf,2,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Buchbinder, Niederdorf 2 Z.",Zürich,,Zürich
 1890-einwohner-043-041,1890,43,einwohner,41,41,person,,1,Ackeret,1,,,Konr,,,,Mühlmacher,,,1,,Utostr. a. d. Sihl,35,,,"qwen3.8-27b, Bild 2x",medium,,"— Konr., Mühlmacher, Utostr. a. d. Sihl, 35 E.",Zürich,street_rare,Enge
 1890-einwohner-043-042,1890,43,einwohner,42,42,person,,1,Ackeret,1,,,Wilh,,,,Coiffeur,,,1,,Bederstr,93,,,"qwen3.8-27b, Bild 2x",high,,"— Wilh., Coiffeur, Bederstr. 93 E.",Zürich,,Enge
-1890-einwohner-043-043,1890,43,einwohner,43,43,person,,1,Ackeret,1,Memmishofer,,Joh,,,,Handelsmann,,,1,,Neptunstrasse,48,,,"qwen3.8-27b, Bild 2x",medium,,"— -Memmishofer, Joh., Handelsmann, Neptunstrasse 48 Ilo.",Zürich,street_rare,
+1890-einwohner-043-043,1890,43,einwohner,43,43,person,,1,Ackeret,1,Memmishofer,,Joh,,,,Handelsmann,,,1,,Neptunstrasse,48,,,"qwen3.8-27b, Bild 2x",medium,,"— -Memmishofer, Joh., Handelsmann, Neptunstrasse 48 Ilo.",Zürich,street_rare;nb_gebiet:,Hottingen
 1890-einwohner-043-044,1890,43,einwohner,44,44,person,,0,Ackermann,,,,Aug,,,,Buchhalter,,,1,,Hafnerstr,23,,,"qwen3.8-27b, Bild 2x",high,,"Ackermann, Aug., Buchhalter, Hafnerstr. 23 J.",Zürich,,Industriequartier
 1890-einwohner-043-045,1890,43,einwohner,45,45,person,,0,Ackermann,,,,Ed,,,,Telegraphist,,,1,,Flösserg,5,,,"qwen3.8-27b, Bild 2x",high,,"Ackermann, Ed., Telegraphist, Flösserg. 5 Z.",Zürich,,Zürich
 1890-einwohner-043-046,1890,43,einwohner,46,46,person,,1,Ackermann,1,,,Elis,,,,Haushälterin,,,1,,Froschaug,30,,,"qwen3.8-27b, Bild 2x",high,,"— Elis., Haushälterin, Froschaug. 30 Z.",Zürich,,Zürich
@@ -5760,7 +5760,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-einwohner-103-020,1890,103,einwohner,20,20,person,,1,Dinkel,1,,,Emil,,,,Schuster,,,1,,Jakobstr,61,,,"qwen3.8-27b, Bild 2x",high,,"— Emil, Schuster, Jakobstr. 61 A.",Zürich,,Aussersihl
 1890-einwohner-103-021,1890,103,einwohner,21,21,person,,1,Dinkel,1,,,Mart,,,,Stat.-Gehülfe,,,1,,Jägerg,9,,,"qwen3.8-27b, Bild 2x",high,,"— Mart., Stat.-Gehülfe, Jägerg. 9 A.",Zürich,,Aussersihl
 1890-einwohner-103-022,1890,103,einwohner,22,22,person,,1,Dinkel,1,,,Sus,,,,Seidenwinderin,,,1,,Sprensenbühlstr,22,,,"qwen3.8-27b, Bild 2x",high,,"— Sus., Seidenwinderin, Sprensenbühlstr. 22 I Ho.",Zürich,,Hottingen
-1890-einwohner-103-023,1890,103,einwohner,23,23,person,,0,Diner,,,,Alb,,,,Küfer,,,1,,Rankstr,6,,,"qwen3.8-27b, Bild 2x",medium,,"Diner, Alb., Küfer, Bankstr. 6 Hi.",Zürich,street_rare;nb_strasse:Bankstr,Hirslanden
+1890-einwohner-103-023,1890,103,einwohner,23,23,person,,0,Diner,,,,Alb,,,,Küfer,,,1,,Bankstr,6,,,"qwen3.8-27b, Bild 2x",medium,,"Diner, Alb., Küfer, Bankstr. 6 Hi.",Zürich,street_rare,Hirslanden
 1890-einwohner-103-024,1890,103,einwohner,24,24,person,,0,Dinkler,,,,Ernst,,,,Apotheker,,,1,,Storcheng,23,,,"qwen3.8-27b, Bild 2x",high,,"Dinkler, Ernst, Apotheker, Storcheng. 23 Z.",Zürich,,Zürich
 1890-einwohner-103-025,1890,103,einwohner,25,25,person,,0,Dintheer,,,,Joh,,,,Packer,,,1,,Brauerstr,170,,,"qwen3.8-27b, Bild 2x",high,,"Dintheer, Joh., Packer, Brauerstr. 170 A.",Zürich,,Aussersihl
 1890-einwohner-103-026,1890,103,einwohner,26,26,person,,0,Dioszoghi,,,,Adr,,geb. Hahn,,Part.,,,1,,Florastr,54,,,"qwen3.8-27b, Bild 2x",high,,"Dioszoghi, Adr., geb. Hahn, Part., Florastr. 54 R.",Zürich,,Riesbach
@@ -8786,7 +8786,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-einwohner-135-023,1890,135,einwohner,23,23,person,,1,Gasser,1,,,Elis,,,,Part.,,,1,,Rennweg,6,,,"qwen3.8-27b, Bild 2x",high,,"— Elis., Part., Rennweg 6 Z.",Zürich,,Zürich
 1890-einwohner-135-024,1890,135,einwohner,24,24,person,,1,Gasser,1,,,Elise,,,,Schneiderin,,,1,,In Gassen,7,,,"qwen3.8-27b, Bild 2x",high,,"— Elise, Schneiderin, In Gassen 7 Z.",Zürich,,Zürich
 1890-einwohner-135-025,1890,135,einwohner,25,25,person,,1,Gasser,1,,,Emil,,,,Postcommis,,,1,,Linthescherg,13,,,"qwen3.8-27b, Bild 2x",high,,"— Emil, Postcommis, Linthescherg. 13 Z.",Zürich,,Zürich
-1890-einwohner-135-026,1890,135,einwohner,26,26,person,,1,Gasser,1,,,Franz,,,,Steinlader,,,1,,Grüthstr,86,,,"qwen3.8-27b, Bild 2x",medium,,"— Franz, Steinlader, Grüthstr. 86 E.",Zürich,street_rare,Enge
+1890-einwohner-135-026,1890,135,einwohner,26,26,person,,1,Gasser,1,,,Franz,,,,Steinlader,,,1,,Grütistr,86,,,"qwen3.8-27b, Bild 2x",medium,,"— Franz, Steinlader, Grüthstr. 86 E.",Zürich,street_rare;nb_strasse:Grüthstr,Enge
 1890-einwohner-135-027,1890,135,einwohner,27,27,person,,1,Gasser,1,,,Georg,,,,Malermstr.,,,1,,Rämistr,28,,,"qwen3.8-27b, Bild 2x",high,,"— Georg, Malermstr., Rämistr. 28 Z.",Zürich,,Zürich
 1890-einwohner-135-028,1890,135,einwohner,28,28,person,,1,Gasser,1,,,Hieron,,,,Bahnhofarb.,,,1,,Dorfstr,43,,,"qwen3.8-27b, Bild 2x",high,,"— Hieron., Bahnhofarb., Dorfstr. 43 Wp.",Zürich,,Wipkingen
 1890-einwohner-135-029,1890,135,einwohner,29,29,person,,1,Gasser,1,,,Joh,,,,Cementer,,,1,,Frankeng,15,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Cementer, Frankeng. 15 A.",Zürich,,Aussersihl
@@ -10182,7 +10182,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-einwohner-150-011,1890,150,einwohner,11,11,person,,1,Grünger,1,,,Jak,,,,Commis,,,1,,Badenerstr,60,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Commis, Badenerstr. 60 A.",Zürich,,Aussersihl
 1890-einwohner-150-012,1890,150,einwohner,12,12,person,,1,Grünger,1,,,Jean,,,,Gerber,,,1,,Gartenhofstr,6,,,"qwen3.8-27b, Bild 2x",high,,"— Jean, Gerber, Gartenhofstr. 6 A.",Zürich,,Aussersihl
 1890-einwohner-150-013,1890,150,einwohner,13,13,person,,0,Grüinvogel,,,,Bened,,,,Gärtner,,,1,,Schrägweg,23,,,"qwen3.8-27b, Bild 2x",high,,"Grüinvogel, Bened., Gärtner, Schrägweg 23 A.",Zürich,,Aussersihl
-1890-einwohner-150-014,1890,150,einwohner,14,14,person,,0,Grussberger,,,,Mich,,,,Maurer,,,1,,Klingenstr,43,,,"qwen3.8-27b, Bild 2x",medium,,"Grussberger, Mich., Maurer, Klingcnstr. 43 J.",Zürich,street_rare;nb_strasse:Klingcnstr,Industriequartier
+1890-einwohner-150-014,1890,150,einwohner,14,14,person,,0,Grussberger,,,,Mich,,,,Maurer,,,1,,Klingcnstr,43,,,"qwen3.8-27b, Bild 2x",medium,,"Grussberger, Mich., Maurer, Klingcnstr. 43 J.",Zürich,street_rare,Industriequartier
 1890-einwohner-150-015,1890,150,einwohner,15,15,person,,0,Grüter,,,,Alfr,,,,Handlgr.,,,1,,Querstr,9,,,"qwen3.8-27b, Bild 2x",high,,"Grüter, Alfr., Handlgr., Querstr. 9 A.",Zürich,,Aussersihl
 1890-einwohner-150-016,1890,150,einwohner,16,16,person,,1,Grüter,1,,,Christine,,geb. Gürber,,Part.,,,1,,Josephstr,28,,,"qwen3.8-27b, Bild 2x",high,,"— Christine, geb. Gürber, Part., Josephstr. 28 J.",Zürich,,Industriequartier
 1890-einwohner-150-017,1890,150,einwohner,17,17,person,,1,Grüter,1,,,Emil,,Sohn,,Konditor,,,1,,Kreuzpl,52,,,"qwen3.8-27b, Bild 2x",high,,"— Emil, Sohn, Konditor, Kreuzpl. 52 R.",Zürich,,Riesbach
@@ -11007,7 +11007,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-einwohner-158-048,1890,158,einwohner,48,48,person,,1,Hafner,1,,,Emil Ernst,,,,Rentier,,,1,,Wiesenstr,14,,,"qwen3.8-27b, Bild 2x",high,,"— Emil Ernst, Rentier, Wiesenstr. 14 R.",Zürich,,Riesbach
 1890-einwohner-158-049,1890,158,einwohner,49,49,person,,1,Hafner,1,,,Felix,,,,Landw.,,,1,,Hinterberg,128,,,"qwen3.8-27b, Bild 2x",high,,"— Felix, Landw., Hinterberg 128 F.",Zürich,,Fluntern
 1890-einwohner-158-050,1890,158,einwohner,50,50,person,,1,Hafner,1,,,Friedr,,,,Magaziner,,,1,,Schmiedg,8,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Magaziner, Schmiedg. 8 Z.",Zürich,,Zürich
-1890-einwohner-158-051,1890,158,einwohner,51,51,person,,1,Hafner,1,,,Friedr,,,,Spenglermrstr.,,,1,,Wohlleg,9,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Spenglermrstr., Wolleg. 9 Z.",Zürich,street_rare triple;nb_strasse:Wolleg,Zürich
+1890-einwohner-158-051,1890,158,einwohner,51,51,person,,1,Hafner,1,,,Friedr,,,,Spenglermrstr.,,,1,,Wolleg,9,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Spenglermrstr., Wolleg. 9 Z.",Zürich,street_rare triple,Zürich
 1890-einwohner-158-052,1890,158,einwohner,52,52,person,,1,Hafner,1,,,Friedke,,gesch. Rief,,,,,1,,Wiesenstr,6,,,"qwen3.8-27b, Bild 2x",high,,"— Friedke., gesch. Rief, Wiesenstr. 6 R.",Zürich,,Riesbach
 1890-einwohner-158-053,1890,158,einwohner,53,53,person,,1,Hafner,1,,,Gust. Ad,,,,Zahnarzt,,,1,,Limmatquai,8,,,"qwen3.8-27b, Bild 2x",high,,"— Gust. Ad., Zahnarzt, Limmatquai 8 II Z.",Zürich,,Zürich
 1890-einwohner-158-054,1890,158,einwohner,54,54,person,,0,Häfner,,,,Heinr,,,,Bürstenmacherstr.,,,1,,Predigerpl,42,,,"qwen3.8-27b, Bild 2x",high,,"Häfner, Heinr., Bürstenmacherstr., Predigerpl. 42 Z.",Zürich,,Zürich
@@ -12977,7 +12977,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-einwohner-178-059,1890,178,einwohner,59,59,person,,0,Hofer,,,,Ernst,,,,Sekretär d. christl. Jünglingsver.,,,1,,Steinwiesstr,10,,,"qwen3.8-27b, Bild 2x",high,,"Hofer, Ernst, Sekretär d. christl. Jünglingsver., Steinwiesstr. 10 Ho.",Zürich,,Hottingen
 1890-einwohner-178-060,1890,178,einwohner,60,60,person,,1,Hofer,1,,,Eug,,,,Part.,,,1,,Parallelstr,11,,,"qwen3.8-27b, Bild 2x",high,,"— Eug., Part., Parallelstr. 11 R.",Zürich,,Riesbach
 1890-einwohner-178-061,1890,178,einwohner,61,61,person,,1,Hofer,1,,,Friedr,,,,Fabrikarb.,,,1,,z. alten Klösterli,94,,,"qwen3.8-27b, Bild 2x",high,,"— Friedr., Fabrikarb., z. alten Klösterli 94 F.",Zürich,,Fluntern
-1890-einwohner-178-062,1890,178,einwohner,62,62,person,,1,Hofer,1,,,Jak. Friedr,,,,Handlgr.,,,1,,Zeughausstr,61,,,"qwen3.8-27b, Bild 2x",medium,,"— Jak. Friedr., Handlgr., Zenghausstr. 61 A.",Zürich,street_rare;nb_strasse:Zenghausstr,Aussersihl
+1890-einwohner-178-062,1890,178,einwohner,62,62,person,,1,Hofer,1,,,Jak. Friedr,,,,Handlgr.,,,1,,Zenghausstr,61,,,"qwen3.8-27b, Bild 2x",medium,,"— Jak. Friedr., Handlgr., Zenghausstr. 61 A.",Zürich,street_rare,Aussersihl
 1890-einwohner-178-063,1890,178,einwohner,63,63,person,,1,Hofer,,,,J. J,,,,Lithographiebesitzer,,,1,,Münzpl,3,1,,"qwen3.8-27b, Bild 2x",high,,"☎— J. J., Lithographiebesitzer, Münzpl. 3 Z.",Zürich,,Zürich
 1890-einwohner-178-064,1890,178,einwohner,64,64,person,,1,Hofer,1,,,Joh,,,,"Sohn, Lithogr.",,,1,,n. Beckenhofstr,12,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Sohn, Lithogr., n. Beckenhofstr. 12 U.",Zürich,,Unterstrass
 1890-einwohner-178-065,1890,178,einwohner,65,65,person,,1,Hofer,1,,,Joh,,,,Schneider,,,1,,Linthescherg,22,,,"qwen3.8-27b, Bild 2x",medium,,"— Joh., Schneider, Linthescheg. 22 Z.",Zürich,street_rare;nb_strasse:Linthescheg,Zürich
@@ -19939,7 +19939,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-einwohner-250-053,1890,250,einwohner,53,53,person,,1,Meier,1,,,Remig,,,,Gärtner,,,1,,Wagnerg,16,,,"qwen3.8-27b, Bild 2x",high,,"— Remig., Gärtner, Wagnerg. 16 R.",Zürich,,Riesbach
 1890-einwohner-250-054,1890,250,einwohner,54,54,person,,1,Meier,1,,,Rob,,,,Commis,,,1,,Werdmühleg,13,,,"qwen3.8-27b, Bild 2x",high,,"— Rob., Commis, Werdmühleg. 13 Z.",Zürich,,Zürich
 1890-einwohner-250-055,1890,250,einwohner,55,55,person,,1,Meier,1,,,Rob,,,,Landwirth,,,1,,Lurey,19,,,"qwen3.8-27b, Bild 2x",high,,"— Rob., Landwirth, Lurey 19 R.",Zürich,,Riesbach
-1890-einwohner-250-056,1890,250,einwohner,56,56,person,,0,Meier,,,,Rob,,,,Landwirth,,,1,,Röthelstr,12,,,"qwen3.8-27b, Bild 2x",medium,,"Meier, Rob., Landwirth, Rötzelstr. 12 Wp.",Zürich,street_rare;nb_strasse:Rötzelstr,Wipkingen
+1890-einwohner-250-056,1890,250,einwohner,56,56,person,,0,Meier,,,,Rob,,,,Landwirth,,,1,,Rötzelstr,12,,,"qwen3.8-27b, Bild 2x",medium,,"Meier, Rob., Landwirth, Rötzelstr. 12 Wp.",Zürich,street_rare,Wipkingen
 1890-einwohner-250-057,1890,250,einwohner,57,57,person,,1,Meier,1,,,Rob,,,,Mechaniker,,,1,,Bäckerstr,36,,,"qwen3.8-27b, Bild 2x",high,,"— Rob., Mechaniker, Bäckerstr. 36 A.",Zürich,,Aussersihl
 1890-einwohner-250-058,1890,250,einwohner,58,58,person,,1,Meier,1,,,Rob,,,,Schreiner,,,1,,Kirchg,8,,,"qwen3.8-27b, Bild 2x",high,,"— Rob., Schreiner, Kirchg. 8 Z.",Zürich,,Zürich
 1890-einwohner-250-059,1890,250,einwohner,59,59,person,,1,Meier,1,,,Ros,,geb. Kölliker,,,,,1,,Linthescherg,10,,,"qwen3.8-27b, Bild 2x",medium,,"— Ros., geb. Kölliker, Linhescherg. 10 Z.",Zürich,street_rare;nb_strasse:Linhescherg,Zürich
@@ -23322,7 +23322,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-einwohner-285-058,1890,285,einwohner,58,58,person,,1,Pfrunder,1,,,Marg,,"geb. Spillmann, Wwe.",,Part.,,,1,,Gotthardstr,64,,,"qwen3.8-27b, Bild 2x",high,,"— Marg., geb. Spillmann, Wwe., Part., Gotthardstr. 64 E.",Zürich,dehyphen,Enge
 1890-einwohner-285-060,1890,285,einwohner,60,60,person,,0,Pfyffer,,,,Edu,,,,Kunstmaler,,,1,,Promenadeng,16,,,"qwen3.8-27b, Bild 2x",high,,"Pfyffer, Edu., Kunstmaler, Promenadeng. 16 Z.",Zürich,,Zürich
 1890-einwohner-285-061,1890,285,einwohner,61,61,person,,1,Pfyffer,1,,,Emil Vinz. Jos,,,,"China- u. Japan-Artikel, Châles b. d. Börse",,,1,,Thalg,16,,,"qwen3.8-27b, Bild 2x",high,,"— Emil Vinz. Jos., China- u. Japan-Artikel, Châles b. d. Börse, Wohn. Thalg. 16 Z.",Zürich,,Zürich
-1890-einwohner-285-062,1890,285,einwohner,62,62,person,,1,Pfyffer,1,,,Friedr,,,,Mechaniker,,,1,,Unterweihern,2,,,"qwen3.8-27b, Bild 2x",medium,,"— Friedr., Mechaniker, Unterweihern 2 Wp.",Zürich,street_rare,Wipkingen
+1890-einwohner-285-062,1890,285,einwohner,62,62,person,,1,Pfyffer,1,,,Friedr,,,,Mechaniker,,,1,,Unterweiher,2,,,"qwen3.8-27b, Bild 2x",medium,,"— Friedr., Mechaniker, Unterweihern 2 Wp.",Zürich,street_rare;nb_strasse:Unterweihern,Wipkingen
 1890-einwohner-285-063,1890,285,einwohner,63,63,person,,1,Pfyffer,1,,,Georg,,,,Arzt,,,1,,Niederdorfstr,94,,,"qwen3.8-27b, Bild 2x",high,,"— Georg, Arzt, Niederdorfstr. 94 Z.",Zürich,,Zürich
 1890-einwohner-285-064,1890,285,einwohner,64,64,person,,1,Pfyffer,1,,,Hans,,,,Kellner,,,1,,Bahnhofpl,9,,,"qwen3.8-27b, Bild 2x",high,,"— Hans, Kellner, Bahnhofpl. 9 Z.",Zürich,,Zürich
 1890-einwohner-285-065,1890,285,einwohner,65,65,person,,1,Pfyffer,1,Gagliardi,,Rob,,,,Telegraphist,,,1,,Strehlg,29,,,"qwen3.8-27b, Bild 2x",high,,"— Gagliardi, Rob., Telegraphist, Strehlg. 29 Z.",Zürich,,Zürich
@@ -23998,8 +23998,8 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-einwohner-292-092,1890,292,einwohner,92,92,person,,1,Reilstab,1,,,Gottfr,,,,Hafner,,,1,,Langstr,230,,,"qwen3.8-27b, Bild 2x",high,,"— Gottfr., Hafner, Langstr. 230 J.",Zürich,,Industriequartier
 1890-einwohner-292-093,1890,292,einwohner,93,93,person,,1,Reilstab,1,,,Jak,,,,Tapezirermstr.,,,1,,Seefeldstr,46,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Tapezirermstr., Seefeldstr. 46 R.",Zürich,,Riesbach
 1890-einwohner-292-094,1890,292,einwohner,94,94,person,,1,Reilstab,1,,,Jean,,,,Landwirth,,,1,,Unt. Leimbach,,,,"qwen3.8-27b, Bild 2x",high,,"— Jean, Landwirth, Unt. Leimbach E.",Zürich,,Enge
-1890-einwohner-292-095,1890,292,einwohner,95,95,person,,1,Reilstab,1,,,J. Jak,,,,Hauptmann,,,1,,i. Hüsi Leimbach,,,,"qwen3.8-27b, Bild 2x",high,,"— J. Jak., Hauptmann, i. Hüslí Leimbach E.",Zürich,nb_strasse:i. Hüslí Leimbach,Enge
-1890-einwohner-292-096,1890,292,einwohner,96,96,person,,1,Reilstab,1,,,Jud,,,,Landwirthin,,,1,,i. Hüsi Leimbach,,,,"qwen3.8-27b, Bild 2x",high,,"— Jud., Landwirthin, i. Hüslí Leimbach E.",Zürich,nb_strasse:i. Hüslí Leimbach,Enge
+1890-einwohner-292-095,1890,292,einwohner,95,95,person,,1,Reilstab,1,,,J. Jak,,,,Hauptmann,,,1,,i. Hüslí Leimbach,,,,"qwen3.8-27b, Bild 2x",high,,"— J. Jak., Hauptmann, i. Hüslí Leimbach E.",Zürich,,Enge
+1890-einwohner-292-096,1890,292,einwohner,96,96,person,,1,Reilstab,1,,,Jud,,,,Landwirthin,,,1,,i. Hüslí Leimbach,,,,"qwen3.8-27b, Bild 2x",high,,"— Jud., Landwirthin, i. Hüslí Leimbach E.",Zürich,,Enge
 1890-einwohner-292-097,1890,292,einwohner,97,97,person,,1,Reilstab,1,,,Karl,,,,Schlosser,,,1,,Schipfe,4,,,"qwen3.8-27b, Bild 2x",high,,"— Karl, Schlosser, Schipfe 4 Z.",Zürich,,Zürich
 1890-einwohner-292-098,1890,292,einwohner,98,98,person,,1,Reilstab,1,,,Karl Alfr,,,,Part.,,,1,,innere Forchstr,16,,,"qwen3.8-27b, Bild 2x",high,,"— Karl Alfr., Part., innere Forchstr. 16 Hi.",Zürich,,Hirslanden
 1890-einwohner-293-001,1890,293,einwohner,1,1,person,,0,Reillstab,,Brunner,,,,,,Damenschneiderin,,,1,,Schipfe,4,,,"qwen3.8-27b, Bild 2x",medium,,"Reillstab-Brunner, Damenschneiderin, Schipfe 4 Z.",Zürich,surname_split,Zürich
@@ -26333,7 +26333,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1890-einwohner-316-028,1890,316,einwohner,28,28,person,,1,Schlatter,1,,,Jak,,,,Briefträger,,,1,,Gartenhofstr,31,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Briefträger, Gartenhofstr. 31 A.",Zürich,,Aussersihl
 1890-einwohner-316-029,1890,316,einwohner,29,29,person,,1,Schlatter,1,,,Jak,,,,Camionneur,,,1,,Gradfussweg,100,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Camionneur, Gradfussweg 100 A.",Zürich,,Aussersihl
 1890-einwohner-316-030,1890,316,einwohner,30,30,person,,1,Schlatter,1,,,Jak,,,,Gärtner,,,1,,Seefeld,62,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Gärtner, Seefeld 62 R.",Zürich,,Riesbach
-1890-einwohner-316-031,1890,316,einwohner,31,31,person,,1,Schlatter,1,,,Jak,,,,Lehrer,,,1,,Badenerstr,112,,,"qwen3.8-27b, Bild 2x",medium,,"— Jak., Lehrer, Badenerst. 112 A.",Zürich,street_rare;nb_strasse:Badenerst,Aussersihl
+1890-einwohner-316-031,1890,316,einwohner,31,31,person,,1,Schlatter,1,,,Jak,,,,Lehrer,,,1,,Badenerst,112,,,"qwen3.8-27b, Bild 2x",medium,,"— Jak., Lehrer, Badenerst. 112 A.",Zürich,street_rare,Aussersihl
 1890-einwohner-316-032,1890,316,einwohner,32,32,person,,1,Schlatter,1,,,Joh,,,,Kohlenarb.,,,1,,Lagerstr,62,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Kohlenarb., Lagerstr. 62 A.",Zürich,,Aussersihl
 1890-einwohner-316-033,1890,316,einwohner,33,33,person,,1,Schlatter,1,,,Joh,,,,Ladendiener,,,1,,Gartenhofstr,31,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Ladendiener, Gartenhofstr. 31 A.",Zürich,,Aussersihl
 1890-einwohner-316-034,1890,316,einwohner,34,34,person,,1,Schlatter,1,,,Joh,,,,Ob.-Kellner,,,1,,Waisenhausg,13,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Ob.-Kellner, Waisenhausg. 13 Z.",Zürich,,Zürich

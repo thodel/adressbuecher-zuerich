@@ -7,7 +7,7 @@ Jeder Eintrag bekommt ein **Gebiet** (`area`): die Spalte `district` aus scripts
 die Gemeinde. Ohne die Spalte gilt dieselbe Regel aus dem gedruckten Text:
 
 - 1859: «g» bzw. «k» an der Hausnummer → Grosse Stadt (rechts der Limmat) bzw. Kleine Stadt (links).
-- 1875, 1877–1891: die alte Gemeinde hinter der Hausnummer («Rankstrasse 77 R.» → Riesbach; Z. = Stadt Zürich).
+- 1875, 1877–1893: die alte Gemeinde hinter der Hausnummer («Rankstrasse 77 R.» → Riesbach; Z. = Stadt Zürich).
 - 1900–1913: der Stadtkreis I–V vor der Strasse; 1914–1930: der Kreis 1–8; 1935–1945: der Kreis 1–11 (Eingemeindung 1934).
 
 Verortet wird je (Gebiet, Strasse), nie die Hausnummer: die Nummern von 1859 (g/k) und die der Ausgemeinden
@@ -62,6 +62,7 @@ QUARTIERE = {
     "Unterstrass": {"Unterstrass"},
     "Wiedikon": {"Alt-Wiedikon", "Sihlfeld", "Friesenberg"},
     "Wipkingen": {"Wipkingen"},  # «Wp.» ab 1890
+    "Wollishofen": {"Wollishofen", "Leimbach"},  # «Wo.» ab 1892
     # Kreise 1893–1913
     "Kreis I": ALTSTADT,
     "Kreis II": {"Enge", "Wollishofen", "Leimbach"},
@@ -87,7 +88,7 @@ OLD = {"Z": "Zürich", "Zürich": "Zürich", "A": "Aussersihl", "Aussersihl": "A
        "Hirs": "Hirslanden", "Hirslanden": "Hirslanden", "Ho": "Hottingen", "Hottingen": "Hottingen",
        "O": "Oberstrass", "Oberstr": "Oberstrass", "Oberstrass": "Oberstrass", "R": "Riesbach", "Riesb": "Riesbach",
        "Riesbach": "Riesbach", "U": "Unterstrass", "Unterstr": "Unterstrass", "Unterstrass": "Unterstrass",
-       "W": "Wiedikon", "Wiedikon": "Wiedikon", "Wd": "Wiedikon", "Wp": "Wipkingen"}
+       "W": "Wiedikon", "Wiedikon": "Wiedikon", "Wd": "Wiedikon", "Wp": "Wipkingen", "Wo": "Wollishofen"}
 
 
 def norm_street(s: str) -> str:
@@ -117,7 +118,7 @@ def area(r: dict) -> str:
     if v == "1859":
         gk = re.sub(r"[^gk]", "", no)
         return {"g": "Grosse Stadt", "k": "Kleine Stadt"}.get(gk, "")
-    if v in ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889", "1890", "1891"):
+    if v in ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889", "1890", "1891", "1892", "1893"):
         i = t.rfind(no) if no else -1
         tail = t[i + len(no):] if i >= 0 else (t[t.find(st) + len(st):] if st and st in t else "")
         m = re.match(r"[\s.]*([A-ZÄÖÜ][a-zäöü]{0,11})\.?", tail)

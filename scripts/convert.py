@@ -69,14 +69,18 @@ OLD_J_FROM = "1887"
 # Ab 1890 «Wd.» = Wiedikon und «Wp.» = Wipkingen (neu unter den Ausgemeinden), laut Abkürzungsliste 1890 (S. 38)
 OLD_W = {**OLD_J, "Wd": "Wiedikon", "Wp": "Wipkingen"}
 OLD_W_FROM = "1890"
+# Ab 1892 «Wo.» = Wollishofen (Titel 1892: «einschliesslich der bisherigen Ausgemeinden»), z. B. «Mutschelle 315 Wo.»
+OLD_WO = {**OLD_W, "Wo": "Wollishofen"}
+OLD_WO_FROM = "1892"
 
 
 def old_map(volume: str) -> dict:
     """Abkürzungen der alten Gemeinden, wie sie der Band kennt."""
-    return OLD_W if volume >= OLD_W_FROM else OLD_J if volume >= OLD_J_FROM else OLD
+    return (OLD_WO if volume >= OLD_WO_FROM else OLD_W if volume >= OLD_W_FROM else OLD_J if volume >= OLD_J_FROM
+            else OLD)
 
 
-OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889", "1890", "1891")
+OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889", "1890", "1891", "1892", "1893")
 KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
@@ -148,6 +152,13 @@ SECTIONS = {
     # 1891: S. 23 = 13 («Aagesen») bis S. 366 = 356 («Zysweiler», darunter Avis); S. 367–378 Strassenverzeichnis;
     # Berufe S. 379 = 371 («Abzahlungsgeschäfte») bis S. 457 = 449 («Zuckerfabrikation u. -Handel»). Keine Lücke im Digitalisat.
     "1891": [("einwohner", 23, 366), ("berufe", 379, 457)],
+    # 1892: S. 59 = 13 («Aal») bis S. 437 = 391 («Zysweiler»); S. 438 Avis; Berufe S. 451 = 403 («Abzahlungsgeschäfte»)
+    # bis S. 534 = 486 («Zuckerfabrikation u. -Handel»); ab S. 535 Verzeichniss der Telephon-Abonnenten. Keine Lücke im Digitalisat.
+    "1892": [("einwohner", 59, 437), ("berufe", 451, 534)],
+    # 1893: S. 25 = 3 («Aal») bis S. 424 = 402 («Zysweiler», darunter Avis); S. 425–435 Telephon-Abonnenten und öffentliche
+    # Sprechstationen (vom Wochenlauf den Einwohnern zugeordnet); Berufe S. 439 = 405 («Abzahlungsgeschäfte») bis S. 527 = 493
+    # («Zuckerfabrikation u. -Handel»). Keine Lücke im Digitalisat.
+    "1893": [("einwohner", 25, 424), ("berufe", 439, 527)],
     "1900": [("einwohner", 33, 534)],  # ohne Berufsregister
     # S. 30–32: Inserate; S. 570 endet mit dem «Avis» der Redaktion; S. 571–576: Inserate und Titel der II. Abteilung
     # (Berufsregister beginnt mit Spaltenseite 3); S. 689: unten Inserate (Orell Füssli), ab S. 690 Inserate, Häuser
@@ -336,7 +347,7 @@ def kreis_from_text(volume: str, text: str, street: str) -> tuple[str, str]:
 
 
 def old_number(no: str, old: dict = OLD) -> str:
-    """Hausnummer bis 1892 ohne Stockwerk und Gemeinde dahinter: «433 II A» → «433», «26 III» → «26», «68a» bleibt."""
+    """Hausnummer bis 1893 ohne Stockwerk und Gemeinde dahinter: «433 II A» → «433», «26 III» → «26», «68a» bleibt."""
     no = no.strip()
     m = re.fullmatch(rf"(.*?\d\s?[a-z]?)(?:\s+{FLOOR}\.?)?(?:\s+([A-ZÄÖÜ][a-zäöü]{{0,3}})\.?)?", no)
     if not m or (m.group(2) and m.group(2) not in old) or m.group(1) == no:
@@ -459,9 +470,9 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
             stats["ohne Familienname"] += 1
             continue
         building_no = r["building_no"]
-        if 1875 <= int(volume) < 1893:  # «26 III», «26 III Z»: Stockwerk und alte Gemeinde gehören nicht zur Hausnummer
+        if volume in OLD_VOLS:  # «26 III», «26 III Z»: Stockwerk und alte Gemeinde gehören nicht zur Hausnummer (bis 1893)
             building_no = old_number(building_no, old_map(volume))
-        street, number = clean_street(r["street"], building_no, kreis=int(volume) >= 1893,
+        street, number = clean_street(r["street"], building_no, kreis=int(volume) >= 1893 and volume not in OLD_VOLS,
                                       kreis_rx=KREIS_LEAD_1934 if int(volume) >= 1934 else KREIS_LEAD_OLD)
         kreis, printed_no = kreis_from_text(volume, r["text"], street)
         if kreis and number == kreis and printed_no and printed_no != kreis:

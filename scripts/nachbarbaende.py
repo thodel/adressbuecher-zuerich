@@ -36,13 +36,13 @@ NACHBARN = {"1880": ("1878", "1879"), "1881": ("1879", "1880", "1882"),
             # 1884–1890 nachträglich (8.12.2026): je bis zu zwei Bände davor und danach
             "1884": ("1882", "1883", "1885", "1886"), "1886": ("1884", "1885", "1887", "1888"),
             "1887": ("1885", "1886", "1888", "1889"), "1888": ("1886", "1887", "1889", "1890"),
-            "1889": ("1887", "1888", "1890", "1891"), "1890": ("1888", "1889", "1891"),
-            "1891": ("1889", "1890")}
+            "1889": ("1887", "1888", "1890", "1891"), "1890": ("1888", "1889", "1891", "1892"),
+            "1891": ("1889", "1890", "1892", "1893"), "1892": ("1890", "1891", "1893"), "1893": ("1891", "1892")}
 # Regeln je Band. 1880 ist mit «rubrik» und «strasse» geprüft und übernommen (7.12.2026); 1881 braucht dazu die verlesene
 # Rubrik («Speereihandlungen») und das fehlende Gebiet («34 I Hi.» als «34 I III»).
 ALLE = {"rubrik", "strasse", "rubrikname", "gebiet", "varianten"}
 REGELN = {"1880": {"rubrik", "strasse"}, "1881": ALLE, "1878": ALLE, "1879": ALLE,
-          "1884": ALLE, "1886": ALLE, "1887": ALLE, "1888": ALLE, "1889": ALLE, "1890": ALLE, "1891": ALLE}
+          "1884": ALLE, "1886": ALLE, "1887": ALLE, "1888": ALLE, "1889": ALLE, "1890": ALLE, "1891": ALLE, "1892": ALLE, "1893": ALLE}
 # Gräben der Altstadt, gedruckt «-gr.»: nie zu einer «-g.» (Gasse) machen, auch wenn die Nachbarbände die Form nicht haben
 GRABEN = {"hirschengr", "seilergr", "schanzengr", "froschengr", "schutzengr", "wolfbachgr"}
 GEBIET_SHARE = 0.9       # Gebiet aus der Strasse: so viele Einträge der Strasse in den Nachbarbänden im selben Gebiet

@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1892,1,1892-berufe-502-011,Rötheli,Friedr,Lehrer der Mathematik,Universitätsstr,8,Oberstrass,,502,1,Beruf aus der Rubrik «Lehrer der Mathematik» (gedruckt «Prof.»)
+1892,2,1892-einwohner-265-048,Marti,Jos,Part.,Augustinerg,25,Zürich,,265,1,
+1892,3,1892-einwohner-102-023,Briner,Joha,Ladengeh.,Kuttelg,5,Zürich,,102,1,
+1892,4,1892-einwohner-346-076,Schneebeli,Frieda,Modiste,Flösserg,7,Zürich,,346,1,
+1892,5,1892-einwohner-378-007,Stocker,Gottl. Wilh,Dienstmann,Josephstr,47,Industriequartier,,378,1,
+1892,6,1892-einwohner-236-078,Kollbrunner,Dav,Gärtner,St. Annag,17,Zürich,,236,1,
+1892,7,1892-einwohner-376-040,Stern,M. A,,Engl. Viertel,44,Hottingen,,376,1,"«Dr., Prof.» als Titel, kein Beruf"
+1892,8,1892-berufe-485-045,Rittermann,F. G,,Feldgütlweg,3,Aussersihl,,485,0,"Eintrag erfunden: auf S. 485 endet «b) Handel» mit «Pfister & Cie.»; die 12 folgenden Einträge (Pfister-Schellenberg bis Zimmermann, G.) stehen nicht im Druck"
+1892,9,1892-einwohner-094-080,Bondoni,Sam,Maurer,Zürcherstr,70,Wiedikon,,94,1,
+1892,10,1892-einwohner-227-046,Keller,Maria,Ladengeh.,Geigerg,7,Zürich,,227,1,
+1892,11,1892-einwohner-158-006,Geiger,Ad,Gothaer Wursthandlung,Kuttelg,7,Zürich,,158,0,"Geschäft Kuttelg. 10, Wohnung Kuttelg. 7; übernommen ist die Wohnung (Hausnummer 7 statt 10)"
+1892,12,1892-einwohner-413-022,Weiss,Anna,Wirthin u. Gemüsehdlrin.,Germaniastr,4,Oberstrass,,413,1,
+1892,13,1892-einwohner-407-099,Weber,Joh. Jak,Bäcker mstr.,Seestr,60,Enge,1,407,0,Beruf «Bäcker mstr.» für gedrucktes «Bäckermstr.»
+1892,14,1892-einwohner-226-008,Keller,Georg,Schreiner,Langstr,29,Aussersihl,,226,1,
+1892,15,1892-einwohner-324-091,Roth,Jak,Landwirth,hint. Eierbrecht,12,Hirslanden,,324,1,
+1892,16,1892-berufe-480-055,Bachmann,Hs. Ulr,,Friedensstr,38,Oberstrass,,480,1,
+1892,17,1892-berufe-468-055,Wenzel,Elis,,Rämistr,23,Zürich,,468,1,
+1892,18,1892-einwohner-140-090,Fischer,Ant,Brauer,Sihlberg,150,Enge,,140,1,
+1892,19,1892-einwohner-415-063,Werdmüller,Thekla,Schneiderin,Zürcherstr,8,Wiedikon,,415,1,
+1892,20,1892-einwohner-342-085,Schmid,Fridol,Handlg. in Baumwollenwaaren,Roseng,1,Zürich,,342,1,
