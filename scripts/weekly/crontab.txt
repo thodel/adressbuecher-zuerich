@@ -1,3 +1,5 @@
 # Lauf Zürich (scripts/weekly/README.md). Seit 3.12.2026: 1877–1899 (vorher 1900–1920), stündlich gestartet, ein Band je Lauf; ein Sperrfile
 # lässt nur einen Lauf zu, der Lauf liest einen Band nach dem anderen und wartet, solange ein anderer Lesedurchgang läuft.
-15 * * * * cd /home/dh/adressbuch_qwen/weekly && nohup python3 zh_weekly.py --years 1877-1899 >> cron.log 2>&1
+# Ab 9.12.2026 vorbereitet: --years 1877-1944. Der Lauf nimmt aufsteigend den nächsten ungelesenen Band im Fenster, also
+# zuerst den Rest von 1893–1899, dann ohne Pause Strom A 1921–1944 (1900–1920 sind gelesen); ohne Wochenbudget.
+15 * * * * cd /home/dh/adressbuch_qwen/weekly && nohup python3 zh_weekly.py --years 1877-1944 >> cron.log 2>&1

@@ -21,6 +21,11 @@ Wochenlauf ohne `--years` zurückstellen.
 
 **Seit 3.12.2026: 1877–1899.** Das Fenster 1900–1920 ist gelesen. Auf Tobias' Wunsch kommen jetzt die 22 Bände 1877–1899 (1885 liegt vor),
 ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
+
+**Strom A ohne Pause (vorbereitet 9.12.2026).** Statt nach 1899 auf den Wochenlauf ohne `--years` zurückzustellen (täglich ein
+Lauf, höchstens 10 Bände je Woche), wird das Fenster auf `--years 1877-1944` erweitert (`crontab.txt`). Der Lauf liest dann
+aufsteigend weiter: den Rest bis 1899, danach die 19 Bände 1921–1944 von Strom A, einen je Lauf, stündlich gestartet. Bände
+ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]` (1921–1933 Kreis 1–8, ab 1934 1–11).
 - **Reihenfolge:** Zürich beginnt erst, wenn Basel fertig ist (`bs_weekly.py` und die Nachlese `bs_nachlese.py`), und wartet, solange Bern
   oder ein anderer Lesedurchgang läuft. Nach jedem Band endet der Lauf, damit Bern und die Basler Häuserverzeichnisse dazwischenkommen.
 - **Ausfall:** Ist der GPU-Dienst oder die ZB weg, bleibt der Band offen und wird beim nächsten Lauf fortgesetzt (gelesene Seiten zählen).
@@ -57,7 +62,7 @@ ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
   Berufe 426–499), keine Lücke im Digitalisat, alle Seiten sauber beendet. Neu «Wd.» = Wiedikon, «Wp.» = Wipkingen (`OLD_W` in `convert.py`).
 - **1891** übernommen am 8.12.2026 (Stichprobe 18/20; mit dem Abgleich gegen 1889/1890, der erste Band mit Abgleich vor der Stichprobe).
   Seitenbereiche des Wochenlaufs stimmen (Einwohner 23–366, Berufe 379–457), keine Lücke im Digitalisat, S. 75 nicht sauber beendet.
-- Danach warten noch die Bände von Strom A ab 1921; dafür den cron auf den Wochenlauf ohne `--years` zurückstellen.
+- Danach Strom A 1921–1944, sobald der cron auf `--years 1877-1944` steht (siehe oben).
 
 ## Ablauf
 
