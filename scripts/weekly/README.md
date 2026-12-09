@@ -55,6 +55,8 @@ ohne auf den 15.12. zu warten: `zh_weekly.py --years 1877-1899`, aufsteigend.
   399–400 fehlen im Digitalisat, S. 243, 369, 403, 409 endeten nicht sauber.
 - **1890** übernommen am 8.12.2026 (Stichprobe 19/20; ohne Abgleich). Seitenbereiche des Wochenlaufs stimmen (Einwohner 42–412,
   Berufe 426–499), keine Lücke im Digitalisat, alle Seiten sauber beendet. Neu «Wd.» = Wiedikon, «Wp.» = Wipkingen (`OLD_W` in `convert.py`).
+- **1891** übernommen am 8.12.2026 (Stichprobe 18/20; mit dem Abgleich gegen 1889/1890, der erste Band mit Abgleich vor der Stichprobe).
+  Seitenbereiche des Wochenlaufs stimmen (Einwohner 23–366, Berufe 379–457), keine Lücke im Digitalisat, S. 75 nicht sauber beendet.
 - Danach warten noch die Bände von Strom A ab 1921; dafür den cron auf den Wochenlauf ohne `--years` zurückstellen.
 
 ## Ablauf

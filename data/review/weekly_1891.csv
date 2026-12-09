@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1891,1,1891-einwohner-043-055,Berchtold,Joh,Magaziner,Zürcherstr,41,Wiedikon,,43,0,"Beruf gedruckt «Magazinier», gelesen «Magaziner»"
+1891,2,1891-einwohner-034-027,Balzarotti,Mich,Maurer,Schöneggstr,18,Aussersihl,,34,1,
+1891,3,1891-einwohner-128-027,Gut,Eman,Stadtpolizist,Neumarkt,3,Zürich,,128,1,
+1891,4,1891-berufe-392-021,Fröhlich,F,,Werdstr,26,Aussersihl,,392,1,
+1891,5,1891-einwohner-347-081,Wernli,Alb,Schlosserg.,Pflanzschulstr,9,Aussersihl,,347,1,
+1891,6,1891-einwohner-231-088,Müller,Mart,Spengler,Seilergrb,43,Zürich,,231,1,
+1891,7,1891-einwohner-286-088,Schoch,Ernst,Konditor,Rennweg,53,Zürich,1,286,1,"Zeichen vor dem Eintrag als phone_flag, wie in den übrigen Bänden"
+1891,8,1891-einwohner-099-045,Fleitz,Mor,Maurer,mittl. Forchstr,41,Hirslanden,,99,1,
+1891,9,1891-berufe-403-051,Weismann & Cie.,Isidor,,Bahnhofstr,108,Zürich,1,403,1,Rubrik Getreidehandel
+1891,10,1891-einwohner-092-039,Esposito,Jak,Handlgr.,Hohlstr,53,Aussersihl,,92,1,
+1891,11,1891-einwohner-095-070,Fellmann,Joh,Bremser,Limmatstr,75,Industriequartier,,95,1,
+1891,12,1891-einwohner-068-037,Bühler,Heinr,Schlossermstr.,Bederstr,40,Enge,,68,1,
+1891,13,1891-einwohner-288-041,Schoop,,"Handel in Seiler-, Teppich- und Tapezirerartikeln",Usteristr,7,Zürich,1,288,1,«— -Bürgin» = Schoop-Bürgin (Allianzname Bürgin); Zeichen als phone_flag
+1891,14,1891-einwohner-074-045,Corradi,Conr,Wegkn.,Wildbachstr,36,Riesbach,,74,1,Stockwerk I zwischen Hausnummer und Gemeinde richtig weggelassen
+1891,15,1891-einwohner-159-076,Huber,Maria,Part.,Altersasyl Wäldli,,Hottingen,,159,1,
+1891,16,1891-einwohner-108-090,Furrer,Marg,Wascherin,Froschaug,10,Zürich,,108,1,
+1891,17,1891-berufe-421-037,Schärer,Jak,,Freischützg,1,Aussersihl,,421,0,"Rubrik gedruckt «Metzger und Bratwurster.», gelesen «Bratwurstter.»; Allianzname Schurter richtig"
+1891,18,1891-einwohner-358-090,Wüst,Anna,,Klingenstr,9,Industriequartier,,358,1,
+1891,19,1891-einwohner-105-001,Freuler,Jost,Part.,Florastr,56,Riesbach,,105,1,
+1891,20,1891-berufe-454-085,Nater,Heinr,,Rösslig,3,Zürich,,454,1,

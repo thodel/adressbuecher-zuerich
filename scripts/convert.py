@@ -76,7 +76,7 @@ def old_map(volume: str) -> dict:
     return OLD_W if volume >= OLD_W_FROM else OLD_J if volume >= OLD_J_FROM else OLD
 
 
-OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889", "1890")
+OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889", "1890", "1891")
 KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
@@ -145,6 +145,9 @@ SECTIONS = {
     # 1890: S. 42 = 13 («Aal») bis S. 412 = 383 («Zysweiler»); S. 413 = 384 Avis; Berufe S. 426 = 387 («Abzahlungsgeschäfte»)
     # bis S. 499 = 460 («Zuckerfabrikation u. -Handel»); ab S. 500 Verzeichniss der Telephon-Abonnenten. Keine Lücke im Digitalisat.
     "1890": [("einwohner", 42, 412), ("berufe", 426, 499)],
+    # 1891: S. 23 = 13 («Aagesen») bis S. 366 = 356 («Zysweiler», darunter Avis); S. 367–378 Strassenverzeichnis;
+    # Berufe S. 379 = 371 («Abzahlungsgeschäfte») bis S. 457 = 449 («Zuckerfabrikation u. -Handel»). Keine Lücke im Digitalisat.
+    "1891": [("einwohner", 23, 366), ("berufe", 379, 457)],
     "1900": [("einwohner", 33, 534)],  # ohne Berufsregister
     # S. 30–32: Inserate; S. 570 endet mit dem «Avis» der Redaktion; S. 571–576: Inserate und Titel der II. Abteilung
     # (Berufsregister beginnt mit Spaltenseite 3); S. 689: unten Inserate (Orell Füssli), ab S. 690 Inserate, Häuser
