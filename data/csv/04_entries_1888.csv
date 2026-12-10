@@ -17239,7 +17239,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1888-einwohner-195-107,1888,195,einwohner,107,107,person,,1,Marthaler,1,,,Emilie,,,,Kravattenfabrikation,,,1,,Krautgarteng,7,,,"qwen3.8-27b, Bild 2x",high,,"— Emilie, Kravattenfabrikation, Krautgarteng. 7 Z.",Zürich,,Zürich
 1888-einwohner-196-001,1888,196,einwohner,1,1,person,,0,Marthaler,,,,Felix,,,,Landwirth,,,1,,Hinterberg,3,,,"qwen3.8-27b, Bild 2x",high,,"Marthaler, Felix, Landwirth, Hinterberg 3 F.",Zürich,,Fluntern
 1888-einwohner-196-002,1888,196,einwohner,2,2,person,,1,Marthaler,1,,,Hans Konr,,,,Güterverlader,,,1,,Schipfe,69,,,"qwen3.8-27b, Bild 2x",high,,"— Hans Konr., Güterverlader, Schipfe 69 Z.",Zürich,,Zürich
-1888-einwohner-196-003,1888,196,einwohner,3,3,person,,1,Marthaler,1,,,Heinr,,,,Schmiedmstr.,,,1,,Dorf,50,,,"qwen3.8-27b, Bild 2x",high,,"— Heinr., Schmiedmstr., Dorf 50 H.",Zürich,,
+1888-einwohner-196-003,1888,196,einwohner,3,3,person,,1,Marthaler,1,,,Heinr,,,,Schmiedmstr.,,,1,,Dorf,50,,,"qwen3.8-27b, Bild 2x",high,,"— Heinr., Schmiedmstr., Dorf 50 H.",Zürich,nb_gebiet:,Hirslanden
 1888-einwohner-196-004,1888,196,einwohner,4,4,person,,1,Marthaler,1,,,"Heinr., Sohn",,,,Schmiedmstr.,,,1,,mittl. Forchstr,50,,,"qwen3.8-27b, Bild 2x",high,,"— Heinr., Sohn, Schmiedmstr., mittl. Forchstr. 50 Hi.",Zürich,,Hirslanden
 1888-einwohner-196-005,1888,196,einwohner,5,5,person,,1,Marthaler,1,,,Jak,,,,Sekretär d. Strafhau sdirektion,,,1,,Köchlstr,9,,,"qwen3.8-27b, Bild 2x",high,,"— Jak., Sekretär d. Strafhau sdirektion, Köchlstr. 9 W.",Zürich,,Wiedikon
 1888-einwohner-196-006,1888,196,einwohner,6,6,person,,1,Marthaler,1,,,Joh,,,,Zimmermann,,,1,,Hinterbergstr,3,,,"qwen3.8-27b, Bild 2x",high,,"— Joh., Zimmermann, Hinterbergstr. 3 F.",Zürich,,Fluntern

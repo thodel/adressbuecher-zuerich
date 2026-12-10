@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1894,1,1894-berufe-568-040,Colzani,Dom,,Sterneng,27,Enge,,568,0,Allianzname «Relstab» statt gedrucktem «Rellstab»
+1894,2,1894-einwohner-379-033,Schmid,Rud,Asphaltteur,Weststr,125,Wiedikon,,379,0,Beruf «Asphaltteur» statt «Asphalteur»
+1894,3,1894-einwohner-061-019,Binder,Jak. Herm,Commis,ob. Zäune,8,Kreis I,,61,1,
+1894,4,1894-einwohner-301-053,Möckli,Heinr,mechan. Werkstätte,Seefeldstr,141,Kreis V,1,301,1,
+1894,5,1894-einwohner-125-061,Felchlin,Mart,Küfer,Zollikerstr,22,Kreis V,,125,1,
+1894,6,1894-einwohner-181-079,Hatt,Gottfr,Buchhalter,n. Beckenhofstr,32,Kreis IV,,181,1,
+1894,7,1894-einwohner-148-063,Gattiker,Joh. Ado,Schreiner,Steinalde,5,Kreis II,,148,0,Strasse «Steinalde» statt «Steinhalde»
+1894,8,1894-einwohner-236-064,Killer,Sam,Handlgr.,a. Beckenhofstr,36,Unterstrass,,236,1,
+1894,9,1894-einwohner-033-003,Ammann,Wolfg,Erdarb.,im Binz,,Kreis III,,33,1,
+1894,10,1894-einwohner-333-075,Pfister,Bertha,Möbelfarb.,Seilergrb,57,Zürich,,333,0,Beruf «Möbelfarb.» statt «Möbelarb.»
+1894,11,1894-berufe-504-056,Genhart,A,,Selnaustr,22,Zürich,1,504,1,
+1894,12,1894-einwohner-079-035,Brenner,Anna,Weberin,Dorfstr,39,Kreis IV,,79,1,
+1894,13,1894-einwohner-055-025,Berichthaus,,Buchdruckerei des Tagblattes,Zwinglipf,3,Kreis I,1,55,0,Strasse «Zwinglipf» statt «Zwinglipl.»
+1894,14,1894-einwohner-488-055,Zimmermann,Lina,Weissnäherin,Neumarkt,10,Kreis I,,488,1,
+1894,15,1894-einwohner-193-052,Heusser,Marie Emilie,Haushälterin,Tellstr,8,Kreis III,,193,1,
+1894,16,1894-einwohner-352-054,Rosenberger,Joh,Uhrmacher,Bäckerstr,55,Kreis III,,352,1,
+1894,17,1894-einwohner-383-094,Schneider,Karl,Knecht,mittl. Forchstr,66,Kreis V,,383,1,
+1894,18,1894-einwohner-424-055,Strobel,Karl,Brauer,Medikerstr,16,Kreis III,,424,1,
+1894,19,1894-einwohner-076-075,Brandenberger,Joh,Apothekergeh.,Hofstr,21,Kreis V,,76,1,
+1894,20,1894-einwohner-227-037,Kappeler,Jos,Steinhauer,Gärtnerstr,5,Kreis V,,227,1,

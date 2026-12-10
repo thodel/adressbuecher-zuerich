@@ -7,8 +7,9 @@ Jeder Eintrag bekommt ein **Gebiet** (`area`): die Spalte `district` aus scripts
 die Gemeinde. Ohne die Spalte gilt dieselbe Regel aus dem gedruckten Text:
 
 - 1859: «g» bzw. «k» an der Hausnummer → Grosse Stadt (rechts der Limmat) bzw. Kleine Stadt (links).
-- 1875, 1877–1893: die alte Gemeinde hinter der Hausnummer («Rankstrasse 77 R.» → Riesbach; Z. = Stadt Zürich).
-- 1900–1913: der Stadtkreis I–V vor der Strasse; 1914–1930: der Kreis 1–8; 1935–1945: der Kreis 1–11 (Eingemeindung 1934).
+- 1875, 1877–1894: die alte Gemeinde hinter der Hausnummer («Rankstrasse 77 R.» → Riesbach; Z. = Stadt Zürich);
+  1894 bei neueren Einträgen stattdessen «Z» und der Kreis («Röslistr. 68 ZIV» → Kreis IV).
+- 1895, 1900–1913: der Stadtkreis I–V vor der Strasse; 1914–1930: der Kreis 1–8; 1935–1945: der Kreis 1–11 (Eingemeindung 1934).
 
 Verortet wird je (Gebiet, Strasse), nie die Hausnummer: die Nummern von 1859 (g/k) und die der Ausgemeinden
 1875/1885 sind alte Nummern. Ein Treffer von Nominatim zählt nur, wenn er in einem Quartier liegt, das zum Gebiet
@@ -106,7 +107,7 @@ def norm_street(s: str) -> str:
     return s[:1].upper() + s[1:]
 
 
-KREIS_VOLS = {"1900", "1901", "1902", "1903", "1904", "1905", "1906", "1907", "1908", "1909", "1910", "1911", "1912", "1913", "1914", "1915", "1916", "1917", "1918", "1919", "1920", "1922", "1925", "1930", "1935", "1940", "1945"}  # Bände mit Stadtkreis vor der Strasse
+KREIS_VOLS = {"1895", "1900", "1901", "1902", "1903", "1904", "1905", "1906", "1907", "1908", "1909", "1910", "1911", "1912", "1913", "1914", "1915", "1916", "1917", "1918", "1919", "1920", "1922", "1925", "1930", "1935", "1940", "1945"}  # Bände mit Stadtkreis vor der Strasse
 
 def area(r: dict) -> str:
     """Gebiet des Eintrags aus Band und gedrucktem Text (siehe oben); leer, wenn nichts dasteht."""
@@ -118,7 +119,7 @@ def area(r: dict) -> str:
     if v == "1859":
         gk = re.sub(r"[^gk]", "", no)
         return {"g": "Grosse Stadt", "k": "Kleine Stadt"}.get(gk, "")
-    if v in ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889", "1890", "1891", "1892", "1893"):
+    if v in ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889", "1890", "1891", "1892", "1893", "1894"):
         i = t.rfind(no) if no else -1
         tail = t[i + len(no):] if i >= 0 else (t[t.find(st) + len(st):] if st and st in t else "")
         m = re.match(r"[\s.]*([A-ZÄÖÜ][a-zäöü]{0,11})\.?", tail)
@@ -127,7 +128,7 @@ def area(r: dict) -> str:
         i = t.find(st[:6])
         kr = r"[IV]{1,3}|1[01]|[1-9]" if int(v) >= 1934 else r"[IV]{1,3}|[1-8]"  # ab 1934 Kreise 1–11
         m = re.search(rf"(?:^|[\s,])({kr})\s*$", t[:i]) if i > 0 else None
-        if m and (v in ("1900", "1901", "1902", "1903", "1904", "1905", "1906", "1907", "1908", "1909", "1910", "1911", "1912", "1913")) == (not m.group(1).isdigit()):
+        if m and (v in ("1895", "1900", "1901", "1902", "1903", "1904", "1905", "1906", "1907", "1908", "1909", "1910", "1911", "1912", "1913")) == (not m.group(1).isdigit()):
             return "Kreis " + m.group(1)
     return ""
 

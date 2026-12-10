@@ -37,12 +37,19 @@ NACHBARN = {"1880": ("1878", "1879"), "1881": ("1879", "1880", "1882"),
             "1884": ("1882", "1883", "1885", "1886"), "1886": ("1884", "1885", "1887", "1888"),
             "1887": ("1885", "1886", "1888", "1889"), "1888": ("1886", "1887", "1889", "1890"),
             "1889": ("1887", "1888", "1890", "1891"), "1890": ("1888", "1889", "1891", "1892"),
-            "1891": ("1889", "1890", "1892", "1893"), "1892": ("1890", "1891", "1893"), "1893": ("1891", "1892")}
+            "1891": ("1889", "1890", "1892", "1893"), "1892": ("1890", "1891", "1893"), "1893": ("1891", "1892"),
+            # 1895 (10.12.2026) sieht 1893 (1894 nicht übernommen, Stichprobe 15/20), aber 1893 nicht umgekehrt: 1895 schreibt neu
+            # («Lackierer», «Gipser», «Waren»), und mit 1894/1895 als Nachbarn fielen in 1893 richtige Korrekturen weg
+            # («Oberdorfg» → «Oberdofg»).
+            "1895": ("1893",)}
 # Regeln je Band. 1880 ist mit «rubrik» und «strasse» geprüft und übernommen (7.12.2026); 1881 braucht dazu die verlesene
 # Rubrik («Speereihandlungen») und das fehlende Gebiet («34 I Hi.» als «34 I III»).
 ALLE = {"rubrik", "strasse", "rubrikname", "gebiet", "varianten"}
 REGELN = {"1880": {"rubrik", "strasse"}, "1881": ALLE, "1878": ALLE, "1879": ALLE,
-          "1884": ALLE, "1886": ALLE, "1887": ALLE, "1888": ALLE, "1889": ALLE, "1890": ALLE, "1891": ALLE, "1892": ALLE, "1893": ALLE}
+          "1884": ALLE, "1886": ALLE, "1887": ALLE, "1888": ALLE, "1889": ALLE, "1890": ALLE, "1891": ALLE, "1892": ALLE, "1893": ALLE,
+          "1895": ALLE - {"rubrikname"}}
+# Rubriknamen 1895 nicht: 1895 schreibt neu, die Regel machte aus gedrucktem «Gipser.» «Gypser.» und aus «Lackierer» «Lackirer».
+# Für 1894 (im Druck gemischt: alte Gemeinde oder «Z» mit Kreis) taugten weder das Gebiet aus der Strasse noch die Rubriknamen.
 # Gräben der Altstadt, gedruckt «-gr.»: nie zu einer «-g.» (Gasse) machen, auch wenn die Nachbarbände die Form nicht haben
 GRABEN = {"hirschengr", "seilergr", "schanzengr", "froschengr", "schutzengr", "wolfbachgr"}
 GEBIET_SHARE = 0.9       # Gebiet aus der Strasse: so viele Einträge der Strasse in den Nachbarbänden im selben Gebiet
@@ -137,9 +144,10 @@ def neighbour_fix(rows: list[dict], near_rows: list[dict], rules: set[str] = fro
     own_st, near_st = Counter(key(r["street_raw"]) for r in rows), Counter(key(r["street_raw"]) for r in near_rows)
     form_st: dict[str, Counter] = defaultdict(Counter)       # Schlüssel → gedruckte Formen in den Nachbarbänden
     area: dict[str, Counter] = defaultdict(Counter)          # Strasse → Gebiet in den Nachbarbänden
+    own_d = {r["district"] for r in rows if r["district"]}  # nur Gebiete der eigenen Art (alte Gemeinde oder Kreis, ab 1894)
     for r in near_rows:
         form_st[key(r["street_raw"])][r["street_raw"]] += 1
-        if r["district"] and r["street_raw"]:
+        if r["district"] in own_d and r["street_raw"]:
             area[key(r["street_raw"])][r["district"]] += 1
 
     idx = deletion_index(near_st)

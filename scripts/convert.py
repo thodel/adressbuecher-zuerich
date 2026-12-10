@@ -80,8 +80,12 @@ def old_map(volume: str) -> dict:
             else OLD)
 
 
-OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889", "1890", "1891", "1892", "1893")
-KREIS = {"1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
+OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "1884", "1885", "1886", "1887", "1888", "1889", "1890", "1891", "1892", "1893", "1894")
+# 1894 ist im Druck gemischt: neu aufgenommene Einträge mit «Z» und dem Kreis I–V hinter der Hausnummer («Röslistr. 68 ZIV»,
+# auch mit Stockwerk: «7 I ZV»), die übrigen noch mit der alten Gemeinde («Seestr. 54 E.», «Münsterg. 9 Z.»).
+Z_KREIS_VOLS = ("1894",)
+Z_KREIS = rf"(?:{FLOOR}\s*)?Z\s?(I{{1,3}}|IV|V)(?![a-zIV])"
+KREIS = {"1895": r"I{1,3}|IV|V", "1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
 # Kreis vor der Strasse, je nach Band (für clean_street): bis 1930 wie bisher, ab 1935 auch 9–11
@@ -159,6 +163,14 @@ SECTIONS = {
     # Sprechstationen (vom Wochenlauf den Einwohnern zugeordnet); Berufe S. 439 = 405 («Abzahlungsgeschäfte») bis S. 527 = 493
     # («Zuckerfabrikation u. -Handel»). Keine Lücke im Digitalisat.
     "1893": [("einwohner", 25, 424), ("berufe", 439, 527)],
+    # 1894: S. 27 = 1 («Aal») bis S. 493 = 467 («Zwyssig»); S. 494 Avis, S. 495–500 Inserate; Berufe S. 501 = 471
+    # («Abzahlungsgeschäfte») bis S. 594 = 564 («Zuckerfabrikation u. -Handel»); ab S. 595 Strassenverzeichnis.
+    # Nicht übernommen (10.12.2026): Stichprobe 15/20 (data/review/weekly_1894.csv); die Bereiche stimmen.
+    # "1894": [("einwohner", 27, 493), ("berufe", 501, 594)],
+    # 1895: S. 31 = 1 («Abart») bis S. 563 = 533 («Zwysig»); S. 564 Avis, S. 565–568 Inserate, S. 569–582 Telephon-Abonnenten
+    # und Behörden (vom Wochenlauf bis S. 570 den Einwohnern zugeordnet); Berufe S. 585 = 537 («Abzahlungsgeschäfte») bis
+    # S. 684 = 636 («Zugjalousienfabrikation»). Kreis I–V vor der Strasse wie 1900.
+    "1895": [("einwohner", 31, 563), ("berufe", 585, 684)],
     "1900": [("einwohner", 33, 534)],  # ohne Berufsregister
     # S. 30–32: Inserate; S. 570 endet mit dem «Avis» der Redaktion; S. 571–576: Inserate und Titel der II. Abteilung
     # (Berufsregister beginnt mit Spaltenseite 3); S. 689: unten Inserate (Orell Füssli), ab S. 690 Inserate, Häuser
@@ -346,9 +358,14 @@ def kreis_from_text(volume: str, text: str, street: str) -> tuple[str, str]:
     return (m.group(1), "") if m else ("", "")
 
 
-def old_number(no: str, old: dict = OLD) -> str:
-    """Hausnummer bis 1893 ohne Stockwerk und Gemeinde dahinter: «433 II A» → «433», «26 III» → «26», «68a» bleibt."""
+def old_number(no: str, old: dict = OLD, z_kreis: bool = False) -> str:
+    """Hausnummer bis 1894 ohne Stockwerk und Gemeinde dahinter: «433 II A» → «433», «26 III» → «26», «68a» bleibt;
+    1894 auch ohne den Kreis: «18 ZIII» → «18», «7 I ZV» → «7»."""
     no = no.strip()
+    if z_kreis:
+        m = re.fullmatch(rf"(.*?\d\s?[a-z]?)\s*{Z_KREIS}\.?", no)
+        if m:
+            return m.group(1)
     m = re.fullmatch(rf"(.*?\d\s?[a-z]?)(?:\s+{FLOOR}\.?)?(?:\s+([A-ZÄÖÜ][a-zäöü]{{0,3}})\.?)?", no)
     if not m or (m.group(2) and m.group(2) not in old) or m.group(1) == no:
         return no
@@ -367,6 +384,14 @@ def district(volume: str, r: dict, number: str, kreis: str) -> str:
                 return name
         return ""
     if volume in OLD_VOLS:
+        if volume in Z_KREIS_VOLS:  # 1894: «ZIII», «Z III.», «I ZV» → Kreis
+            m = re.fullmatch(Z_KREIS, d)
+            if m:
+                return f"Kreis {m.group(1)}"
+            i = r["text"].rfind(number) if number else -1
+            m = re.match(rf"[\s.]*{Z_KREIS}", r["text"][i + len(number):]) if i >= 0 else None
+            if m:
+                return f"Kreis {m.group(1)}"
         d = re.sub(rf"^{FLOOR}\s+", "", d).strip(" .")
         old = old_map(volume)
         if d in old:
@@ -471,7 +496,7 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
             continue
         building_no = r["building_no"]
         if volume in OLD_VOLS:  # «26 III», «26 III Z»: Stockwerk und alte Gemeinde gehören nicht zur Hausnummer (bis 1893)
-            building_no = old_number(building_no, old_map(volume))
+            building_no = old_number(building_no, old_map(volume), volume in Z_KREIS_VOLS)
         street, number = clean_street(r["street"], building_no, kreis=int(volume) >= 1893 and volume not in OLD_VOLS,
                                       kreis_rx=KREIS_LEAD_1934 if int(volume) >= 1934 else KREIS_LEAD_OLD)
         kreis, printed_no = kreis_from_text(volume, r["text"], street)

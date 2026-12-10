@@ -65,6 +65,12 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
 - **1892** und **1893** übernommen am 9.12.2026 (Stichprobe 17/20 und 19/20; mit dem Abgleich). 1892: Seitenbereiche des Wochenlaufs
   stimmen, neu «Wo.» = Wollishofen; auf S. 485 zwölf erfundene Einträge. 1893: Wochenlauf hatte die Einwohner bis S. 434, S. 425–435 sind
   das Telefonverzeichnis (berichtigt auf 25–424).
+- **1894** nicht übernommen am 10.12.2026 (Stichprobe 15/20, `data/review/weekly_1894.csv`, mit dem Abgleich gegen 1892/1893/1895).
+  Im Druck gemischt: «Z» + Kreis hinter der Hausnummer oder die alte Gemeinde; `convert.py` kann beides (`Z_KREIS_VOLS`), der Eintrag in
+  `SECTIONS` ist auskommentiert. Seitenbereiche des Wochenlaufs stimmen (Einwohner 27–493, Berufe 501–594). Offen: Neulesung (Gemini) oder
+  weitere Regeln; die Lesung liegt auf tei (`full/zurich1894`).
+- **1895** übernommen am 10.12.2026 (Stichprobe 19/20; Abgleich nur gegen 1893, ohne Rubriknamen und Gebiet). Wochenlauf hatte die
+  Einwohner bis S. 570; S. 569–582 sind Telefonverzeichnis und Behörden (berichtigt auf 31–563). Kreis I–V vor der Strasse wie 1900.
 - Danach Strom A 1921–1944, sobald der cron auf `--years 1877-1944` steht (siehe oben).
 
 ## Ablauf
