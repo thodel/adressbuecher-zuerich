@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1898,1,1898-einwohner-464-042,Roth,Elis,Part.,Wolfbachstr,9,Kreis V,,464,1,
+1898,2,1898-einwohner-639-069,Zehnder,Karl,Buchhalter,Zähringerstr,24,Kreis I,,639,1,
+1898,3,1898-einwohner-504-060,Schneider,Elise,Feinglätterei,Gemeindeststr,43,Kreis V,,504,0,Strasse «Gemeindeststr» statt «Gemeindestr.»
+1898,4,1898-einwohner-145-064,Ehrismann,Rud,Schreiner,Hegibachstr,86,Kreis V,,145,1,
+1898,5,1898-einwohner-192-016,Gentsch,Ad,Handlgr.,Hohlstr,46,Kreis III,,192,1,
+1898,6,1898-einwohner-455-076,Rief,Andr,Küfer,Kasernenstr,75,Kreis III,,455,1,
+1898,7,1898-einwohner-178-096,Fritz,Karl,Glaser,Pfingstweidstr,7,Kreis III,,178,1,
+1898,8,1898-einwohner-301-041,Keller,Aug. Sam,Schreiner,Nebelbach,35,Kreis V,,301,1,
+1898,9,1898-berufe-692-033,Billeter,,,Ottenweg,29,Kreis V,,692,1,
+1898,10,1898-einwohner-354-053,Lindheimer,Herm,Kaufm.,Wasserwerkstr,13,Kreis IV,,354,1,
+1898,11,1898-einwohner-468-034,Rüegg,Gottl,Zimmerer,Birmensdorferstr,206,Kreis III,,468,1,
+1898,12,1898-einwohner-319-009,Köhler,Karl,Musiker,Hohlstr,44,Kreis III,,319,1,
+1898,13,1898-einwohner-181-003,Fügistaller,Kasp. Leonz,Handlanger,Rigristr,13,Kreis IV,,181,0,"Familienname «Fügistaller» statt «Füglistaller», Strasse «Rigristr» statt «Rigistr.»"
+1898,14,1898-einwohner-431-050,Papagni,Nicola,Wirt,Brauerstr,18,Kreis III,,431,1,
+1898,15,1898-berufe-735-071,Schenkel,Hans Jak,,Lurey,5,Kreis V,,735,1,
+1898,16,1898-einwohner-211-042,Gruhmamn,Rich,Spengler,Gletscherstr,8,Kreis V,,211,0,Familienname «Gruhmamn» statt «Gruhmann»
+1898,17,1898-einwohner-158-019,Fehr,Elis,Weissnäherin,Zweierstr,120,Kreis III,,158,1,
+1898,18,1898-einwohner-240-003,Hausmann,Wilh,Musik.-Idlr.,Venedigstr,5,Kreis II,,240,0,Beruf «Musik.-Idlr.» statt «Musik.-Hdlr.»
+1898,19,1898-berufe-678-041,Ruckstuhl,E,,Bahnhofbrücke,,Kreis I,,678,1,
+1898,20,1898-einwohner-079-044,Blickle,Karl,Handlgr.,Dienerstr,16,Kreis III,,79,1,

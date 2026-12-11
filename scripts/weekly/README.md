@@ -73,6 +73,10 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   Einwohner bis S. 570; S. 569–582 sind Telefonverzeichnis und Behörden (berichtigt auf 31–563). Kreis I–V vor der Strasse wie 1900.
 - **1896** übernommen am 10.12.2026 (Stichprobe 19/20; Abgleich gegen 1893 und 1895, ohne Rubriknamen). Wochenlauf hatte die
   Einwohner bis S. 647; S. 615–639 sind Avis, Inserate, Telefonverzeichnis und Titel (berichtigt auf 32–614, Berufe ab S. 640).
+- **1897** und **1898** übernommen am 11.12.2026 (Stichproben 17/20 und 16/20; Abgleich gegen die zwei Bände davor und 1900, ohne
+  Rubriknamen). 1897: Seitenbereiche des Wochenlaufs stimmen. 1898: Einwohner bis S. 649 (Wochenlauf bis 657), Berufe S. 656–779;
+  S. 769–779 (Wirtschaften bis Schluss) hielt qwen für Einwohner, sie sind wie S. 660 nicht gelesen (nachlesen, z. B. mit Gemini).
+  Die Lesungen lagen auf tei unter `/home/dh/adressbuch_qwen/full/`; der Forschungsspeicher `/mnt/wbkolleg_dh_1` war nicht eingehängt.
 - Danach Strom A 1921–1944, sobald der cron auf `--years 1877-1944` steht (siehe oben).
 
 ## Ablauf

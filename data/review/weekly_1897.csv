@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1897,1,1897-berufe-730-050,Straetz,,,unt. Zäune,3 u. 13,Kreis I,,730,1,
+1897,2,1897-einwohner-467-091,Rosenberger,Heinr,Dienstk.,Badenerstr,127,Kreis III,,467,0,Beruf «Dienstk.» statt «Dienstkn.»
+1897,3,1897-einwohner-334-053,Kündig,Rud,Sattler,Spiegelg,9,Kreis I,,334,1,
+1897,4,1897-berufe-729-074,Blaser,C,(J. Lavater's Nachf.),unt. Zünne,19,Kreis I,1,729,0,Strasse «unt. Zünne» statt «unt. Zäune»; Unterrubrik «Natürliche.» als Rubrik
+1897,5,1897-einwohner-191-096,Gassmann,Jacq,Damenkonfektion,Schanzengraben,17 u. 19,Kreis II,1,191,1,
+1897,6,1897-berufe-758-022,Weckerle,Gustav,,Rosengartenquartier Stauffacherstr,,Kreis III,,758,1,gedruckt ohne Hausnummer
+1897,7,1897-berufe-708-039,Roedl,L,,Seebahnstr,121,Kreis III,1,708,1,
+1897,8,1897-einwohner-456-024,Reimann,Jos. Nikl. Ferd,Fabrikarb.,Schrenneng,1,Kreis III,,456,1,
+1897,9,1897-einwohner-232-035,Hamen,Paul,,Weinbergstr,,Kreis IV,,232,1,«Villa Rosenheim» nur im Text
+1897,10,1897-einwohner-543-055,Spuhler,Herm,Eilgutsptter,Culmannstr,16,Kreis IV,,543,0,Beruf «Eilgutsptter» statt «Eilgutspetter»
+1897,11,1897-einwohner-399-076,Mon,Vioz,Wagner,Konradstr,39,Kreis III,,399,1,"Vorname «Vioz.»: so sieht der beschädigte Druck aus (gemeint «Vinz.»), als korrekt gezählt"
+1897,12,1897-berufe-669-009,Meyer,C,Geburtshülfe u. Frauenkrankh.,Bahnhofstr,40,Kreis I,1,669,1,
+1897,13,1897-einwohner-055-092,Bär,Alb,Lok.-Führer,Tellstr,38,Kreis III,,55,1,
+1897,14,1897-einwohner-410-010,Müller,Jak. Leonz,Tramkutscher,Korneliusstr,9,Kreis V,,410,1,
+1897,15,1897-einwohner-047-024,Atkinson,William R. Tindal,Pfarrer d. engl. Kirche,Freiestr,167,Kreis V,,47,1,
+1897,16,1897-einwohner-493-019,Scherer,Franz,Kaufm.,Seefeldstr,102,Kreis V,,493,1,
+1897,17,1897-einwohner-223-028,Güttinger,Kath,Part.,Sonneggstr,5,Kreis IV,,223,1,
+1897,18,1897-einwohner-521-075,Schurter,Jak,Fabrikarb.,Neug,298,Kreis III,,521,1,
+1897,19,1897-einwohner-355-068,Lienhard,J. Konr,Schriftsetzer,Wagnerg,14,Kreis V,,355,1,
+1897,20,1897-einwohner-531-021,Senn,Eman,Kaufm.,Selnaustr,20,Kreis I,,531,1,

@@ -85,7 +85,7 @@ OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "188
 # auch mit Stockwerk: «7 I ZV»), die übrigen noch mit der alten Gemeinde («Seestr. 54 E.», «Münsterg. 9 Z.»).
 Z_KREIS_VOLS = ("1894",)
 Z_KREIS = rf"(?:{FLOOR}\s*)?Z\s?(I{{1,3}}|IV|V)(?![a-zIV])"
-KREIS = {"1895": r"I{1,3}|IV|V", "1896": r"I{1,3}|IV|V", "1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
+KREIS = {"1895": r"I{1,3}|IV|V", "1896": r"I{1,3}|IV|V", "1897": r"I{1,3}|IV|V", "1898": r"I{1,3}|IV|V", "1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
 # Kreis vor der Strasse, je nach Band (für clean_street): bis 1930 wie bisher, ab 1935 auch 9–11
@@ -175,6 +175,14 @@ SECTIONS = {
     # und Sprechstationen (vom Wochenlauf den Einwohnern zugeordnet, bis S. 647); Berufe S. 640 = 3 («Abzahlungsgeschäfte»)
     # bis S. 751 = 114 («Zugjalousienfabrikation»). Kreis I–V vor der Strasse wie 1895.
     "1896": [("einwohner", 32, 614), ("berufe", 640, 751)],
+    # 1897: S. 34 = 1 («Abarbanell») bis S. 655 («Zyma»); S. 656–663 Inserate und Titel der II. Abteilung; Berufe S. 664
+    # («Abzahlungsgeschäfte») bis S. 780 = 119 («Zugjalousienfabrikation»). Die Bereiche des Wochenlaufs stimmen.
+    "1897": [("einwohner", 34, 655), ("berufe", 664, 780)],
+    # 1898: S. 30 («Abarbanell») bis S. 649 («Zweifel» … Avis der Redaktion); S. 650–655 Inserate und Titel (S. 650–652 vom
+    # Wochenlauf den Einwohnern zugeordnet und gelesen, hier ausgelassen); Berufe S. 656 («Abzahlungsgeschäfte») bis S. 779 = 126
+    # («Zugjalousienfabrikation»). Nicht gelesen: S. 769–779 (Wirtschaften «Kasino Aussersihl» bis Schluss; der Wochenlauf
+    # hielt die Namenlisten für Einwohner) und S. 660 (Aerzte, ohne Lesung).
+    "1898": [("einwohner", 30, 649), ("berufe", 656, 779)],
     "1900": [("einwohner", 33, 534)],  # ohne Berufsregister
     # S. 30–32: Inserate; S. 570 endet mit dem «Avis» der Redaktion; S. 571–576: Inserate und Titel der II. Abteilung
     # (Berufsregister beginnt mit Spaltenseite 3); S. 689: unten Inserate (Orell Füssli), ab S. 690 Inserate, Häuser
