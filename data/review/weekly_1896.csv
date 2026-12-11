@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1896,1,1896-einwohner-078-072,Bleuler,Maria,Schneiderin,Steinwiesstr,3,Kreis V,,78,1,
+1896,2,1896-einwohner-196-015,Granz,Jos,Zeichner,Sihlstr,99,Kreis I,,196,1,
+1896,3,1896-einwohner-343-057,Maag,Ado,Buchbinder,Wagnerg,11,Kreis V,,343,1,
+1896,4,1896-einwohner-181-097,Gehring,Sus,Part.,Börsenstr,10,Kreis I,,181,1,
+1896,5,1896-einwohner-555-041,Vogel,Joh. Heinr,Maschinist,Bederstr,35,Kreis II,,555,1,
+1896,6,1896-einwohner-284-039,Kaufmann,Julia,Part.,Kappelerg,11,Kreis I,,284,1,
+1896,7,1896-einwohner-466-073,Schlachter,Jul,Schmied,Langstr,118,Kreis III,,466,1,
+1896,8,1896-berufe-728-112,Müller,Christine,,Müllerstr,48,Kreis III,,728,1,
+1896,9,1896-berufe-722-031,Kistner,Rich,,Niederdorfstr,5,Kreis I,,722,1,
+1896,10,1896-berufe-722-084,Müller,Jak,,Badenerstr,37,Kreis III,,722,1,
+1896,11,1896-einwohner-262-011,Hübscher,Konr,Erdarb.,Quellenstr,20,Kreis III,,262,1,
+1896,12,1896-einwohner-214-027,Hafner,Bertha,Hebamme,Kramerstr,7,Kreis III,,214,1,
+1896,13,1896-einwohner-265-095,Hunziker,Maria,Fabrikarbeit.,Leimbach,46,Kreis II,,265,1,
+1896,14,1896-einwohner-372-021,Messikommer,Heinr,Antiquar,Schipfe,8,Kreis I,,372,1,"Wohnadresse (I Schipfe 8) in den Feldern, Geschäft I Storchengasse 23 nur im Text"
+1896,15,1896-einwohner-128-034,Dinkel,Jak,Confiserie.,Militärstr,111,Kreis III,,128,1,"gedruckt «Confiserie,,»"
+1896,16,1896-einwohner-409-020,Palaz,Charles,Buchhltr.,Peterhofst,5,Kreis I,,409,1,
+1896,17,1896-berufe-662-015,Kielholz,Arth,,Bahnhofstr,85,Kreis I,,662,1,
+1896,18,1896-einwohner-340-029,Lotz,Heinr,Kaufmann,Stokerstr,25,Kreis II,,340,0,Strasse «Stokerstr» statt «Stockerstr.» (qa_flags street_rare)
+1896,19,1896-einwohner-491-003,Schütz,Alb,Schreiner,Neumarkt,24,Kreis I,,491,1,
+1896,20,1896-einwohner-259-074,Huber,Jos. Mart,Taglöhner,Rangierstr,66,Kreis III,,259,1,

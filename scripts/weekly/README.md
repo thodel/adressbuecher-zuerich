@@ -71,6 +71,8 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   weitere Regeln; die Lesung liegt auf tei (`full/zurich1894`).
 - **1895** übernommen am 10.12.2026 (Stichprobe 19/20; Abgleich nur gegen 1893, ohne Rubriknamen und Gebiet). Wochenlauf hatte die
   Einwohner bis S. 570; S. 569–582 sind Telefonverzeichnis und Behörden (berichtigt auf 31–563). Kreis I–V vor der Strasse wie 1900.
+- **1896** übernommen am 10.12.2026 (Stichprobe 19/20; Abgleich gegen 1893 und 1895, ohne Rubriknamen). Wochenlauf hatte die
+  Einwohner bis S. 647; S. 615–639 sind Avis, Inserate, Telefonverzeichnis und Titel (berichtigt auf 32–614, Berufe ab S. 640).
 - Danach Strom A 1921–1944, sobald der cron auf `--years 1877-1944` steht (siehe oben).
 
 ## Ablauf
