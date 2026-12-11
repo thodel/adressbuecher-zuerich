@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1899,1,1899-einwohner-242-059,Hasler,Jos. Ant,Schreiner,Weberg,6,Kreis III,,242,1,
+1899,2,1899-einwohner-096-007,Bosshard,Barb,Weissnäherin,Bienenstr,5,Kreis III,,96,1,
+1899,3,1899-einwohner-371-048,Luternauer,Rud,Ingenieur,Linthescherg,21,Kreis I,,371,1,
+1899,4,1899-einwohner-428-038,Naschbauer,Karl,Schlosser,Bäckerstr,37,Kreis III,,428,1,
+1899,5,1899-einwohner-137-052,Diener,Albertine,Part.,Seestr,125,Kreis II,,137,1,
+1899,6,1899-einwohner-336-091,Krempel,Friedr,Maler,Schipfe,26,Kreis I,,336,1,
+1899,7,1899-berufe-777-016,"Siber, Brennwald & Co.",,,Thalg,14,Kreis I,,777,1,"Rubrik «Rohseide und Seidenabfälle», Unterrubrik «Agentur und Kommission»"
+1899,8,1899-einwohner-237-055,Hangartner,Franz,Weinreisender,Predigerg,15,Kreis I,,237,1,
+1899,9,1899-einwohner-131-058,Dändliker,Elis,Part.,Oberdorfstr,17,Kreis I,,131,1,
+1899,10,1899-berufe-714-032,Schmid,Eugen,,Kreuzplatz,2,Kreis V,1,714,1,
+1899,11,1899-berufe-725-040,Helbling & Co.,G,"Fabrik Küsnacht a. Z., Ausstellung:",Stadelhoferplatz,18,Kreis I,1,725,1,"Zusatz «Fabrik Küsnacht a. Z., Ausstellung:» steht als Beruf; Text und Adresse wie gedruckt"
+1899,12,1899-einwohner-338-035,Kübert,Louis,Coiffeur,Predigerpl,40,Kreis I,,338,1,
+1899,13,1899-einwohner-142-044,Dorpf,Virgil,Commis,Badenerstr,66,Kreis III,,142,0,Familienname «Dorpf» statt «Dorpff»
+1899,14,1899-einwohner-418-070,Müller,Kasp,Liegenschaftenagentur,Zähringerstr,23,Kreis I,,418,1,
+1899,15,1899-einwohner-294-054,Ilg,Max Viktor,Commis,Sternenstr,14,Kreis II,,294,1,
+1899,16,1899-einwohner-267-011,Hofmann,A,Etuis- u. Cartonnagefbk.,Klingenstr,23,Kreis III,1,267,0,"Verweiszeile über dem Eintrag als «Hofmann v. Hoffmann.» statt «Hofmann u. Hoffmann.» (heading); Geschäft III Ankerstr. 16, Wohnung III Klingenstr. 23: Wohnung als Adresse, wie 1900"
+1899,17,1899-einwohner-666-064,Zollinger,Heinr,Badgehülfe,Weststr,17,Kreis III,,666,1,
+1899,18,1899-einwohner-062-048,Baumann,Luise,Vorgängerin,Zelgstr,37,Kreis III,,62,1,
+1899,19,1899-einwohner-583-008,Suter,Georg,Gärtner,Florhofg,8,Kreis I,,583,1,
+1899,20,1899-einwohner-342-050,Kündig,Aug,a. Geschäftsagent,Brandschenkestr,40,Kreis I,,342,1,

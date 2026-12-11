@@ -77,6 +77,9 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   Rubriknamen). 1897: Seitenbereiche des Wochenlaufs stimmen. 1898: Einwohner bis S. 649 (Wochenlauf bis 657), Berufe S. 656–779;
   S. 769–779 (Wirtschaften bis Schluss) hielt qwen für Einwohner, sie sind wie S. 660 nicht gelesen (nachlesen, z. B. mit Gemini).
   Die Lesungen lagen auf tei unter `/home/dh/adressbuch_qwen/full/`; der Forschungsspeicher `/mnt/wbkolleg_dh_1` war nicht eingehängt.
+- **1899** übernommen am 11.12.2026 (Stichprobe 18/20; Abgleich gegen 1897, 1898, 1900 und 1901, ohne Rubriknamen). Seitenbereiche
+  des Wochenlaufs stimmen (Einwohner S. 33–671, Berufe S. 679–807). Damit ist das Fenster 1877–1899 gelesen; offen bleibt 1894
+  (Stichprobe 15/20, nicht übernommen).
 - Danach Strom A 1921–1944, sobald der cron auf `--years 1877-1944` steht (siehe oben).
 
 ## Ablauf

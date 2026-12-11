@@ -48,14 +48,17 @@ NACHBARN = {"1880": ("1878", "1879"), "1881": ("1879", "1880", "1882"),
             "1896": ("1893", "1895"),
             # 1897 und 1898 (11.12.2026): je die zwei Bände davor und 1900 danach; die Vorgänger sehen die neuen Bände nicht
             # (wie bei 1895/1896: sie kämen vorher an die Reihe und sähen sie unberichtigt).
-            "1897": ("1895", "1896", "1900"), "1898": ("1896", "1897", "1900")}
+            "1897": ("1895", "1896", "1900"), "1898": ("1896", "1897", "1900"),
+            # 1899 (11.12.2026): die zwei Bände davor, 1900 und 1901 danach; 1897/1898 sehen 1899 nicht (wie oben).
+            "1899": ("1897", "1898", "1900", "1901")}
 # Regeln je Band. 1880 ist mit «rubrik» und «strasse» geprüft und übernommen (7.12.2026); 1881 braucht dazu die verlesene
 # Rubrik («Speereihandlungen») und das fehlende Gebiet («34 I Hi.» als «34 I III»).
 ALLE = {"rubrik", "strasse", "rubrikname", "gebiet", "varianten"}
 REGELN = {"1880": {"rubrik", "strasse"}, "1881": ALLE, "1878": ALLE, "1879": ALLE,
           "1884": ALLE, "1886": ALLE, "1887": ALLE, "1888": ALLE, "1889": ALLE, "1890": ALLE, "1891": ALLE, "1892": ALLE, "1893": ALLE,
           "1895": ALLE - {"rubrikname"}, "1896": ALLE - {"rubrikname"},
-          "1897": ALLE - {"rubrikname"}, "1898": ALLE - {"rubrikname"}}
+          "1897": ALLE - {"rubrikname"}, "1898": ALLE - {"rubrikname"},
+          "1899": ALLE - {"rubrikname"}}
 # Rubriknamen 1896 nicht: gegen 1895 allein würde «Metalldreherei.» zu «Metalldreherci.» (Lesefehler von 1895), gegen 1893
 # und 1895 «b) Natur-(Laien-) Aerzte.» zu «b) Natur- (Laie n-) Ärzte.». Richtig wären «Kunstmler.» → «Kunstmaler» (40 Einträge)
 # und «Parquetbodenwiche.» → «Parquetbodenwichse.» gewesen; sie bleiben, wie gelesen.
