@@ -30,7 +30,7 @@ den Wochenlauf fort, den `README.md` beschreibt. Zeiten in MEZ. Nie einen Schlü
       - bis 1892: alte Gemeinde hinter der Hausnummer, wie 1875/1885;
       - 1893–1913: Kreis I–V als römische Zahl vor der Strasse, wie 1900;
       - ab 1913/1914: Kreis 1–8, ab 1934 mehr Kreise.
-      Ab 1925 steht der Allianzname in Klammern (`ALLIANCE_PAREN_FROM`).
+      Ab 1923 steht der Allianzname in Klammern (`ALLIANCE_PAREN_FROM`; 1922 noch nicht).
       **Abgleich mit den Nachbarbänden** (seit 8.12.2026 für jeden Band, `scripts/nachbarbaende.py`):
       - den Band in `NACHBARN` eintragen, mit bis zu zwei übernommenen Bänden davor und danach
         (z. B. `"1891": ("1889", "1890")`), und in `REGELN` mit `ALLE`; neue Einträge ans Ende der

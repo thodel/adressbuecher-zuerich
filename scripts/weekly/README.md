@@ -81,6 +81,14 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   des Wochenlaufs stimmen (Einwohner S. 33–671, Berufe S. 679–807). Damit ist das Fenster 1877–1899 gelesen; offen bleibt 1894
   (Stichprobe 15/20, nicht übernommen).
 - Danach Strom A 1921–1944, sobald der cron auf `--years 1877-1944` steht (siehe oben).
+- **1923** übernommen am 12.12.2026 (Stichprobe 18/20; Abgleich gegen 1922 und 1925, ohne Rubriknamen). Seitenbereiche des
+  Wochenlaufs stimmen (Einwohner S. 33–864, Berufe S. 873–1084). Der Allianzname steht schon 1923 in Klammern
+  (`ALLIANCE_PAREN_FROM = 1923`; 1924 am Bild prüfen).
+- **1921** nicht übernommen am 12.12.2026 (Stichprobe 15/20, `data/review/weekly_1921.csv`; Seitenbereiche stimmen: Einwohner
+  S. 27–714, Berufe S. 723–956). Offen: Neulesung (Gemini) oder eine Regel für Vornamen, die das Modell als Allianznamen
+  ablegt («— Ludwig, Gärtnermeister»; in jedem Band einige hundert Zeilen).
+- 1921 und 1923 liegen auf tei nur unter `/home/dh/adressbuch_qwen/full/zurich<Jahr>/`, nicht auf dem Share
+  (`/mnt/wbkolleg_dh_1/tei/adressbuch_qwen/full/`): von dort holen.
 
 ## Ablauf
 

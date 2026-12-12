@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1923,1,1923-einwohner-682-041,Schuler,Bernhard,Lithograph,Badenerstr,352,Kreis 4,,682,1,
+1923,2,1923-berufe-930-053,Sander,Wilh,,Seefeldstr,17,Kreis 8,1,930,1,
+1923,3,1923-einwohner-597-041,Reichen,Samuel,Taglöhner,Kapfsteig,56,Kreis 7,,597,1,
+1923,4,1923-einwohner-429-027,Krüger,Karl,Bauschlosser,Seilergrbn,47,Kreis 1,,429,1,
+1923,5,1923-einwohner-727-050,Stehli,Robert R,Seidenfabrikant,Seefeldquai,43,Kreis 8,1,727,1,
+1923,6,1923-einwohner-705-015,Sigg,Theodor,Kaufm.,Weinbergstr,113,Kreis 6,,705,1,
+1923,7,1923-einwohner-744-108,Studer,Alphons P,Fuhrhalt.,Röslistr,50,Kreis 6,1,744,1,
+1923,8,1923-einwohner-063-035,Bammert,Rosine C,Einlegerin,Casinostr,7,Kreis 7,,63,1,
+1923,9,1923-einwohner-111-092,Boner,Karl,Telegraphist,Badenerstr,79,Kreis 4,,111,1,
+1923,10,1923-berufe-915-031,Döbler,Chr,,Beateng,15,Kreis 1,,915,1,
+1923,11,1923-einwohner-675-025,Schoch,Josef J,Färberhdlgr.,Matteng,29,Kreis 5,,675,1,
+1923,12,1923-berufe-1010-009,Uhlig,Walter,,Limmatquai,62,Kreis 1,1,1010,1,
+1923,13,1923-einwohner-594-032,Rau,Walter H,Steindrucker,Habsburgstrasse,21,Kreis 6,,594,1,
+1923,14,1923-berufe-1003-005,Kuhn,C,,Spitalgasse,14,Kreis 1,,1003,1,
+1923,15,1923-berufe-1078-096,Nievergelt,Rud,,Wildbachstr,42,Kreis 8,,1078,1,
+1923,16,1923-einwohner-623-052,Rüegg,Louise,Bureauangest.,Dufourstr,148,Kreis 8,,623,1,
+1923,17,1923-einwohner-612-041,Romajore,Mathilde,Spezeriehandlung,Müllerstrasse,91,Kreis 4,,612,0,"Vorname «Mathilde» statt «Mathilda», Beruf «Spezeriehandlung» statt «Spezereihandlung»"
+1923,18,1923-berufe-994-140,Vonesch,S,,Birmensdorferstrasse,252,Kreis 3,,994,0,Rubrik «Vereinigte Zürcher Molkereien» (unterstrichener Firmenname) statt der Rubrik der Milchhändler
+1923,19,1923-einwohner-481-011,Mangold,Ernst,Zivilingenieur,Feldeggstr,46,Kreis 8,,481,1,
+1923,20,1923-einwohner-370-076,Jauch,Franz H,Zimmermann,Asylstr,92,Kreis 7,,370,1,

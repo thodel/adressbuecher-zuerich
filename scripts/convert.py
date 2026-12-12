@@ -85,7 +85,7 @@ OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "188
 # auch mit Stockwerk: «7 I ZV»), die übrigen noch mit der alten Gemeinde («Seestr. 54 E.», «Münsterg. 9 Z.»).
 Z_KREIS_VOLS = ("1894",)
 Z_KREIS = rf"(?:{FLOOR}\s*)?Z\s?(I{{1,3}}|IV|V)(?![a-zIV])"
-KREIS = {"1895": r"I{1,3}|IV|V", "1896": r"I{1,3}|IV|V", "1897": r"I{1,3}|IV|V", "1898": r"I{1,3}|IV|V", "1899": r"I{1,3}|IV|V", "1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1922": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
+KREIS = {"1895": r"I{1,3}|IV|V", "1896": r"I{1,3}|IV|V", "1897": r"I{1,3}|IV|V", "1898": r"I{1,3}|IV|V", "1899": r"I{1,3}|IV|V", "1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1921": r"[1-8]", "1922": r"[1-8]", "1923": r"[1-8]", "1925": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
 # Kreis vor der Strasse, je nach Band (für clean_street): bis 1930 wie bisher, ab 1935 auch 9–11
@@ -223,7 +223,14 @@ SECTIONS = {
     "1919": [("einwohner", 33, 700), ("berufe", 709, 926)],
     # nach dem Zeitfenster von «Vernetzte Schweiz»; Grenzen aus den Kolumnentiteln, von Hand geprüft
     "1920": [("einwohner", 31, 716), ("berufe", 717, 953)],
+    # 1921 (Wochenlauf Strom A): S. 27 «Abart» bis S. 714 = 688 («Zysset-Maier»); S. 715–722 Inserate und Titel; Berufe
+    # S. 723 = 3 («Abfälle») bis S. 956 = 236 («Zwiebeln und Knoblauch»). Die Bereiche des Wochenlaufs stimmen.
+    # Nicht übernommen (12.12.2026): Stichprobe 15/20 (data/review/weekly_1921.csv).
+    # "1921": [("einwohner", 27, 714), ("berufe", 723, 956)],
     "1922": [("einwohner", 23, 726), ("berufe", 727, 956)],
+    # 1923: S. 33 «Abächerli» bis S. 864 = 832 («Zysset»); S. 865–872 Inserate und Titel; Berufe S. 873 = 3 («Abfälle»)
+    # bis S. 1084 = 214 («Zwiebeln und Knoblauch»). Die Bereiche des Wochenlaufs stimmen.
+    "1923": [("einwohner", 33, 864), ("berufe", 873, 1084)],
     "1925": [("einwohner", 33, 910), ("berufe", 911, 1132)],
     "1930": [("einwohner", 42, 1072), ("berufe", 1073, 1303)],  # S. 1304–1306: Inserate und Titel, ab S. 1307 das Häuserverzeichnis
     "1935": [("einwohner", 35, 1190), ("berufe", 1191, 1439)],  # S. 34: Inserat «La Suisse»; ab S. 1440 Inserate, Titel, Häuserverzeichnis
@@ -234,10 +241,10 @@ SECTIONS = {
     # und Erläuterungen zum Branchenregister; S. 1624: Inserate, ab S. 1625 das Strassenverzeichnis
     "1945": [("einwohner", 29, 1395), ("berufe", 1399, 1623)],
 }
-# Ab 1925 steht der Allianzname (Frauenname) in Klammern nach dem Vornamen: «Huber, Rudolf (Glanzmann), …»,
+# Ab 1923 (1924 nicht geprüft, bis 12.12.2026 stand hier 1925) steht der Allianzname (Frauenname) in Klammern nach dem Vornamen: «Huber, Rudolf (Glanzmann), …»,
 # nicht mehr am Familiennamen («Hirt-Guyer»). Das Modell legte ihn mal in origin, mal in den Vornamen, mal
 # als Familiennamen ab; er wird darum aus der gedruckten Zeile genommen. «(gesch. Peter)» bleibt Zivilstand.
-ALLIANCE_PAREN_FROM = 1925
+ALLIANCE_PAREN_FROM = 1923
 ALLIANCE_PAREN = re.compile(r"^[\s—–*☎§-]*(?:[^,(]+,\s*)?[^,(]*?\(([A-ZÄÖÜ][\wäöüéèçàô'’-]+(?:[- ][A-ZÄÖÜ][\wäöüéèçàô'’-]+)?)\)")
 
 # Zürich hat erst seit 1880 ein Telefonnetz; 1875 steht vor «Siehe Inserat» eine Hand, die das Modell

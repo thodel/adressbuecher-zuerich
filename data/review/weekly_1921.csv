@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1921,1,1921-berufe-894-122,Nolle,G,,Kanzleistr,17,Kreis 4,,894,1,
+1921,2,1921-einwohner-042-009,Arnitz,Jul. Aug,Hilfsarbeiter,Dubsstrasse,44,Kreis 3,,42,1,
+1921,3,1921-einwohner-644-012,Vervielfältigungsbureau „Metropol“,,,Fraumünsterstrasse,12,Kreis 1,1,644,1,
+1921,4,1921-einwohner-246-049,Hamburg-Amerika-Linie,,Passage-Bureau,Walchestrasse,11,Kreis 6,1,246,1,
+1921,5,1921-berufe-917-065,Cattani,O,,Rämistr,35,Kreis 1,1,917,1,
+1921,6,1921-einwohner-623-001,Tabacchi,Oreste,Konsulatssekretär,Zeughausstrasse,61,Kreis 4,,623,1,
+1921,7,1921-einwohner-032-057,Alber,Fanny Marie,Schneiderin,Langstrasse,195,Kreis 5,,32,1,
+1921,8,1921-einwohner-261-075,Heinrich,Magdalena,Spetterin,Metzgergasse,15,Kreis 1,,261,1,
+1921,9,1921-einwohner-646-044,Vogel,Rob,Kaminfeger- und Dachdeckermeister,Fichtenstrasse,11,Kreis 7,1,646,1,
+1921,10,1921-einwohner-087-057,Böhler,Joh. G,Schmied,Militärstrasse,114,Kreis 4,,87,1,
+1921,11,1921-berufe-911-003,Greiser,G,,Rämistr,31,Kreis 1,,911,0,Allianzname «Bruhlin» statt «Bruhin»; Telefonzeichen vor dem Namen nicht gelesen
+1921,12,1921-einwohner-302-018,Hürzeler,Gottfr,Commis,Breitensteinstrasse,19,Kreis 6,,302,1,
+1921,13,1921-einwohner-101-093,Braun,,Gärtnermeister,Militärstrasse,94,Kreis 4,,101,0,"Vorname «Ludwig» steht als Allianzname, Vorname leer (gedruckt «— Ludwig, Gärtnermeister»)"
+1921,14,1921-einwohner-609-088,Stolz,Walter Alb,Schlosser,Staffelstrasse,3,Kreis 3,,609,1,
+1921,15,1921-einwohner-317-058,Kálin,Rosina Wilhelmine,Part.,Färberstrasse,37,Kreis 8,,317,0,Familienname «Kálin» statt «Kälin» (vom Haupteintrag geerbt)
+1921,16,1921-berufe-794-021,Hofmann,W. H,,Molkonstr,8/18,Kreis 4,1,794,0,Strasse «Molkonstr» statt «Molkenstr.»
+1921,17,1921-einwohner-175-032,Fischer,Jak,Handelsmann,In Gassen,8,Kreis 1,1,175,1,
+1921,18,1921-einwohner-100-041,Brandenburg-Güdemann,W.F.M,Herren- u. Damenschneider,Birmensdorferstrasse,99,Kreis 3,,100,1,
+1921,19,1921-einwohner-398-003,Manz,Emma,Part.,Langstrasse,20,Kreis 4,,398,1,
+1921,20,1921-berufe-918-058,Telegramagentur Zürich,,,Falkenstr,11,Kreis 1,1,918,0,Name «Telegramagentur» statt «Telegrammagentur»

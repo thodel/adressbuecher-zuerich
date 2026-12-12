@@ -10904,7 +10904,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,citizen_flag,dash_pref
 1884-einwohner-136-077,1884,136,einwohner,77,77,person,,1,Huber,1,,,Gottfr,,,,Schreiner,,,1,,Nicolausg,7,,,"qwen3.8-27b, Bild 2x",medium,,"— Gottfr., Schreiner, Nicolausg. 7 U.",Zürich,street_rare,Unterstrass
 1884-einwohner-136-078,1884,136,einwohner,78,78,person,,1,Huber,1,,,Gottl,,,,Buchbinder,,,1,,Gerechtigkeitsg,6,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Buchbinder, Gerechtigkeitsg. 6 Z.",Zürich,,Zürich
 1884-einwohner-136-079,1884,136,einwohner,79,79,person,,1,Huber,1,,,Gottl,,,,Schneidermstr.,,,1,,Stüssihofstatt,11,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Schneidermstr., Stüssihofstatt 11 Z.",Zürich,,Zürich
-1884-einwohner-136-080,1884,136,einwohner,80,80,person,,1,Huber,1,,,Gottl,,,,Schreinerwerkstätte,,,1,,Rämistr,,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Schreinerwerkstätte, Rämistr., Wohnung i. Altstetten.",Altstetten,nb_gebiet:,Zürich
+1884-einwohner-136-080,1884,136,einwohner,80,80,person,,1,Huber,1,,,Gottl,,,,Schreinerwerkstätte,,,1,,Rämistr,,,,"qwen3.8-27b, Bild 2x",high,,"— Gottl., Schreinerwerkstätte, Rämistr., Wohnung i. Altstetten.",Altstetten,,
 1884-einwohner-136-081,1884,136,einwohner,81,81,person,,0,Huber,,,,Hans,,,,Soieries en gros,,,1,,Bahnhofstr,64,1,,"qwen3.8-27b, Bild 2x",high,,"☎ Hans, Soieries en gros, Bahnhofstr. 64 Z.",Zürich,,Zürich
 1884-einwohner-136-082,1884,136,einwohner,82,82,person,,1,Huber,1,,,Hs. Heinr,,,,Commis,,,1,,Widderg,4,,,"qwen3.8-27b, Bild 2x",high,,"— Hs. Heinr., Commis, Widderg. 4 Z.",Zürich,,Zürich
 1884-einwohner-136-083,1884,136,einwohner,83,83,person,,1,Huber,1,,,Hans Heinr,,,,Fahrknecht,,,1,,Josefstr,34,,,"qwen3.8-27b, Bild 2x",high,,"— Hans Heinr., Fahrknecht, Josefstr. 34 A.",Zürich,,Aussersihl

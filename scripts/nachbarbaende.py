@@ -50,7 +50,10 @@ NACHBARN = {"1880": ("1878", "1879"), "1881": ("1879", "1880", "1882"),
             # (wie bei 1895/1896: sie kämen vorher an die Reihe und sähen sie unberichtigt).
             "1897": ("1895", "1896", "1900"), "1898": ("1896", "1897", "1900"),
             # 1899 (11.12.2026): die zwei Bände davor, 1900 und 1901 danach; 1897/1898 sehen 1899 nicht (wie oben).
-            "1899": ("1897", "1898", "1900", "1901")}
+            "1899": ("1897", "1898", "1900", "1901"),
+            # 1923 (12.12.2026, Strom A): 1922 davor und 1925 danach (1921 nicht übernommen, Stichprobe 15/20; im Versuch
+            # mit ("1919", "1920", "1922") als Nachbarn). 1922 und 1925 stehen nicht hier und bleiben, wie sie sind.
+            "1923": ("1922", "1925")}
 # Regeln je Band. 1880 ist mit «rubrik» und «strasse» geprüft und übernommen (7.12.2026); 1881 braucht dazu die verlesene
 # Rubrik («Speereihandlungen») und das fehlende Gebiet («34 I Hi.» als «34 I III»).
 ALLE = {"rubrik", "strasse", "rubrikname", "gebiet", "varianten"}
@@ -58,7 +61,10 @@ REGELN = {"1880": {"rubrik", "strasse"}, "1881": ALLE, "1878": ALLE, "1879": ALL
           "1884": ALLE, "1886": ALLE, "1887": ALLE, "1888": ALLE, "1889": ALLE, "1890": ALLE, "1891": ALLE, "1892": ALLE, "1893": ALLE,
           "1895": ALLE - {"rubrikname"}, "1896": ALLE - {"rubrikname"},
           "1897": ALLE - {"rubrikname"}, "1898": ALLE - {"rubrikname"},
-          "1899": ALLE - {"rubrikname"}}
+          "1899": ALLE - {"rubrikname"},
+          "1923": ALLE - {"rubrikname"}}
+# Rubriknamen 1921/1923 nicht (12.12.2026): im Versuch wurde «Elektrische Apparate.» zu «E ektrische Apparate.» (Lesefehler
+# von 1922), «Gashöfe.» zu «Gasherde.», «Commissions.» zu «Coiffeurs u. Coiffeuses.», «Zink-Handel» zu «Zinkographie».
 # Rubriknamen 1896 nicht: gegen 1895 allein würde «Metalldreherei.» zu «Metalldreherci.» (Lesefehler von 1895), gegen 1893
 # und 1895 «b) Natur-(Laien-) Aerzte.» zu «b) Natur- (Laie n-) Ärzte.». Richtig wären «Kunstmler.» → «Kunstmaler» (40 Einträge)
 # und «Parquetbodenwiche.» → «Parquetbodenwichse.» gewesen; sie bleiben, wie gelesen.
@@ -177,7 +183,8 @@ def neighbour_fix(rows: list[dict], near_rows: list[dict], rules: set[str] = fro
             if fix:
                 r["street_raw"] = form_st[fix].most_common(1)[0][0]
                 flag(r, "nb_strasse", st)
-        if "gebiet" in rules and not r["district"] and r["street_raw"]:
+        # nur in der Stadt: «Seestr. 185, Kilchberg» bekam sonst den Kreis der Zürcher Seestrasse (Versuch 1921: 14 Einträge)
+        if "gebiet" in rules and not r["district"] and r["street_raw"] and r.get("municipality", "Zürich") == "Zürich":
             # «Langg. 34 I Hi.» als «34 I III» gelesen: das Gebiet fehlt; die Strasse liegt in den Nachbarbänden in einem Gebiet
             a = area.get(key(r["street_raw"]))
             if a and sum(a.values()) >= MIN_NEIGHBOUR and a.most_common(1)[0][1] >= GEBIET_SHARE * sum(a.values()):
