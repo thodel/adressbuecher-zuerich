@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1924,1,1924-einwohner-403-049,Kienberger,Martha,Spetterin,Gotthardstr,52,Kreis 2,,403,1,
+1924,2,1924-berufe-953-041,Salis & Dr. Hofmann,,Baumannsche Apotheke,Werdstr,5,Kreis 4,1,953,1,
+1924,3,1924-einwohner-468-011,Loosli,Mathilde,,Turnhallenstr,31,Kreis 4,,468,1,
+1924,4,1924-einwohner-116-004,Bosshart,Johann,Schlosser,Birchstr,22,Kreis 6,,116,1,
+1924,5,1924-einwohner-759-017,Terray,Elise,Part.,Zeltweg,92,Kreis 7,,759,1,
+1924,6,1924-einwohner-542-054,von Muralt,Leonhard,Ingenieur,Eidmattstr,32,Kreis 7,1,542,1,
+1924,7,1924-einwohner-293-073,Haering,Adolf,Buchhandlungsgeh.,Gerhardstr,6,Kreis 3,,293,1,
+1924,8,1924-einwohner-775-070,Union Rückversicherungs-Gesellschaft,,,Tiefenhöfe,8,Kreis 1,1,775,0,"Allianzname «Paradeplatz» aus der Ortsangabe «(Paradeplatz)» hinter der Adresse (Firma, kein Allianzname)"
+1924,9,1924-berufe-983-025,Teppichhaus E. Rüegg,,,Stauffacherstr,35,Kreis 4,,983,1,"gelesen «Rüegg - Perry» mit Leerzeichen, gedruckt «Rüegg-Perry»; Allianzname «Perry» richtig abgetrennt"
+1924,10,1924-einwohner-060-049,Bandi,Johann G,Korrespondent,Brauerstr,28,Kreis 4,,60,1,
+1924,11,1924-einwohner-244-064,Gassner,Paul,Kupferschmied,Feldgütlweg,3,Kreis 4,,244,0,Strasse «Feldgütlweg» statt «Feldgütliweg» (gedruckt «Feldgütli-|weg»)
+1924,12,1924-einwohner-197-035,Ernst,Johann,Gärtner,Hofstr,38,Kreis 7,,197,1,
+1924,13,1924-einwohner-621-058,Rüeger,Arthur F,Dekorationsmaler,Zeltweg,48,Kreis 7,,621,1,
+1924,14,1924-einwohner-651-091,Schieterger,Katharina,Modes u. Blumenhändlerin,Badenerstr,266,Kreis 4,1,651,0,Familienname «Schieterger» statt «Schietinger» (vom Haupteintrag geerbt)
+1924,15,1924-einwohner-579-009,Pfister,Elisabetha Ch,Part.,Centralstr,45,Kreis 3,,579,1,
+1924,16,1924-berufe-928-066,"Kantonale Eichstätte für Waagen, Masse u. Gewichte, Bezirke Zürich u. Affoltern",,Eichmeister: Hans Keller,Alte Rotwandstrasse,9,Kreis 4,1,928,1,
+1924,17,1924-einwohner-176-075,Dubois,Jean,Bankbeamter,Bellerivestr,7,Kreis 8,,176,1,
+1924,18,1924-einwohner-453-111,Lehner,Paul,Fahrknecht L.V.Z.,Sihlfeldstrasse,143,Kreis 4,,453,1,
+1924,19,1924-einwohner-206-063,Felber,Max K,Chauffeur,Klosbachstr,88,Kreis 7,,206,1,
+1924,20,1924-einwohner-566-067,Ott,Margareta (gesch. Lang),,Ankerstr,119,Kreis 4,,566,0,"«(gesch. Lang)» steht im Vornamen, Zivilstand leer"

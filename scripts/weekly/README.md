@@ -83,7 +83,11 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
 - Danach Strom A 1921–1944, sobald der cron auf `--years 1877-1944` steht (siehe oben).
 - **1923** übernommen am 12.12.2026 (Stichprobe 18/20; Abgleich gegen 1922 und 1925, ohne Rubriknamen). Seitenbereiche des
   Wochenlaufs stimmen (Einwohner S. 33–864, Berufe S. 873–1084). Der Allianzname steht schon 1923 in Klammern
-  (`ALLIANCE_PAREN_FROM = 1923`; 1924 am Bild prüfen).
+  (`ALLIANCE_PAREN_FROM = 1923`; 1924 am Bild bestätigt).
+- **1924** übernommen am 12.12.2026 (Stichprobe 16/20, genau an der Schwelle; Abgleich gegen 1922, 1923 und 1925, ohne
+  Rubriknamen; 1923 sieht 1924 nicht). Seitenbereiche des Wochenlaufs stimmen (Einwohner S. 29–867, Berufe S. 877–1081).
+  Zwei der vier Fehler kommen aus `convert.py`: «(Paradeplatz)» hinter der Adresse einer Firma als Allianzname,
+  «(gesch. Lang)» im Vornamen statt im Zivilstand (1924: 167 Zeilen); beides liesse sich für alle Bände ab 1923 beheben.
 - **1921** nicht übernommen am 12.12.2026 (Stichprobe 15/20, `data/review/weekly_1921.csv`; Seitenbereiche stimmen: Einwohner
   S. 27–714, Berufe S. 723–956). Offen: Neulesung (Gemini) oder eine Regel für Vornamen, die das Modell als Allianznamen
   ablegt («— Ludwig, Gärtnermeister»; in jedem Band einige hundert Zeilen).
