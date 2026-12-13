@@ -1,2 +1,2 @@
-web/telefon.csv aus thodel/vernetzte-schweiz @ 5b3eeb29d7f5568f05a8c9a3e35316a40fd201e4
+web/telefon.csv aus thodel/vernetzte-schweiz @ 137434f95036c701c7815d80df01cadf079cbe1a
 (data/norm/ptt_entries.csv.gz, links/ptt_ab.csv.gz, links/entities.csv.gz) mit scripts/80_telefon.py
