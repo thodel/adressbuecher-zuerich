@@ -88,6 +88,10 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   Rubriknamen; 1923 sieht 1924 nicht). Seitenbereiche des Wochenlaufs stimmen (Einwohner S. 29–867, Berufe S. 877–1081).
   Zwei der vier Fehler kommen aus `convert.py`: «(Paradeplatz)» hinter der Adresse einer Firma als Allianzname,
   «(gesch. Lang)» im Vornamen statt im Zivilstand (1924: 167 Zeilen); beides liesse sich für alle Bände ab 1923 beheben.
+- **1926** übernommen am 13.12.2026 (Stichprobe 16/20, genau an der Schwelle; Abgleich gegen 1924, 1925 und 1930, ohne
+  Rubriknamen; 1924 sieht 1926 nicht). Einwohner S. 33–908 (stimmt), Berufe S. 917–1134 (Wochenlauf bis S. 1122: S. 1123–1134,
+  Wirtschaften ab «Concordia», nicht gelesen). 43 Seiten nicht sauber beendet und darum ohne Einträge (1924: 25).
+  Der Share auf tei war beim Holen nicht erreichbar («Host is down»); geholt aus `/home/dh/adressbuch_qwen/full/zurich1926/`.
 - **1921** nicht übernommen am 12.12.2026 (Stichprobe 15/20, `data/review/weekly_1921.csv`; Seitenbereiche stimmen: Einwohner
   S. 27–714, Berufe S. 723–956). Offen: Neulesung (Gemini) oder eine Regel für Vornamen, die das Modell als Allianznamen
   ablegt («— Ludwig, Gärtnermeister»; in jedem Band einige hundert Zeilen).

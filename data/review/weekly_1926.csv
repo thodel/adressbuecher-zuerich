@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1926,1,1926-berufe-1076-025,Gerüstgesellschaft A.-G.,,,Steinwiesstr,86,Kreis 7,1,1076,1,Rubrik «Schlossermeister»
+1926,2,1926-berufe-1060-072,Dubs,Herm,Sologesang. Lehrer am Konservatorium für Musik,Zweierstr,102,Kreis 3,1,1060,0,«(Sologesang)» (Unterrichtsfach) als Allianzname
+1926,3,1926-einwohner-447-072,Krater,Sabine,Logisgeberin,Hallwylstr,59,Kreis 4,,447,0,Familienname «Krater» statt «Kratzer» (vom Haupteintrag geerbt)
+1926,4,1926-einwohner-569-053,Mumprecht,Ernst E,Drogist,Wissmannstr,7,Kreis 6,,569,1,
+1926,5,1926-einwohner-411-083,Kaspar,Jakob J,Laternenbesorger,Badenerstrasse,468,Kreis 4,,411,1,
+1926,6,1926-einwohner-591-050,Oettli,Hans,Kolonialwarenhandlung,Mattengasse,22,Kreis 5,,591,1,
+1926,7,1926-einwohner-280-039,Gottlieb,,"Posamenterie, Mercerie, Dentelles u. Seidenwaren",Bahnhofstr,57a,Kreis 1,1,280,1,"Firma «— & Co.» unter «Gottlieb, Adolf»"
+1926,8,1926-einwohner-056-008,Auber,Agathe,Bureaulistin,Hammerstr,43,Kreis 8,,56,1,
+1926,9,1926-einwohner-065-045,Balkhausen,Johann H,Sekretär,Blümlisalpstr,48,Kreis 6,,65,1,
+1926,10,1926-einwohner-603-100,Peterhans,Engelbert J,Magaziner,Lindenbachstr,40,Kreis 6,,603,1,
+1926,11,1926-einwohner-102-019,Birchler,Andreas,Buchhalter,Gotthardstr,66,Kreis 2,,102,1,
+1926,12,1926-einwohner-610-043,Pfluger,Mathilde,Bureaulistin,Sonnenquai,16,Kreis 1,,610,1,
+1926,13,1926-einwohner-648-050,Roth,Hans,Bauzeichner,Ankerstr,38,Kreis 4,,648,1,
+1926,14,1926-einwohner-709-050,Schoenlank,Minna P,Part.,Bleicherweg,56,Kreis 2,,709,1,
+1926,15,1926-einwohner-431-038,Klingler,August J,Kanzlist,Heimatstr,14,Kreis 8,,431,1,
+1926,16,1926-einwohner-770-054,Stierli,Eduard,pens. Brieftr.,Zurlindenstr,42,Kreis 3,,770,1,
+1926,17,1926-berufe-947-041,Giesker,Ernst,,Bleicherweg,72,Kreis 2,1,947,0,Rubrik fehlt (gedruckt «Bier-Brauerei-Artikel»)
+1926,18,1926-einwohner-783-077,Stüssi,Rudolf,Kohlenarbeiter,Feldstr,132,Kreis 4,,783,1,
+1926,19,1926-einwohner-778-100,Strickler,Robert K,Hausabwart,Dreikönigstrasse,18,Kreis 2,,778,1,
+1926,20,1926-einwohner-535-043,Merz,Hulda,Bureaulistin,Mainausr,30,Kreis 8,,535,0,«Mainausr» statt «Mainaustr.»
