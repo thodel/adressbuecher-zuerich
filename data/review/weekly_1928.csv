@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1928,1,1928-berufe-979-003,Zehnder,Walter,Spezialarzt für Fussleiden,Freiestr,88,Kreis 7,1,979,1,Rubrik «Orthopädie.» (kursive Unterrubrik der Aerzte) durch den Abgleich richtig gesetzt; gelesen war der Kolumnentitel «Aerzte.»
+1928,2,1928-berufe-986-024,Lutz,Jak,,Sandstr,8,Kreis 3,,986,1,
+1928,3,1928-einwohner-072-067,Bär,Frida,Arbeitslehrerin,Stolzestr,20,Kreis 6,,72,1,
+1928,4,1928-einwohner-139-005,Breitenmoser,Johann,Landwirt u. Wirt,Tobelhofstrasse,236,Kreis 7,,139,1,
+1928,5,1928-einwohner-219-092,Ermatiger,Julius,Feinmechaniker,Wiesendangerstr,8,Kreis 3,,219,0,"«Ermatiger» statt «Ermatinger» (vom Haupteintrag geerbt, der Haupteintrag ist verlesen)"
+1928,6,1928-einwohner-222-009,Erzberger,Pauline,Damenschneiderin,Neugasse,140,Kreis 5,,222,1,
+1928,7,1928-einwohner-233-049,Ferri,Bonifacio,Maurer,Cementgasse,25,Kreis 5,,233,1,
+1928,8,1928-einwohner-239-051,Fischer,Paul J,Malermstr. S.B.B.,Idastr,17,Kreis 3,,239,1,
+1928,9,1928-einwohner-310-047,Grubenmann,Elise,,Beckenhofstr,57,Kreis 6,,310,0,Strasse «Beckenhofstr» statt «n. Beckenhofstr» (neue Beckenhofstrasse; «n.» vom Modell weggelassen)
+1928,10,1928-einwohner-330-056,Hafner,Friedrich,Elektriker,Seebahnstrasse,149,Kreis 3,,330,1,
+1928,11,1928-einwohner-399-027,Hug,Heinrich,Sekretär,Nordstr,88,Kreis 6,,399,1,
+1928,12,1928-einwohner-424-031,Jucker,Hugo,Reisender,Birchstr,57,Kreis 6,,424,1,
+1928,13,1928-einwohner-463-063,Kohler,Karl,Geschäftsreisend.,Rotachstrasse,24,Kreis 3,1,463,1,Zusatz «Ehefrau: Damen-Coiffeur-Salon» steht nur im Text
+1928,14,1928-einwohner-550-052,Meier,Albert K,Kondukteur St.St.B.,Langmauerstrasse,74,Kreis 6,,550,1,
+1928,15,1928-einwohner-566-048,"Metofer», Handelsaktiengesellschaft",,,Bahnhofstrasse,63,Kreis 1,,566,0,"Familienname «Metofer», Handelsaktiengesellschaft» statt «Metofer» (Guillemets; Firmenart im Namen)"
+1928,16,1928-einwohner-733-067,Schmid,Jakob,Wagenvisiteur S.B.B.,Stüssistrasse,21,Kreis 6,,733,1,
+1928,17,1928-einwohner-739-038,Schmitz,Dietrich,Kaufmann,Zollstr,14,Kreis 5,,739,1,
+1928,18,1928-einwohner-853-097,Ulrich,Lina,Bureaulistin,Merkurstr,29,Kreis 7,,853,1,
+1928,19,1928-einwohner-920-071,Wirth,Hermann,Kaufm.,Höschgasse,66,Kreis 8,1,920,1,Gedankenstrich fehlt im gelesenen Text; Felder richtig
+1928,20,1928-einwohner-931-014,Wüthrich,Johannes,Kaufm.,Müllerstr,34,Kreis 4,,931,1,

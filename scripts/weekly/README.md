@@ -97,6 +97,10 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   S. 1158 (222), der Wochenlauf las nur S. 940–1145: S. 939 und S. 1146–1158 (Wirtschaften ab «Central») nicht gelesen.
   30 Seiten nicht sauber beendet. Die Seitenzuordnung (`classify.csv`) meldet viele Seiten als «fraktur»; der Band ist Antiqua.
   Der Share war wieder erreichbar.
+- **1928** übernommen am 14.12.2026 (Stichprobe 17/20; Abgleich gegen 1926, 1927 und 1930, ohne Rubriknamen; 1927 sieht
+  1928 nicht). Einwohner S. 35–953 (stimmt); das Berufsregister reicht von S. 963 (Spaltenseite 3) bis S. 1184 (224), der
+  Wochenlauf las S. 964–1184: nur S. 963 nicht gelesen. 47 Seiten nicht sauber beendet. Der Share war beim Holen wieder nicht
+  erreichbar («Host is down»); geholt aus `/home/dh/adressbuch_qwen/full/zurich1928/`.
 - **1921** nicht übernommen am 12.12.2026 (Stichprobe 15/20, `data/review/weekly_1921.csv`; Seitenbereiche stimmen: Einwohner
   S. 27–714, Berufe S. 723–956). Offen: Neulesung (Gemini) oder eine Regel für Vornamen, die das Modell als Allianznamen
   ablegt («— Ludwig, Gärtnermeister»; in jedem Band einige hundert Zeilen).
