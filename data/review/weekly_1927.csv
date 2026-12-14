@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1927,1,1927-berufe-1022-027,Erpf & Co.,,Haushaltungs- und Küchengeräte,Poststr,12,Kreis 1,1,1022,0,Rubrik «☎ F. Bender.» (Firmenschild eines Inserats) statt «Haushaltungs- und Küchengeräte»; occupation_raw richtig
+1927,2,1927-berufe-1099-060,Rüegg,Emil,Schlossermeister,Promenadeng,16,Kreis 1,1,1099,1,"«Nachfolger von E. Locher» nicht im Beruf, Rubrik Schlossermeister richtig"
+1927,3,1927-berufe-1101-134,Szulc,A,,Hohlstrasse,25,Kreis 4,,1101,0,Rubrik «Schnittmuster.» (Kolumnentitel) statt «Schneidermeister»; der Eintrag steht über der Rubrik Schnittmuster
+1927,4,1927-einwohner-464-019,Krempel,Maximilian,Silberschmied,Streulistrasse,11,Kreis 7,,464,1,Fortsetzungszeile vom Haupteintrag Krempel
+1927,5,1927-einwohner-657-063,Risler,Alfred,Commis,Mutschellenstrasse,35,Kreis 2,,657,1,
+1927,6,1927-einwohner-640-047,Ramseyer,Ernst,Dachdecker,Müllerstr,33,Kreis 4,,640,1,
+1927,7,1927-berufe-1099-082,Weber,H,Schlossermeister,Feileng,7,Kreis 8,1,1099,1,
+1927,8,1927-einwohner-122-050,Borel,Fritz,Mechaniker,Schlatzweg,6,Kreis 6,,122,0,«Schlatzweg» statt «Schlatterweg»
+1927,9,1927-einwohner-198-053,Ebner,Franz E,Concierge,Riedtlistr,7,Kreis 6,,198,1,
+1927,10,1927-einwohner-914-053,Zehnder,Arnold,Kaufmann,Wiedingstr,18,Kreis 3,1,914,1,
+1927,11,1927-einwohner-799-023,Stricker,Marta,Ladentochter,Zweierstrasse,166,Kreis 3,,799,1,«Schwcri» so gedruckt
+1927,12,1927-einwohner-239-010,Fosco,Giuseppe,Elektrotechniker,Turnerstr,22,Kreis 6,,239,1,
+1927,13,1927-einwohner-778-065,Stapfer,Max T,Commis,Konkordiastr,5,Kreis 7,,778,1,
+1927,14,1927-einwohner-502-013,Liecht.,Mina E,Handnäherin,Gerechtigkeitsgasse,6,Kreis 1,,502,0,Familienname «Liecht.» statt «Liechti» (ganze Seite 502 so)
+1927,15,1927-einwohner-525-081,Maritz,Hermann,Elektriker,Weststr,80,Kreis 3,,525,1,
+1927,16,1927-einwohner-765-005,Sonderegger,Friedrich,Hauptversicherungsinspektor,Pflanzschulstr,95,Kreis 4,,765,1,
+1927,17,1927-einwohner-564-011,Moltzer,Maria J,Part.,Zollikerstr,198,Kreis 8,1,564,1,
+1927,18,1927-einwohner-245-035,Freimann,Fritz,Ingenieur,Hönggerstr,7,Kreis 6,1,245,1,
+1927,19,1927-einwohner-700-008,Schera,Battista G,Maurer,Josefstrasse,178a,Kreis 5,,700,1,
+1927,20,1927-einwohner-223-105,Fehr,Gottlieb,Buchh.,Kornhausstr,16,Kreis 6,,223,1,

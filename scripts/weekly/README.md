@@ -92,6 +92,11 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   Rubriknamen; 1924 sieht 1926 nicht). Einwohner S. 33–908 (stimmt), Berufe S. 917–1134 (Wochenlauf bis S. 1122: S. 1123–1134,
   Wirtschaften ab «Concordia», nicht gelesen). 43 Seiten nicht sauber beendet und darum ohne Einträge (1924: 25).
   Der Share auf tei war beim Holen nicht erreichbar («Host is down»); geholt aus `/home/dh/adressbuch_qwen/full/zurich1926/`.
+- **1927** übernommen am 14.12.2026 (Stichprobe 16/20, genau an der Schwelle; Abgleich gegen 1925, 1926 und 1930, ohne
+  Rubriknamen; 1926 sieht 1927 nicht). Einwohner S. 33–930 (stimmt); das Berufsregister reicht von S. 939 (Spaltenseite 3) bis
+  S. 1158 (222), der Wochenlauf las nur S. 940–1145: S. 939 und S. 1146–1158 (Wirtschaften ab «Central») nicht gelesen.
+  30 Seiten nicht sauber beendet. Die Seitenzuordnung (`classify.csv`) meldet viele Seiten als «fraktur»; der Band ist Antiqua.
+  Der Share war wieder erreichbar.
 - **1921** nicht übernommen am 12.12.2026 (Stichprobe 15/20, `data/review/weekly_1921.csv`; Seitenbereiche stimmen: Einwohner
   S. 27–714, Berufe S. 723–956). Offen: Neulesung (Gemini) oder eine Regel für Vornamen, die das Modell als Allianznamen
   ablegt («— Ludwig, Gärtnermeister»; in jedem Band einige hundert Zeilen).
