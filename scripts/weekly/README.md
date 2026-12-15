@@ -107,6 +107,13 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   «Casino Tiefenbrunnen») nicht gelesen. 26 Seiten nicht sauber beendet. Der Share war wieder erreichbar.
   Offen: gibt der Abgleich Einträge der vorigen Rubrik zurück, bleibt die verlesene Rubrik in `occupation_raw` stehen, wo
   das Modell sie auch als Beruf gelesen hat (1929: 77 von 476 Einträgen, 1928: 55 von 452, 1927: 37 von 477).
+- **1931** übernommen am 15.12.2026 (Stichprobe 16/20, genau an der Schwelle; Abgleich gegen 1929, 1930 und 1935, ohne
+  Rubriknamen; 1929 sieht 1931 nicht). Einwohner S. 43–1116 (stimmt); das Berufsregister reicht von S. 1127 (Spaltenseite 3)
+  bis S. 1330 (238), der Wochenlauf las nur S. 1127–1315: S. 1316–1330 (Wirtschaften bis Schluss) nicht gelesen. Die
+  Spaltenseiten 97–128 fehlen im Digitalisat. 11 Seiten nicht sauber beendet.
+  636 Strassen berichtigt (1929: 334), meist beschädigter Satz («s'r» für «str»); sechs zufällige am Bild geprüft, alle richtig.
+  Offen: «Boss hard» für gedrucktes «Bosshard» (1931 alle 151 Einträge, 1926–1930 zusammen 619) liesse sich in `convert.py`
+  für alle Bände beheben; «B'hofstr» (Bahnhofstrasse) macht der Abgleich zu «Hofstr».
 - **1921** nicht übernommen am 12.12.2026 (Stichprobe 15/20, `data/review/weekly_1921.csv`; Seitenbereiche stimmen: Einwohner
   S. 27–714, Berufe S. 723–956). Offen: Neulesung (Gemini) oder eine Regel für Vornamen, die das Modell als Allianznamen
   ablegt («— Ludwig, Gärtnermeister»; in jedem Band einige hundert Zeilen).

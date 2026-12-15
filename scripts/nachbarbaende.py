@@ -68,7 +68,10 @@ NACHBARN = {"1880": ("1878", "1879"), "1881": ("1879", "1880", "1882"),
             "1928": ("1926", "1927", "1930"),
             # 1929 (15.12.2026, Strom A): 1927 und 1928 davor, 1930 danach; 1928 sieht 1929 nicht (wie 1927 bei 1928) und
             # bleibt, wie er geprüft ist.
-            "1929": ("1927", "1928", "1930")}
+            "1929": ("1927", "1928", "1930"),
+            # 1931 (15.12.2026, Strom A): 1929 und 1930 davor, 1935 danach (seine Kreise 9–11 zählen nicht: nur Gebiete, die im
+            # Band selbst vorkommen); 1929 sieht 1931 nicht (wie 1928 bei 1929) und bleibt, wie er geprüft ist.
+            "1931": ("1929", "1930", "1935")}
 # Regeln je Band. 1880 ist mit «rubrik» und «strasse» geprüft und übernommen (7.12.2026); 1881 braucht dazu die verlesene
 # Rubrik («Speereihandlungen») und das fehlende Gebiet («34 I Hi.» als «34 I III»).
 ALLE = {"rubrik", "strasse", "rubrikname", "gebiet", "varianten"}
@@ -82,7 +85,8 @@ REGELN = {"1880": {"rubrik", "strasse"}, "1881": ALLE, "1878": ALLE, "1879": ALL
           "1926": ALLE - {"rubrikname"},
           "1927": ALLE - {"rubrikname"},
           "1928": ALLE - {"rubrikname"},
-          "1929": ALLE - {"rubrikname"}}
+          "1929": ALLE - {"rubrikname"},
+          "1931": ALLE - {"rubrikname"}}
 # Rubriknamen 1921/1923/1924 nicht (12.12.2026): im Versuch wurde «Elektrische Apparate.» zu «E ektrische Apparate.» (Lesefehler
 # von 1922), «Gashöfe.» zu «Gasherde.», «Commissions.» zu «Coiffeurs u. Coiffeuses.», «Zink-Handel» zu «Zinkographie».
 # Rubriknamen 1896 nicht: gegen 1895 allein würde «Metalldreherei.» zu «Metalldreherci.» (Lesefehler von 1895), gegen 1893

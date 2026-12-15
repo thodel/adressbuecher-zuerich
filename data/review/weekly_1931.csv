@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1931,1,1931-berufe-1185-024,Galimberti,G,Damenschneiderin,Rebgasse,5,Kreis 4,,1185,1,
+1931,2,1931-berufe-1190-063,Thalmann,Walter,Droschkenhalter,Bellerivestr,20,Kreis 8,,1190,1,
+1931,3,1931-berufe-1196-002,Ernst,F,Mechan. Werkstätte. Ausführungen von Reparaturen u. Aenderungen.,Weststr,52,Kreis 3,1,1196,1,
+1931,4,1931-einwohner-062-030,Amsler,Anna,Corsettmacherin,Predigergasse,9,Kreis 1,1,62,1,"Kolumnentitel «Amrein» in heading, Felder richtig"
+1931,5,1931-einwohner-063-057,Andre,Anton,Schreiner,Lagerstr,66,Kreis 4,,63,1,
+1931,6,1931-einwohner-1039-062,Weber,Josef,Reisender,Schöntalstr,9,Kreis 4,,1039,1,
+1931,7,1931-einwohner-1073-088,Windler,Oskar,Telegraphist,Turnerstr,2,Kreis 6,,1073,1,
+1931,8,1931-einwohner-157-082,Boss hard,Johannes,Holz- u. Kohlenhandlg.,Zweierstr,120,Kreis 3,1,157,0,"«Boss hard» statt «Bosshard» (vom Haupteintrag geerbt; 1931 alle 151 Einträge so, auch in den Nachbarbänden häufig); nur die Wohnung als Adresse, Geschäft Centralstr. 8 steht nur im Text"
+1931,9,1931-einwohner-175-006,Brunnenthurm,,,Obere Zäune,26,Kreis 1,,175,1,"Haus ohne Vorname, entry_type person wie in den Nachbarbänden"
+1931,10,1931-einwohner-181-070,Bucheli,Josef,,Elisabethenstr,7,Kreis 4,,181,1,
+1931,11,1931-einwohner-193-101,Burkhard,Elise,Part.,Winterthurerstr,68,Kreis 6,,193,1,
+1931,12,1931-einwohner-363-013,Gretenor,Heinrich,"Ingenieur, Vertretungen",Hottingerstr,21,Kreis 7,1,363,0,"«Gretenor» statt «Gretener» (vom Haupteintrag geerbt, der Haupteintrag ist verlesen)"
+1931,13,1931-einwohner-389-008,Haagen,Walter,Handelscommis,Zwinglistr,40,Kreis 4,,389,1,
+1931,14,1931-einwohner-514-043,Käppeli,Maria,Schäftennäherin,Rennweg,8,Kreis 1,,514,0,«Schäftennäherin» statt gedruckt «Schäftenäherin»
+1931,15,1931-einwohner-596-028,Lechner,Samuel,Prokurist,Friedensgasse,1,Kreis 1,,596,1,
+1931,16,1931-einwohner-688-094,Moser,Gottfried,Brauereihandlanger,Sandstrasse,7,Kreis 3,,688,1,
+1931,17,1931-einwohner-699-094,Müller,Heinrich,Konf.-Schneider,Stapferstrasse,3,Kreis 6,,699,1,
+1931,18,1931-einwohner-747-025,Perret,Alice,Damenschneiderin,Kochstr,17,Kreis 4,,747,1,
+1931,19,1931-einwohner-955-097,Stolle,Hugo,Stukka'eur,Minervastr,29,Kreis 7,,955,0,«Stukka'eur» statt «Stukkateur» (das t ist im Druck beschädigt); Kreis 7 aus der Strasse richtig
+1931,20,1931-einwohner-977-001,Syfrig,Ernst,Redakteur,Irchelstrasse,12,Kreis 6,,977,1,"Gedankenstrich fehlt im gelesenen Text, Kreis 6 aus der Strasse richtig; Felder richtig"
