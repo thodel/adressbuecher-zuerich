@@ -57,8 +57,8 @@ Telefonbüchern und den anderen Adressbüchern verknüpft werden.
 | 1924 | 1 622 | 82 344 | 16 470 | Einwohner 29–867, Berufe 877–1081 |
 | 1925 | 1 698 | 85 813 | 17 876 | Einwohner 33–910, Berufe 911–1132 |
 | 1926 | 1 700 | 82 649 | 15 819 | Einwohner 33–908, Berufe 917–1134 |
-| 1927 | 1 729 | 84 494 | 16 159 | Einwohner 33–930, Berufe 939–1158 |
-| 1928 | 1 773 | 83 920 | 18 300 | Einwohner 35–953, Berufe 963–1184 |
+| 1927 | 1 729 | 84 494 | 16 138 | Einwohner 33–930, Berufe 939–1158 |
+| 1928 | 1 773 | 83 920 | 18 132 | Einwohner 35–953, Berufe 963–1184 |
 | 1929 | 1 852 | 89 504 | 16 874 | Einwohner 33–1004 (Spaltenseiten 517–518 fehlen im Digitalisat), Berufe 1015–1243 |
 | 1930 | 1 964 | 94 699 | 19 361 | Einwohner 42–1072, Berufe 1073–1303 |
 | 1935 | 2 000 | 138 497 | 22 302 | Einwohner 35–1190, Berufe 1191–1439 |
