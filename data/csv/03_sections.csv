@@ -51,6 +51,8 @@ volume,section,page_from,page_to
 1892,berufe,451,534
 1893,einwohner,25,424
 1893,berufe,439,527
+1894,einwohner,27,493
+1894,berufe,501,594
 1895,einwohner,31,563
 1895,berufe,585,684
 1896,einwohner,32,614
@@ -101,6 +103,8 @@ volume,section,page_from,page_to
 1919,berufe,709,926
 1920,einwohner,31,716
 1920,berufe,717,953
+1921,einwohner,27,714
+1921,berufe,723,956
 1922,einwohner,23,726
 1922,berufe,727,956
 1923,einwohner,33,864

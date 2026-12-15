@@ -17,7 +17,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from nachbarbaende import NACHBARN, REGELN, neighbour_fix, rubric_fix
+from nachbarbaende import NACHBARN, REGELN, neighbour_fix, rubric_fix, word_fix
 
 ROOT = Path(__file__).resolve().parents[1]
 QWEN = ROOT / "data" / "qwen"
@@ -165,8 +165,8 @@ SECTIONS = {
     "1893": [("einwohner", 25, 424), ("berufe", 439, 527)],
     # 1894: S. 27 = 1 («Aal») bis S. 493 = 467 («Zwyssig»); S. 494 Avis, S. 495–500 Inserate; Berufe S. 501 = 471
     # («Abzahlungsgeschäfte») bis S. 594 = 564 («Zuckerfabrikation u. -Handel»); ab S. 595 Strassenverzeichnis.
-    # Nicht übernommen (10.12.2026): Stichprobe 15/20 (data/review/weekly_1894.csv); die Bereiche stimmen.
-    # "1894": [("einwohner", 27, 493), ("berufe", 501, 594)],
+    # Erste Stichprobe 15/20 (10.12.2026), mit word_fix 71/80 (15.12.2026, data/review/weekly_1894_2.csv).
+    "1894": [("einwohner", 27, 493), ("berufe", 501, 594)],
     # 1895: S. 31 = 1 («Abart») bis S. 563 = 533 («Zwysig»); S. 564 Avis, S. 565–568 Inserate, S. 569–582 Telephon-Abonnenten
     # und Behörden (vom Wochenlauf bis S. 570 den Einwohnern zugeordnet); Berufe S. 585 = 537 («Abzahlungsgeschäfte») bis
     # S. 684 = 636 («Zugjalousienfabrikation»). Kreis I–V vor der Strasse wie 1900.
@@ -225,8 +225,8 @@ SECTIONS = {
     "1920": [("einwohner", 31, 716), ("berufe", 717, 953)],
     # 1921 (Wochenlauf Strom A): S. 27 «Abart» bis S. 714 = 688 («Zysset-Maier»); S. 715–722 Inserate und Titel; Berufe
     # S. 723 = 3 («Abfälle») bis S. 956 = 236 («Zwiebeln und Knoblauch»). Die Bereiche des Wochenlaufs stimmen.
-    # Nicht übernommen (12.12.2026): Stichprobe 15/20 (data/review/weekly_1921.csv).
-    # "1921": [("einwohner", 27, 714), ("berufe", 723, 956)],
+    # Erste Stichprobe 15/20 (12.12.2026), mit word_fix 71/80 (15.12.2026, data/review/weekly_1921_2.csv).
+    "1921": [("einwohner", 27, 714), ("berufe", 723, 956)],
     "1922": [("einwohner", 23, 726), ("berufe", 727, 956)],
     # 1923: S. 33 «Abächerli» bis S. 864 = 832 («Zysset»); S. 865–872 Inserate und Titel; Berufe S. 873 = 3 («Abfälle»)
     # bis S. 1084 = 214 («Zwiebeln und Knoblauch»). Die Bereiche des Wochenlaufs stimmen.
@@ -630,6 +630,8 @@ def main() -> None:
         near_rows = [r for r in entries + berufe if r["volume"] in near]
         rules = REGELN[volume]
         stats = neighbour_fix(own, near_rows, rules)
+        if "woerter" in rules:
+            stats += word_fix(own, near_rows)
         if "rubrik" in rules:
             stats["nb_rubrik"] = rubric_fix(own_b)
         print(volume, "Nachbarbände", near, dict(sorted(stats.items())))

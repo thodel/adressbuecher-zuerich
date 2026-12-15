@@ -65,10 +65,9 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
 - **1892** und **1893** übernommen am 9.12.2026 (Stichprobe 17/20 und 19/20; mit dem Abgleich). 1892: Seitenbereiche des Wochenlaufs
   stimmen, neu «Wo.» = Wollishofen; auf S. 485 zwölf erfundene Einträge. 1893: Wochenlauf hatte die Einwohner bis S. 434, S. 425–435 sind
   das Telefonverzeichnis (berichtigt auf 25–424).
-- **1894** nicht übernommen am 10.12.2026 (Stichprobe 15/20, `data/review/weekly_1894.csv`, mit dem Abgleich gegen 1892/1893/1895).
-  Im Druck gemischt: «Z» + Kreis hinter der Hausnummer oder die alte Gemeinde; `convert.py` kann beides (`Z_KREIS_VOLS`), der Eintrag in
-  `SECTIONS` ist auskommentiert. Seitenbereiche des Wochenlaufs stimmen (Einwohner 27–493, Berufe 501–594). Offen: Neulesung (Gemini) oder
-  weitere Regeln; die Lesung liegt auf tei (`full/zurich1894`).
+- **1894** übernommen am 15.12.2026: neue Stichprobe 71/80 (`data/review/weekly_1894_2.csv`), nachdem die erste am 10.12.2026 nur 15/20
+  ergeben hatte. Dazu kam `word_fix` (`nachbarbaende.py`, Regel «woerter», nur 1894 und 1921). Im Druck gemischt: «Z» + Kreis hinter der
+  Hausnummer oder die alte Gemeinde (`Z_KREIS_VOLS`). Seitenbereiche des Wochenlaufs stimmen (Einwohner 27–493, Berufe 501–594).
 - **1895** übernommen am 10.12.2026 (Stichprobe 19/20; Abgleich nur gegen 1893, ohne Rubriknamen und Gebiet). Wochenlauf hatte die
   Einwohner bis S. 570; S. 569–582 sind Telefonverzeichnis und Behörden (berichtigt auf 31–563). Kreis I–V vor der Strasse wie 1900.
 - **1896** übernommen am 10.12.2026 (Stichprobe 19/20; Abgleich gegen 1893 und 1895, ohne Rubriknamen). Wochenlauf hatte die
@@ -78,8 +77,8 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   S. 769–779 (Wirtschaften bis Schluss) hielt qwen für Einwohner, sie sind wie S. 660 nicht gelesen (nachlesen, z. B. mit Gemini).
   Die Lesungen lagen auf tei unter `/home/dh/adressbuch_qwen/full/`; der Forschungsspeicher `/mnt/wbkolleg_dh_1` war nicht eingehängt.
 - **1899** übernommen am 11.12.2026 (Stichprobe 18/20; Abgleich gegen 1897, 1898, 1900 und 1901, ohne Rubriknamen). Seitenbereiche
-  des Wochenlaufs stimmen (Einwohner S. 33–671, Berufe S. 679–807). Damit ist das Fenster 1877–1899 gelesen; offen bleibt 1894
-  (Stichprobe 15/20, nicht übernommen).
+  des Wochenlaufs stimmen (Einwohner S. 33–671, Berufe S. 679–807). Damit ist das Fenster 1877–1899 gelesen; 1894 kam
+  am 15.12.2026 dazu.
 - Danach Strom A 1921–1944, sobald der cron auf `--years 1877-1944` steht (siehe oben).
 - **1923** übernommen am 12.12.2026 (Stichprobe 18/20; Abgleich gegen 1922 und 1925, ohne Rubriknamen). Seitenbereiche des
   Wochenlaufs stimmen (Einwohner S. 33–864, Berufe S. 873–1084). Der Allianzname steht schon 1923 in Klammern
@@ -114,9 +113,9 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   636 Strassen berichtigt (1929: 334), meist beschädigter Satz («s'r» für «str»); sechs zufällige am Bild geprüft, alle richtig.
   Offen: «Boss hard» für gedrucktes «Bosshard» (1931 alle 151 Einträge, 1926–1930 zusammen 619) liesse sich in `convert.py`
   für alle Bände beheben; «B'hofstr» (Bahnhofstrasse) macht der Abgleich zu «Hofstr».
-- **1921** nicht übernommen am 12.12.2026 (Stichprobe 15/20, `data/review/weekly_1921.csv`; Seitenbereiche stimmen: Einwohner
-  S. 27–714, Berufe S. 723–956). Offen: Neulesung (Gemini) oder eine Regel für Vornamen, die das Modell als Allianznamen
-  ablegt («— Ludwig, Gärtnermeister»; in jedem Band einige hundert Zeilen).
+- **1921** übernommen am 15.12.2026: neue Stichprobe 71/80 (`data/review/weekly_1921_2.csv`; erste am 12.12.2026 15/20), mit `word_fix`
+  wie 1894. Seitenbereiche stimmen (Einwohner S. 27–714, Berufe S. 723–956). Liegt ein neuer Band knapp unter 80 %, lohnt sich vor einer
+  Neulesung eine grössere Stichprobe: 20 Einträge streuen um ±18 Prozentpunkte.
 - 1921 und 1923 liegen auf tei nur unter `/home/dh/adressbuch_qwen/full/zurich<Jahr>/`, nicht auf dem Share
   (`/mnt/wbkolleg_dh_1/tei/adressbuch_qwen/full/`): von dort holen.
 

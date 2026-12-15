@@ -71,7 +71,10 @@ NACHBARN = {"1880": ("1878", "1879"), "1881": ("1879", "1880", "1882"),
             "1929": ("1927", "1928", "1930"),
             # 1931 (15.12.2026, Strom A): 1929 und 1930 davor, 1935 danach (seine Kreise 9–11 zählen nicht: nur Gebiete, die im
             # Band selbst vorkommen); 1929 sieht 1931 nicht (wie 1928 bei 1929) und bleibt, wie er geprüft ist.
-            "1931": ("1929", "1930", "1935")}
+            "1931": ("1929", "1930", "1935"),
+            # 1894 und 1921 (15.12.2026): in der ersten Stichprobe je 15/20, darum dazu die Regeln für einzelne Wörter
+            # (word_fix). Kein anderer Band sieht sie als Nachbarn.
+            "1894": ("1892", "1893", "1895", "1896"), "1921": ("1919", "1920", "1922", "1923")}
 # Regeln je Band. 1880 ist mit «rubrik» und «strasse» geprüft und übernommen (7.12.2026); 1881 braucht dazu die verlesene
 # Rubrik («Speereihandlungen») und das fehlende Gebiet («34 I Hi.» als «34 I III»).
 ALLE = {"rubrik", "strasse", "rubrikname", "gebiet", "varianten"}
@@ -86,7 +89,9 @@ REGELN = {"1880": {"rubrik", "strasse"}, "1881": ALLE, "1878": ALLE, "1879": ALL
           "1927": ALLE - {"rubrikname"},
           "1928": ALLE - {"rubrikname"},
           "1929": ALLE - {"rubrikname"},
-          "1931": ALLE - {"rubrikname"}}
+          "1931": ALLE - {"rubrikname"},
+          "1894": {"rubrik", "strasse", "varianten", "woerter"},
+          "1921": (ALLE - {"rubrikname"}) | {"woerter"}}
 # Rubriknamen 1921/1923/1924 nicht (12.12.2026): im Versuch wurde «Elektrische Apparate.» zu «E ektrische Apparate.» (Lesefehler
 # von 1922), «Gashöfe.» zu «Gasherde.», «Commissions.» zu «Coiffeurs u. Coiffeuses.», «Zink-Handel» zu «Zinkographie».
 # Rubriknamen 1896 nicht: gegen 1895 allein würde «Metalldreherei.» zu «Metalldreherci.» (Lesefehler von 1895), gegen 1893
@@ -240,4 +245,130 @@ def neighbour_fix(rows: list[dict], near_rows: list[dict], rules: set[str] = fro
             if fixed[h]:
                 r["heading"] = fixed[h]
                 flag(r, "nb_rubrikname", h)
+    return stats
+
+
+# ── Einzelne Wörter (1894 und 1921, 15.12.2026) ──────────────────────────
+# Buchstaben, die das Modell in diesem Satz verwechselt, je als Paar (Schlüssel ohne Umlautpunkte)
+CONFUSED = {frozenset(p) for p in ("ce", "un", "li", "eo", "ao", "rn", "it", "lt", "fl", "sf", "bh", "gq", "ij", "ae", "rt", "cg", "ft", "hb")}
+WORD = re.compile(r"[^\W\d_]{4,}")
+
+
+def confused(a: str, b: str) -> bool:
+    """Eine Ersetzung aus CONFUSED oder ein verdoppelter bzw. halbierter Buchstabe («Relstab»/«Rellstab»)."""
+    if len(a) == len(b):
+        d = [(x, y) for x, y in zip(a, b) if x != y]
+        return len(d) == 1 and frozenset(d[0]) in CONFUSED
+    return re.sub(r"(.)\1", r"\1", a) == re.sub(r"(.)\1", r"\1", b)
+
+
+def order_context(rows: list[dict], near: Counter) -> tuple[list[str], list[str]]:
+    """Je Zeile der nächste in den Nachbarbänden bekannte Familienname davor und danach (im selben Teil, bei den Berufen
+    in derselben Rubrik); leer am Rand."""
+    def walk(seq):
+        out, last, group = [], "", None
+        for r in seq:
+            g = (r["section"], r["heading"] if r["section"] == "berufe" else "")
+            if g != group:
+                last, group = "", g
+            out.append(last)
+            k = key(r["surname"])
+            if near[k]:
+                last = k
+        return out
+    return walk(rows), walk(rows[::-1])[::-1]
+
+
+def word_fix(rows: list[dict], near_rows: list[dict]) -> Counter:
+    """Wörter, die es in den Nachbarbänden nicht gibt und die dort genau eine häufige ähnliche Form haben.
+
+    - Strasse («Steinalde» → «Steinhalde») und Beruf («Asphaltteur» → «Asphalteur»): ein Buchstabe, nicht am Wortende
+      («Optisch»/«Optische»: Beugung), keine blosse Schreibvariante («Inspector»/«Inspektor»).
+    - Vorname und Allianzname: nur verwechselte Buchstaben («Hcnr», «Fauny»), sonst gibt es die Namen («Romed», «Noach»).
+    - Familienname: nur wenn die gelesene Form nicht ins Alphabet passt und die Ersatzform passt («Eppier» bei «Eppler»).
+      Ohne diese Bedingung würden echte Namen geändert («Bourqui», «Bundi», «Riedo», «Kellner»).
+    - «Kálin» → «Kälin»; ein Vorname, den das Modell als Allianznamen ablegte («— Ludwig, Gärtnermeister»), wird Vorname.
+    """
+    stats: Counter = Counter()
+
+    def flag(r: dict, what: str, old: str) -> None:
+        r["qa_flags"] = ";".join(x for x in (r["qa_flags"], f"{what}:{old}") if x)
+        stats[what] += 1
+
+    first = Counter((r["forename"].split() or [""])[0].strip(".,") for r in near_rows)
+    last = Counter(r["surname"] for r in near_rows)
+    for r in rows:
+        m = re.match(r"[☎*§\s]*[—–]\s*([A-ZÄÖÜ][\w.]*)", r["text"])   # ohne Bindestrich vor dem Namen
+        al = r["alliance_name"].strip()
+        if m and al and not r["forename"] and m.group(1).strip(".") == al.split()[0].strip(".") and first[al.split()[0].strip(".")] >= 20 \
+                and first[al.split()[0].strip(".")] > 3 * last[al]:
+            r["forename"], r["alliance_name"] = al.strip(" .,"), ""
+            flag(r, "nb_vorname", al)
+        if re.search("[áóú]", r["surname"]):
+            new = r["surname"].translate(str.maketrans("áóú", "äöü"))
+            if last[new] >= MIN_NEIGHBOUR:
+                flag(r, "nb_name", r["surname"])
+                r["surname"] = new
+
+    spec = {"street_raw": (8, 2, "nb_wort"), "occupation_raw": (8, 2, "nb_wort"),
+            "forename": (50, 2, "nb_name"), "alliance_name": (8, 2, "nb_name"), "surname": (8, 10 ** 6, "nb_name")}
+    for field, (often, own_max, what) in spec.items():
+        near: Counter = Counter()
+        form: dict[str, Counter] = defaultdict(Counter)
+        for r in near_rows:
+            for w in WORD.findall(r[field] or ""):
+                near[key(w)] += 1
+                form[key(w)][w] += 1
+        own = Counter(key(w) for r in rows for w in WORD.findall(r[field] or ""))
+        idx: dict[str, set[str]] = defaultdict(set)
+        for k, n in near.items():
+            if n >= often:
+                for v in variants(k):
+                    idx[v].add(k)
+        fix: dict[str, str] = {}
+        for k, n in own.items():
+            if near[k] or n > own_max or len(k) < 4:
+                continue
+            c = {x for v in variants(k) for x in idx.get(v, ()) if lev1(k, x)}
+            if len(c) != 1:
+                continue
+            t = next(iter(c))
+            if field in ("street_raw", "occupation_raw"):
+                end = t[:-1] == k[:-1] or t[:-1] == k or k[:-1] == t
+                variant = frozenset("ck") == frozenset(k) ^ frozenset(t) or k.replace("c", "k") == t.replace("c", "k") \
+                    or k.replace("y", "i") == t.replace("y", "i") or k.replace("th", "t") == t.replace("th", "t")
+                if field == "occupation_raw":                      # kein geschlossener Wortschatz: nur typische Lesefehler
+                    cut = next((i for i, (x, y) in enumerate(zip(k, t)) if x != y), len(k))
+                    variant |= not (confused(k, t) or len(k) != len(t) and cut < min(len(k), len(t)) - 3)
+                if len(k) >= 5 and not end and not variant and k not in GRABEN:
+                    fix[k] = t
+            elif field != "surname":
+                if confused(k, t):
+                    fix[k] = t
+            else:
+                fix[k] = t                                         # unten am Alphabet geprüft
+        before, after = order_context(rows, near) if field == "surname" else ([], [])
+        for i, r in enumerate(rows):
+            old = r[field] or ""
+
+            def one(m: re.Match) -> str:
+                w, k = m.group(0), key(m.group(0))
+                t = fix.get(k)
+                if not t:
+                    return w
+                if field == "surname":
+                    if w != old:
+                        return w                                   # nur einfache Namen
+                    a, z = before[i], after[i]
+                    if not (a and z and a <= t <= z) or a <= k <= z:
+                        return w                                   # «Bundi», «Riedo» stehen richtig im Alphabet und bleiben
+                elif field in ("street_raw", "occupation_raw") and not w[0].isupper():
+                    return w                                       # Bruchstück («Nep tunstr», «A dvokat»)
+                f = form[t].most_common(1)[0][0]
+                return f[0].upper() + f[1:] if w[0].isupper() else f[0].lower() + f[1:]
+
+            new = WORD.sub(one, old)
+            if new != old:
+                r[field] = new
+                flag(r, what, old)
     return stats

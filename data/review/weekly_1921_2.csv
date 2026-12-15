@@ -1,0 +1,81 @@
+seed,n,entry_id,surname,alliance_name,forename,title,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,getrennt,note
+zuerich-1921-80,1,1921-berufe-732-038,Huber,,Armin,Dr.,Verdauungs- und Stoffwechselkrankheiten,Stadthausquai,5,Kreis 1,1,732,1,,Titel «Dr.» steht in keinem der geprüften Felder
+zuerich-1921-80,2,1921-einwohner-192-043,Fröhlich,Phoebe,Emil Gust,,Schlosser,Klingenstr,43,Kreis 5,,192,1,,
+zuerich-1921-80,3,1921-einwohner-429-073,Modenesi,Acerbis,Giov,,Steinhauer,Gamperstr,11,Kreis 4,,429,1,,
+zuerich-1921-80,4,1921-einwohner-364-014,Kupferschmid,,Magdal,,Krankenpflegerin,Zurlindenstr,229,Kreis 3,,364,1,,
+zuerich-1921-80,5,1921-einwohner-451-014,Nägeli,,Gottfried,,Commis,Auf der Mauer,17,Kreis 1,,451,0,,"Allianzname: gelesen leer, Druck «— -Matter» (Nägeli-Matter)"
+zuerich-1921-80,6,1921-berufe-950-033,Rohrer,,M,,,Seestr,386,Kreis 2,,950,1,,
+zuerich-1921-80,7,1921-einwohner-206-012,Genossenschaft „Gewerbehaus“ in Zürich,,,,,Rämistrasse,35,Kreis 1,,206,1,,
+zuerich-1921-80,8,1921-einwohner-610-049,Stotz,,Magnus,,Möbelpacker,Augustinergasse,12,Kreis 1,,610,1,,
+zuerich-1921-80,9,1921-einwohner-061-086,Baumgartner,,Heinrich,,Strassenarbeiter,Rötistrasse,7,Kreis 6,,61,0,,"strasse: gelesen Rötistrasse, Druck Rötelstrasse"
+zuerich-1921-80,10,1921-einwohner-593-079,Stadtmann,,Ma. Elisab,,Spetterin,Dammstrasse,1,Kreis 6,,593,1,,
+zuerich-1921-80,11,1921-einwohner-052-039,Bänninger und Benninger,,Adolf,,Korrespondent,Hönggerstrasse,140,Kreis 6,,52,1,,"Rubrik «Bänninger und Benninger.» als Familienname übernommen, so gedruckt"
+zuerich-1921-80,12,1921-einwohner-621-037,Suter,Herbster,G. Heinr,,Geschäftsreisender,Bremgartnerstrasse,20,Kreis 3,,621,1,,
+zuerich-1921-80,13,1921-berufe-937-034,Höfliger,,Wilh,,,Werdgässli,58,Kreis 4,,937,1,,
+zuerich-1921-80,14,1921-einwohner-106-070,Brugger,,Karl,,Commis,Lavaterstrasse,90,Kreis 2,,106,1,,
+zuerich-1921-80,15,1921-einwohner-396-028,Maillard,,Gust,,Molkereiarbeiter,St. Jakobstr,57,Kreis 4,,396,1,,
+zuerich-1921-80,16,1921-einwohner-388-095,Löwen-Apotheke,,,,,Bahnhofstrasse,58,Kreis 1,1,388,1,,"Inhaberangabe «(Engi & Co., P.)» und Homöopathie-Depot nur im Text, nicht in den Feldern"
+zuerich-1921-80,17,1921-einwohner-482-025,Polizeiposten,,,,Kreisposten,Gemeindestr,54,Kreis 7,1,482,1,,
+zuerich-1921-80,18,1921-einwohner-645-038,Violand,,Emil,,Spengler,Augustinergasse,6,Kreis 1,,645,1,,
+zuerich-1921-80,19,1921-berufe-871-047,Polygraph. Institut A.G.,,,,,Clausiusstr,21,Kreis 6,1,871,1,,
+zuerich-1921-80,20,1921-einwohner-279-096,Hofstetter,,Jak,,Bäckerei,Brauerstrasse,20,Kreis 4,1,279,1,,
+zuerich-1921-80,21,1921-berufe-797-053,Bamberger,,"Leroy & Co., A.-G",,Fabrik sanitärer Wasserleitungsartikel u. Gasapparate.,Stauffacherquai,42/44,Kreis 4,,797,0,telefon,"vorname/firma: gelesen «Leroy & Co., A.-G», Druck «Leroi & Co., A.-G.»; Firmenname Bamberger, Leroi & Co., A.-G. auf surname und forename verteilt; Hörerzeichen gedruckt, phone_flag leer"
+zuerich-1921-80,22,1921-einwohner-311-061,Isler,,Walter,,Arbeiter beim Abfuhrwesen,Birmensdorferstrasse,306,Kreis 3,,311,1,,
+zuerich-1921-80,23,1921-einwohner-592-032,Squindo,,Arthur,,Kaufmann,Hotzestrasse,33,Kreis 6,,592,1,,
+zuerich-1921-80,24,1921-einwohner-356-008,Kübler,Lipp,Ernst,,Schreiner,Neumarkt,3,Kreis 1,,356,1,,
+zuerich-1921-80,25,1921-einwohner-704-063,Zem brod,Zeller,Karl,,Schmied,Heinrichstrasse,65,Kreis 5,,704,1,,"Leerzeichen im Namen: «Zem brod», Druck Zembrod"
+zuerich-1921-80,26,1921-berufe-913-025,Bertschinger,,A,,Bureau Turica,Graue Gasse,9,Kreis 1,,913,1,,
+zuerich-1921-80,27,1921-einwohner-706-108,Zimmermann,Brunner,Heinr,,Telegraphenbeamter,Zeunerstrasse,11,Kreis 6,,706,1,,
+zuerich-1921-80,28,1921-einwohner-477-037,Pfister,,Hermine,,Obsthändlerin,Dufourstrasse,94,Kreis 8,,477,0,,"civil_status: gelesen «geb. Schüpp», Druck «geb. Schüepp»"
+zuerich-1921-80,29,1921-einwohner-066-002,Behringer,Schurter,Osk,,Kaufm.,Hallwylstrasse,45,Kreis 4,,66,1,,
+zuerich-1921-80,30,1921-einwohner-468-064,Paoli,Chételat,Gius,,Seidenweber,Rainstrasse,3,Kreis 2,,468,1,,
+zuerich-1921-80,31,1921-einwohner-205-044,Gemperle & Bruman,,,,Agenturen in Kolonialwaren und Drogen,Usteristrasse,14,Kreis 1,1,205,1,,
+zuerich-1921-80,32,1921-berufe-728-047,Bänninger,,Rud,,,Universitätstrasse,120,Kreis 6,,728,1,,
+zuerich-1921-80,33,1921-berufe-858-036,Johannes,,Gebr,,,Ritterstr,9,Kreis 7,,858,1,telefon,"Hörerzeichen gedruckt, phone_flag leer"
+zuerich-1921-80,34,1921-berufe-954-017,Schweiz. Medicinal- u. Sanitätsgeschäft Hausmann A.-G.,,,,,Uraniastr,11,Kreis 1,1,954,1,zweite_adresse,Eigene Fabrik: 4 Kanzleistr. 126 fehlt in den Feldern
+zuerich-1921-80,35,1921-einwohner-327-089,Keller,Digelmann,Joh,,Fuhrmann,Neugasse,10,Kreis 5,,327,0,,"Allianzname: gelesen Digelmann, Druck Diggelmann"
+zuerich-1921-80,36,1921-berufe-909-153,Näf,,Ida,,,Klosbachstr,46,Kreis 7,,909,1,,
+zuerich-1921-80,37,1921-einwohner-050-089,Baldegger,Fink,Wilhelm,,Kellner,Forchstrasse,109,Kreis 7,,50,1,,
+zuerich-1921-80,38,1921-einwohner-189-063,Fried,,Salomon,,Schneider,Mutschellenstrasse,93,Kreis 2,,189,1,,
+zuerich-1921-80,39,1921-berufe-909-045,Baumann,,Jos,,,Manessestr,130,Kreis 3,,909,1,,
+zuerich-1921-80,40,1921-einwohner-317-082,Kalkenberger,Münzenmajer,Anton,,Schuhmacher,Gartenhofstrasse,21,Kreis 4,,317,1,,
+zuerich-1921-80,41,1921-einwohner-363-035,Künzli,,Emma,,Part.,Zollstrasse,126,Kreis 5,,363,1,,
+zuerich-1921-80,42,1921-einwohner-027-054,Abel,,Emma,,Telephonistin,Grütlistrasse,17,Kreis 2,,27,1,,
+zuerich-1921-80,43,1921-einwohner-375-103,Lehner,Baumann,Otto,,Schlosser,Schindlerstrasse,10,Kreis 6,,375,1,,
+zuerich-1921-80,44,1921-einwohner-394-065,Mack,Keim,Johannes,,Schmiedmeister,Siegfriedstrasse,3,Kreis 8,1,394,1,,
+zuerich-1921-80,45,1921-einwohner-394-024,Maag,Zahnräder,-Zahnräder A.-G,,,Hardstrasse,219,Kreis 5,1,394,0,,"Firma falsch aufgeteilt: gelesen surname Maag, alliance Zahnräder, forename «-Zahnräder A.-G»; Druck Firma «Maag-Zahnräder A.-G.»"
+zuerich-1921-80,46,1921-einwohner-391-018,Luthard,,Juliana,,Part.,Heliosstrasse,31,Kreis 7,,391,1,,
+zuerich-1921-80,47,1921-einwohner-622-069,Syz,,Karl,,Schmied,Rainstrasse,10,Kreis 2,,622,1,,
+zuerich-1921-80,48,1921-einwohner-625-033,Tenger,,Kaspar,,Heilsarmee-Offiz.,Anwandstrasse,10,Kreis 4,,625,0,,"Allianzname: gelesen leer, Druck «— -Schenkel» (Tenger-Schenkel)"
+zuerich-1921-80,49,1921-einwohner-223-002,Gretler,,Alb,,Schlosser,Zeunerstrasse,7,Kreis 6,,223,1,,
+zuerich-1921-80,50,1921-berufe-881-035,Pfenniger & Cie.,,Emil,,Tech. Versandgeschäft,Claudiusstrasse,2,Kreis 6,1,881,0,,"surname: gelesen Pfenniger & Cie., Druck Pfenninger & Cie.; strasse: gelesen Claudiusstrasse, Druck Clausiusstrasse; hausnummer: gelesen 2, Druck 2/4"
+zuerich-1921-80,51,1921-einwohner-686-038,Wild,Rauh,Joh. Rud,,Techn. Apparate für Textilindustrie,Nordstrasse,24,Kreis 6,1,686,1,,
+zuerich-1921-80,52,1921-einwohner-616-066,Stüssi,,Hans,,Kupferschmied,Laurenzgasse,12,Kreis 6,1,616,1,,
+zuerich-1921-80,53,1921-einwohner-164-090,Eugster,,Hermine,,Part.,Gerechtigkeitsgasse,21,Kreis 1,,164,1,,
+zuerich-1921-80,54,1921-einwohner-242-067,Hafner,,Elisab,,Part.,Hohlstrasse,90,Kreis 4,,242,1,,
+zuerich-1921-80,55,1921-berufe-768-059,Daub,,Alb,,,Militärstr,70,Kreis 4,,768,1,,
+zuerich-1921-80,56,1921-berufe-792-052,Knafl,,J,,,Münsterg,14,Kreis 1,1,792,1,,
+zuerich-1921-80,57,1921-einwohner-418-017,Meier-v.Orelli,Rathgeb,Joh. Jos,,Maschinentechniker,Universitätstrasse,12,Kreis 6,,418,0,,"surname: gelesen Meier-v.Orelli, Druck Meier (Allianzname des Haupteintrags mitgeerbt)"
+zuerich-1921-80,58,1921-einwohner-365-046,Kustere r,Eschmann,,,Maschinenschlosser,Seefeldstr,46,Kreis 8,,365,1,,"Leerzeichen im Namen: «Kustere r», Druck Kusterer"
+zuerich-1921-80,59,1921-berufe-757-084,Meletta,Elmer,E,,,Münsterg,20,Kreis 1,,757,1,,
+zuerich-1921-80,60,1921-einwohner-035-028,Altdorfer,,David,,Samenhandlung,Badenerstr,232,Kreis 4,1,35,1,,
+zuerich-1921-80,61,1921-einwohner-447-040,Mumprecht,Vullien,Walter,,Weinimport,Universitätstr,86,Kreis 6,,447,1,,
+zuerich-1921-80,62,1921-einwohner-439-113,Müller,,Jul,,Maler,Dienerstrasse,2,Kreis 4,,439,1,,
+zuerich-1921-80,63,1921-einwohner-136-068,Derrer,Gut,Emil,,Disponent,Bäckerstrasse,10,Kreis 4,,136,1,,
+zuerich-1921-80,64,1921-einwohner-089-048,Boller,,Hans,,Laboratoriumsgehülfe,Universitätstrasse,115,Kreis 6,,89,1,,
+zuerich-1921-80,65,1921-berufe-810-043,Simmen,Büchi,,,,Badenerstrasse,250,Kreis 4,,810,1,,
+zuerich-1921-80,66,1921-berufe-941-036,Wernli,,Otto,,,Bäckerstr,19,Kreis 4,1,941,1,,
+zuerich-1921-80,67,1921-einwohner-220-075,Graf,Zahner,Gottlieb,,Glasmaler,Scheuchzerstr,72,Kreis 5,,220,1,,
+zuerich-1921-80,68,1921-einwohner-577-051,Senftleben,,Gust,,Ingenieur,Plattenstrasse,29,Kreis 7,1,577,1,,
+zuerich-1921-80,69,1921-einwohner-497-019,Richardon,,Cecilie,,,Seefeldstr,40,Kreis 8,,497,1,,
+zuerich-1921-80,70,1921-berufe-753-066,Katzenstein,,James,,Vertreter grösster ausländ. Strumpfwaren- u. Handschuh-Fabriken (nur en gros).,Russenweg,10,Kreis 8,1,753,1,,
+zuerich-1921-80,71,1921-berufe-948-043,Huber,,J,,,Kehlhofstr,2,Kreis 3,1,948,1,,
+zuerich-1921-80,72,1921-berufe-846-097,Luther & Schreiber,,,,,Fabrikstrasse,26,Kreis 5,1,846,1,,
+zuerich-1921-80,73,1921-einwohner-481-002,Platt,,Josepha,,Spetterin,Heinrichstrasse,110,Kreis 5,,481,1,,
+zuerich-1921-80,74,1921-berufe-845-031,Frey Söhne,,,,,Hafnerstr,41,Kreis 5,1,845,1,,
+zuerich-1921-80,75,1921-berufe-863-035,Straub & Co.,,,,,Gessnerallee,54,Kreis 1,1,863,1,,
+zuerich-1921-80,76,1921-einwohner-364-031,Kupper,,Werner,,Telephonarbeiter,Goldbrunnenstr,134,Kreis 3,,364,1,,
+zuerich-1921-80,77,1921-einwohner-116-002,Bühler,Bachmann,R,,Handlanger,Ackerstrasse,50,Kreis 5,,116,1,telefon,"Hörerzeichen gedruckt, phone_flag leer"
+zuerich-1921-80,78,1921-einwohner-082-077,Bleuler,,Herm,,Gärtnerhandlanger,Bederstrasse,108,Kreis 2,,82,1,,
+zuerich-1921-80,79,1921-einwohner-298-013,Hunziker,,Kath,,Spetterin,Seewartstrasse,20,Kreis 2,,298,1,,
+zuerich-1921-80,80,1921-berufe-769-134,Jacquet,,Karl,,,Krebsgasse,10,Kreis 1,1,769,1,,
