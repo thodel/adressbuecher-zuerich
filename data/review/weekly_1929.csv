@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1929,1,1929-berufe-1154-059,Albisser,M,,Weinplatz,4,Kreis 1,,1154,1,
+1929,2,1929-berufe-1186-144,Zintzmeyer,Fr,Schreibarbeiten,Stampfenbachstrasse,28,Kreis 6,,1186,0,"Rubrik «Schneidermeister» durch den Abgleich richtig gesetzt (gelesen war der Kolumnentitel «Schreibarbeiten»), der Beruf «Schreibarbeiten» blieb aber falsch stehen"
+1929,3,1929-berufe-1196-017,Preuss,J. R,Sensale,Zürichbergstr,221,Kreis 7,,1196,1,
+1929,4,1929-einwohner-074-010,Bär,Martha,Part.,Falkenstr,17,Kreis 1,,74,1,
+1929,5,1929-einwohner-076-043,Bärtschi,Emma,Knabenschneiderin,Dufourstr,138,Kreis 8,,76,1,
+1929,6,1929-einwohner-132-046,Bornhauser,Hermann,a. Sekretär,Hotzestr,28,Kreis 6,,132,1,
+1929,7,1929-einwohner-377-063,Helbeck,Maria,,Königengasse,2,Kreis 1,,377,0,"gedruckt «Köngengasse» (Druckfehler), gelesen «Königengasse»: Strasse sachlich richtig, aber nicht wie gedruckt"
+1929,8,1929-einwohner-501-034,Krättli,Oskar,Bankcommis,Renggerstr,70,Kreis 2,,501,1,
+1929,9,1929-einwohner-599-080,Meyer,Anton J,Buchhalter,Stampfenbachstrasse,34a,Kreis 6,,599,1,
+1929,10,1929-einwohner-641-019,Nava,Annita,Part.,Morgartenstr,9,Kreis 4,,641,1,
+1929,11,1929-einwohner-690-019,Räber,Anna K. M,Zigarren- und Kaffee-Geschäft,Schanzeneggstr,4,Kreis 2,,690,1,
+1929,12,1929-einwohner-758-076,Scheurer,Alice,Einlegerin,Rosengartenstr,10,Kreis 6,,758,1,
+1929,13,1929-einwohner-805-069,Richard,,Theatermaler,Trittligasse,2,Kreis 1,,805,0,"Gedankenstrich nicht gelesen: «Richard» als Familienname statt Schweizer, Richard"
+1929,14,1929-einwohner-829-056,Spiess,Theodor J,Hilfsmaschinist,Nordstr,299,Kreis 6,,829,1,
+1929,15,1929-einwohner-838-034,Stähli,Rudolf,Hauptlehrer der Handelsschule des K.V.,Kurvenstr,23,Kreis 6,,838,1,
+1929,16,1929-einwohner-842-073,Stäubli,Konrad,Part.,Nordstr,52,Kreis 6,,842,1,
+1929,17,1929-einwohner-895-061,Tuggener,Hans,Buchhalter,Titlisstr,60,Kreis 7,,895,1,
+1929,18,1929-einwohner-897-078,Ulbrich,Auguste,Part.,Mutschellenstr,197,Kreis 2,,897,1,
+1929,19,1929-einwohner-917-029,Vonrufs,Pauline,,Schipfe,4,Kreis 1,,917,1,
+1929,20,1929-einwohner-968-068,Winzeler,Klara,Ladentochter,Florastr,54,Kreis 8,,968,1,

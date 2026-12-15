@@ -101,6 +101,12 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   1928 nicht). Einwohner S. 35–953 (stimmt); das Berufsregister reicht von S. 963 (Spaltenseite 3) bis S. 1184 (224), der
   Wochenlauf las S. 964–1184: nur S. 963 nicht gelesen. 47 Seiten nicht sauber beendet. Der Share war beim Holen wieder nicht
   erreichbar («Host is down»); geholt aus `/home/dh/adressbuch_qwen/full/zurich1928/`.
+- **1929** übernommen am 15.12.2026 (Stichprobe 17/20; Abgleich gegen 1927, 1928 und 1930, ohne Rubriknamen; 1928 sieht
+  1929 nicht). Einwohner S. 33–1004 (stimmt; die Spaltenseiten 517–518 fehlen im Digitalisat); das Berufsregister reicht von
+  S. 1015 (Spaltenseite 3) bis S. 1243 (231), der Wochenlauf las nur S. 1016–1230: S. 1015 und S. 1231–1243 (Wirtschaften ab
+  «Casino Tiefenbrunnen») nicht gelesen. 26 Seiten nicht sauber beendet. Der Share war wieder erreichbar.
+  Offen: gibt der Abgleich Einträge der vorigen Rubrik zurück, bleibt die verlesene Rubrik in `occupation_raw` stehen, wo
+  das Modell sie auch als Beruf gelesen hat (1929: 77 von 476 Einträgen, 1928: 55 von 452, 1927: 37 von 477).
 - **1921** nicht übernommen am 12.12.2026 (Stichprobe 15/20, `data/review/weekly_1921.csv`; Seitenbereiche stimmen: Einwohner
   S. 27–714, Berufe S. 723–956). Offen: Neulesung (Gemini) oder eine Regel für Vornamen, die das Modell als Allianznamen
   ablegt («— Ludwig, Gärtnermeister»; in jedem Band einige hundert Zeilen).

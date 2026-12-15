@@ -85,7 +85,7 @@ OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "188
 # auch mit Stockwerk: «7 I ZV»), die übrigen noch mit der alten Gemeinde («Seestr. 54 E.», «Münsterg. 9 Z.»).
 Z_KREIS_VOLS = ("1894",)
 Z_KREIS = rf"(?:{FLOOR}\s*)?Z\s?(I{{1,3}}|IV|V)(?![a-zIV])"
-KREIS = {"1895": r"I{1,3}|IV|V", "1896": r"I{1,3}|IV|V", "1897": r"I{1,3}|IV|V", "1898": r"I{1,3}|IV|V", "1899": r"I{1,3}|IV|V", "1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1921": r"[1-8]", "1922": r"[1-8]", "1923": r"[1-8]", "1924": r"[1-8]", "1925": r"[1-8]", "1926": r"[1-8]", "1927": r"[1-8]", "1928": r"[1-8]", "1930": r"[1-8]",
+KREIS = {"1895": r"I{1,3}|IV|V", "1896": r"I{1,3}|IV|V", "1897": r"I{1,3}|IV|V", "1898": r"I{1,3}|IV|V", "1899": r"I{1,3}|IV|V", "1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1921": r"[1-8]", "1922": r"[1-8]", "1923": r"[1-8]", "1924": r"[1-8]", "1925": r"[1-8]", "1926": r"[1-8]", "1927": r"[1-8]", "1928": r"[1-8]", "1929": r"[1-8]", "1930": r"[1-8]",
          "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
 # Kreis vor der Strasse, je nach Band (für clean_street): bis 1930 wie bisher, ab 1935 auch 9–11
@@ -247,6 +247,11 @@ SECTIONS = {
     # («Abfälle») bis S. 1184 = 224 («Zwiebeln u. Knoblauch»); S. 1185–1188 Inserate, ab S. 1189 das Häuserverzeichnis.
     # Nicht gelesen: S. 963 (der Wochenlauf las S. 964–1184).
     "1928": [("einwohner", 35, 953), ("berufe", 963, 1184)],
+    # 1929: S. 33 = 1 «Abbadati» bis S. 1004 = 974 («Zysset»; darunter Inserat), die Spaltenseiten 517–518 («Liquidator A.-G.» bis
+    # «Löhle») fehlen im Digitalisat zwischen S. 548 und 549; S. 1005–1014 Inserate und Titel; Berufe S. 1015 = 3 («Abfälle») bis
+    # S. 1243 = 231 («Zwiebeln u. Knoblauch»); S. 1244–1248 Inserate und Titel, ab S. 1249 das Häuserverzeichnis.
+    # Nicht gelesen: S. 1015 und S. 1231–1243 (Wirtschaften ab «Casino Tiefenbrunnen»; der Wochenlauf las S. 1016–1230).
+    "1929": [("einwohner", 33, 1004), ("berufe", 1015, 1243)],
     "1930": [("einwohner", 42, 1072), ("berufe", 1073, 1303)],  # S. 1304–1306: Inserate und Titel, ab S. 1307 das Häuserverzeichnis
     "1935": [("einwohner", 35, 1190), ("berufe", 1191, 1439)],  # S. 34: Inserat «La Suisse»; ab S. 1440 Inserate, Titel, Häuserverzeichnis
     # S. 28: Inserat «La Suisse», S. 29: Erläuterungen; S. 1314–1318: Inserate und Titel des Branchenregisters;
