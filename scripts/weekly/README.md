@@ -113,6 +113,12 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   636 Strassen berichtigt (1929: 334), meist beschädigter Satz («s'r» für «str»); sechs zufällige am Bild geprüft, alle richtig.
   Offen: «Boss hard» für gedrucktes «Bosshard» (1931 alle 151 Einträge, 1926–1930 zusammen 619) liesse sich in `convert.py`
   für alle Bände beheben; «B'hofstr» (Bahnhofstrasse) macht der Abgleich zu «Hofstr».
+- **1932** übernommen am 16.12.2026 (Stichprobe 16/20, genau an der Schwelle; Abgleich gegen 1930, 1931 und 1935, ohne
+  Rubriknamen; 1931 sieht 1932 nicht). Einwohner S. 37–1166 (stimmt); das Berufsregister reicht von S. 1177 (Spaltenseite 3)
+  bis S. 1421 (247), der Wochenlauf las nur S. 1177–1407: S. 1408–1421 (Wirtschaften ab «Freihof» bis Schluss) nicht gelesen.
+  10 Seiten nicht sauber beendet. Offen für `convert.py`, in mehreren Bänden gleich: Kopfzeilen am Spaltenanfang («Favre.») als
+  eigene Einträge ohne Adresse (nach Muster gezählt 1929: 234, 1930: 301, 1931: 408, 1932: 435) und «Genossenschaft Neugut» nur als «Neugut»
+  (1931 und 1932 je 104).
 - **1921** übernommen am 15.12.2026: neue Stichprobe 71/80 (`data/review/weekly_1921_2.csv`; erste am 12.12.2026 15/20), mit `word_fix`
   wie 1894. Seitenbereiche stimmen (Einwohner S. 27–714, Berufe S. 723–956). Liegt ein neuer Band knapp unter 80 %, lohnt sich vor einer
   Neulesung eine grössere Stichprobe: 20 Einträge streuen um ±18 Prozentpunkte.

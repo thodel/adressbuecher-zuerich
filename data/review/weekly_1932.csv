@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1932,1,1932-berufe-1275-066,"Hüni, E. & Cie.",,Holzhandlungen en gros,Schützengrasse,19,Kreis 1,1,1275,1,«Schützengrasse» steht so im Druck (Druckfehler)
+1932,2,1932-berufe-1329-070,Kessler,Hedwig,Pedicure-Manicure,Bahnhofstr,92,Kreis 1,1,1329,1,
+1932,3,1932-berufe-1344-058,Reutlinger,Ad,Rechtsanwalt,Albisstrasse,74,Kreis 2,1,1344,1,
+1932,4,1932-einwohner-092-053,Baum,Elsa J,Bureauangestellte,Forchstr,144,Kreis 7,,92,1,
+1932,5,1932-einwohner-1148-045,Zellweger,Oskar,Nähmaschinengeschäft u. mech. Werkstätte,Verdstr,71,Kreis 4,1,1148,0,«Verdstr» statt «Werdstr.»
+1932,6,1932-einwohner-255-087,& Co. K. Verlagsaktiengesellschaft,,,Bahnhofstrasse,74,Kreis 1,1,255,0,Firma «Egli & Co. K. Verlagsaktiengesellschaft»: Familienname ohne «Egli»
+1932,7,1932-einwohner-268-069,Erne,Barbara,Wäscherin,Nietengasse,7,Kreis 4,,268,1,
+1932,8,1932-einwohner-280-001,Favre,,,,,,,280,0,Kopfzeile «Favre.» (Fortsetzung am Seitenanfang) als eigener Eintrag
+1932,9,1932-einwohner-304-012,Frei,Eduard,Bauschlosser,Fröhlichstrasse,27,Kreis 8,,304,1,
+1932,10,1932-einwohner-343-084,Neugut,,,Sonneggstr,55,Kreis 6,,343,0,Firma «Genossenschaft Neugut»: nur «Neugut» als Name
+1932,11,1932-einwohner-345-025,Genossenschaft zur Förderung des Gefrierfleischkonsums,,,Uetlibergstr,185,Kreis 3,,345,1,
+1932,12,1932-einwohner-430-006,Hedinger,Barbara,Part.,Rotachstr,23,Kreis 3,,430,1,
+1932,13,1932-einwohner-451-018,Hiestand,Ernst,Velomechaniker,Albisstr,140,Kreis 2,,451,1,
+1932,14,1932-einwohner-495-063,Hurter,Eduard,Weibel,Waffenplatzstr,78,Kreis 2,,495,1,
+1932,15,1932-einwohner-627-067,Lewens,Ludwig,Buchbdr.,Rötelstr,9,Kreis 6,,627,1,
+1932,16,1932-einwohner-667-018,Mattli,Alois,Schlosser,Johannesgasse,6,Kreis 4,,667,1,
+1932,17,1932-einwohner-736-005,Müri,Emil G,Postangest.,Morgartenstr,22,Kreis 4,,736,1,
+1932,18,1932-einwohner-830-009,Romang,Werner,Architekt,Seeblickstr,4,Kreis 2,1,830,1,
+1932,19,1932-einwohner-899-090,Schmid,Walter,Hilfsarbeiter,Kanzleistr,93,Kreis 4,,899,1,
+1932,20,1932-einwohner-926-041,Schupisser,Adolf,Hilfsarbeiter,Sihlquai,282,Kreis 5,,926,1,
