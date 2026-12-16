@@ -3,8 +3,7 @@
     python scripts/convert.py
 
 Schreibt je Band data/csv/04_entries_<Band>.csv (Einwohner) und 04_berufe_<Band>.csv (Berufsregister), 03_sections.csv
-(welche Seiten in welchen Teil gehen) und 10_authority_links.csv (leer: Normdaten verknüpft
-«Vernetzte Schweiz» über die Einheiten, nicht dieses Repo).
+(welche Seiten in welchen Teil gehen). Die geprüften Normdaten (10_authority_links.csv) schreibt 83_geprueft.py.
 
 Übernommen werden nur das Einwohnerverzeichnis und das Berufsregister der Stadt; Inserate (Seiten mit
 weniger als zehn Einträgen), Vorspann, Behörden, Häuserverzeichnisse und Querverweise nicht.
@@ -29,11 +28,6 @@ FIELDS = [
     "civil_status", "relation", "occupation_raw", "origin_raw", "origin_canton", "address_seq",
     "address_role", "street_raw", "building_no", "phone_flag", "heading", "parse_method",
     "parse_confidence", "residual", "text", "municipality", "qa_flags", "district",
-]
-AUTH_FIELDS = [
-    "entry_id", "kind", "volume", "surname", "forename", "occupation", "origin", "qid", "label", "birth",
-    "death", "hls_id", "gnd", "wd_description", "wd_occupations", "evidence", "score", "n_candidates",
-    "tier", "hls_origins", "hls_head", "hls_check",
 ]
 METHOD = "qwen3.8-27b, Bild 2x"
 # Mit Gemini gelesen, weil die qwen-Lesung unter 80 % blieb (scripts/gemini/): Text und Felder von Gemini, Zeichen vor dem Namen von qwen
@@ -647,8 +641,7 @@ def main() -> None:
     files += [(f"04_berufe_{v}.csv", [r for r in berufe if r["volume"] == v], FIELDS) for v in SECTIONS
               if any(n == "berufe" for n, *_ in SECTIONS[v])]
     for name, rows, fields in (*files,
-                               ("03_sections.csv", sections, ["volume", "section", "page_from", "page_to"]),
-                               ("10_authority_links.csv", [], AUTH_FIELDS)):
+                               ("03_sections.csv", sections, ["volume", "section", "page_from", "page_to"])):
         with open(CSV / name, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=fields)
             w.writeheader()

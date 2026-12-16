@@ -82,7 +82,7 @@ def load_auth() -> dict[str, list]:
     if not p.exists():
         return out
     for r in csv.DictReader(p.open(encoding="utf-8")):
-        note = " · ".join(x for x in (r["life"], r["field"].replace("|", ", "), f"ungeprüft, {r['tier']}", r["note"]) if x)
+        note = " · ".join(x for x in (r["life"], r["field"].replace("|", ", "), "geprüft" if r["tier"] == "geprüft" else f"ungeprüft, {r['tier']}", r["note"]) if x)
         ls = []
         if r["qid"]:
             ls.append(["wd", r["label"] or r["qid"], f"https://www.wikidata.org/wiki/{r['qid']}", f"Wikidata · {note}"])

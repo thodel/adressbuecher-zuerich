@@ -66,7 +66,7 @@ LABELS = {"entry_id": "ID", "volume": "Band", "page": "Seite", "surname": "Name"
           "origin_raw": "Zusatz", "street_raw": "Strasse", "building_no": "Nr.", "phone_flag": "Tel.",
           "entry_type": "Typ", "parse_confidence": "Konfidenz", "qa_flags": "Hinweise", "heading": "Rubrik",
           "text": "Gelesene Zeile", "telefon": "Telefonbuch", "area": "Gebiet",
-          "other_volume": "Anderer Band", "authority": "Normdaten (ungeprüft)", "zeitreise": "Karte damals"}
+          "other_volume": "Anderer Band", "authority": "Normdaten", "zeitreise": "Karte damals"}
 
 QA = {"street_rare": "Strasse nur einmal im Band",
       "dehyphen": "Zeilenend-Trennung zusammengezogen",
@@ -356,7 +356,7 @@ __CITYBAR__
         <h2>Verknüpfungen</h2>
         <ul>
           <li><b>Andere Bände:</b> __NOTHER__ Einträge sind automatisch mit derselben Person in mindestens einem anderen Band verbunden (gleicher Familienname, passender Vorname, dazu Beruf, Strasse, Allianzname); mehrdeutige Fälle bleiben offen.</li>
-          <li><b>Normdaten:</b> __NAUTH__ Einträge haben einen <b>ungeprüften</b> Kandidaten aus dem HLS bzw. Wikidata (Person mit Bezug zur Gemeinde, lebte im Jahr des Bandes, Name und Vorname passen, Beruf passt zum Feld oder der Name ist selten).</li>
+          <li><b>Normdaten:</b> __NAUTHOK__ Einträge sind mit einer Person des HLS verknüpft und am Artikel <b>geprüft</b> (Ehefrau, Beruf, Ort, Jahre; vom Modell gelesen oder nach Regel); __NAUTH__ weitere haben einen <b>ungeprüften</b> Kandidaten aus dem HLS bzw. Wikidata (Person mit Bezug zur Gemeinde, lebte im Jahr des Bandes, Name und Vorname passen, Beruf passt zum Feld oder der Name ist selten).</li>
           <li><b>Karte damals:</b> Link auf die Siegfriedkarte des Jahres (swisstopo Zeitreise) an der Strasse (Lage nach OpenStreetMap, nur wenn sie im Quartier des gedruckten Kreises bzw. der alten Gemeinde liegt), sonst an der Stadtmitte. Dazu die <a href="karte.html">Karte</a> aller Einträge.</li>
         </ul>
         <h2>Seitenbilder</h2>
@@ -505,7 +505,7 @@ function cell(col, v, r) {
     const links = [hls ? `<a href="https://hls-dhs-dss.ch/de/articles/${esc(hls)}/" target="_blank" rel="noopener">HLS</a>` : '',
       qid ? `<a href="https://www.wikidata.org/wiki/${esc(qid)}" target="_blank" rel="noopener">Wikidata</a>` : '',
       gnd ? `<a href="https://d-nb.info/gnd/${esc(gnd)}" target="_blank" rel="noopener">GND</a>` : ''].filter(Boolean).join(' · ');
-    return `<td class="wide" title="${esc(field + (note ? ' · ' + note : ''))}">${esc(label)} <small>${esc(life)}</small> · ${links} <span class="pill ${tier === 'wahrscheinlich' ? 'high' : 'medium'}" title="ungeprüfter Kandidat">${esc(tier)}</span></td>`;
+    return `<td class="wide" title="${esc([field, note].filter(Boolean).join(' · '))}">${esc(label)} <small>${esc(life)}</small> · ${links} <span class="pill ${tier === 'geprüft' ? 'high' : 'medium'}" title="${tier === 'geprüft' ? 'am HLS-Artikel geprüft' : 'ungeprüfter Kandidat'}">${tier === 'geprüft' ? (note.startsWith('plausibel') ? 'geprüft: plausibel' : 'geprüft') : esc(tier) + ', ungeprüft'}</span></td>`;
   }
   if (col === 'zeitreise') {
     const cols = META.tabs[tab].cols, sk = r[cols.indexOf('street_key')], ar = r[cols.indexOf('area')];
@@ -723,7 +723,8 @@ def main() -> None:
             .replace("__QA__", json.dumps(QA, ensure_ascii=False))
             .replace("__GEO__", json.dumps(GEO, ensure_ascii=False, separators=(",", ":")))
             .replace("__NOTHER__", f"{n_other:,}".replace(",", "\u202f"))
-            .replace("__NAUTH__", f"{len(AUTH):,}".replace(",", "\u202f"))
+            .replace("__NAUTHOK__", f"{(n_ok := sum(v.startswith('geprüft|') for v in AUTH.values())):,}".replace(",", "\u202f"))
+            .replace("__NAUTH__", f"{len(AUTH) - n_ok:,}".replace(",", "\u202f"))
             .replace("__REASONS__", json.dumps(REASONS, ensure_ascii=False))
             .replace("__REPORTED__", json.dumps(reported, ensure_ascii=False))
             .replace("__VOLLIST__", "".join(f"<li><b>{v}</b> · {VOLUMES[v]}: {fmt(n['einwohner'][v])} Einwohner"

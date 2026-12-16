@@ -16,7 +16,13 @@ Bandes lebte und mindestens 18 war (soweit die Daten das sagen), der Familiennam
   in FIT) oder der Familienname im Band selten sein (höchstens 3 Einträge);
 - **möglich**: sonst, wenn Beruf oder Seltenheit passen (also auch bei blosser Initiale oder mehreren Einträgen).
 
-Das sind **ungeprüfte Kandidaten**; die Seite zeigt sie so an. Ergebnis: web/normdaten.csv.
+Kein Kandidat wird, wer ein Handwerk ausübt, das dem Feld der Person widerspricht (HANDWERK: Sattlermeister August
+Mühlebach ist nicht der Agronom), und wer in einem Verzeichnis
+eines Bandes auf mehr als drei Einträge passt («Johann Jakob Müller» hing sonst an 582 Einträgen).
+
+Das sind **ungeprüfte Kandidaten**; die Seite zeigt sie so an. Was am HLS-Artikel geprüft ist
+(data/csv/10_authority_links.csv, scripts/83_geprueft.py), geht vor: bestätigt oder plausibel → Stufe **geprüft**,
+falsch → kein Kandidat mehr. Ergebnis: web/normdaten.csv.
 """
 from __future__ import annotations
 
@@ -62,6 +68,29 @@ def fits(occupation: str, field: str) -> bool:
     return any(re.search(FIT[k], occ) and re.search(FIELD[k], fld) for k in FIT)
 
 
+HANDWERK = re.compile(r"sattler|tapezier|schuster|schuhmach|schreiner|schlosser|schmied|dreher|spengler|zimmermann|maurer"
+                      r"|bäcker|metzger|schneider|coiffeur|taglöhn|handlanger|landarb|wickler|fuhrhalter|gärtner"
+                      r"|sellier|tapissier|cordonnier|menuisier|serrurier|boulanger|boucher|tailleur|coiffeur|jardinier", re.I)
+
+
+def contradicts(occupation: str, field: str) -> bool:
+    """Handwerk im Adressbuch, aber das Feld der Person ist bekannt und nicht die Wirtschaft (oder die Politik)."""
+    return bool(field and HANDWERK.search(occupation) and not re.search(f"{FIELD['wirtschaft']}|{FIELD['polit']}", field.lower()))
+
+
+def reviewed() -> tuple[dict[str, dict], set[tuple[str, str]]]:
+    """(Eintrag → geprüfte Verknüpfung, {(Eintrag, QID oder HLS-Nummer)} der als falsch erkannten)."""
+    p = CSV_DIR / "10_authority_links.csv"
+    ok, wrong = {}, set()
+    for r in csv.DictReader(p.open(encoding="utf-8")) if p.exists() else ():
+        verdict = r["hls_check"].split(":")[0]
+        if verdict in ("bestätigt", "plausibel"):
+            ok[r["entry_id"]] = r
+        elif verdict == "falsch":
+            wrong |= {(r["entry_id"], x) for x in (r["qid"], r["hls_id"]) if x}
+    return ok, wrong
+
+
 def full_given(w: dict) -> str:
     """Alle Vornamen aus dem Label («Johann Ludwig Spyri» → «Johann Ludwig»), Bindestrich als Trenner («Charles-Juste»
     passt zu «Charles»). Das Feld given nennt oft nur den ersten, und «Johann» passte zu «Joh. Bernhard» Spyri."""
@@ -103,12 +132,19 @@ def main() -> None:
     commit = subprocess.run(["git", "-C", str(args.vs), "rev-parse", args.commit], check=True,
                             capture_output=True, text=True).stdout.strip()
 
-    entries = []
-    for f in sorted(p.name for p in CSV_DIR.glob("04_*.csv") if "probe" not in p.name):  # Einwohner, Berufe, ggf. Gemeinden
-        entries += [r for r in csv.DictReader((CSV_DIR / f).open(encoding="utf-8")) if r["entry_type"] == "person"]
-    for r in entries:
-        r["municipality"] = r.get("municipality") or Path.cwd().name.removeprefix("adressbuecher-").capitalize()
-    munis = {r["municipality"] for r in entries if r["municipality"]}
+    def persons():  # als Strom: 62 Bände mit 4,4 Mio. Einträgen passen nicht zusammen in den Speicher
+        home = Path.cwd().name.removeprefix("adressbuecher-").capitalize().replace("ue", "ü")
+        for p in sorted(p for p in CSV_DIR.glob("04_*.csv") if "probe" not in p.name):  # Einwohner, Berufe, ggf. Gemeinden
+            with p.open(encoding="utf-8") as fh:
+                for r in csv.DictReader(fh):
+                    if r["entry_type"] == "person":
+                        r["municipality"] = r.get("municipality") or home
+                        yield r
+
+    folded = {}
+    key_of = lambda s: folded.get(s) or folded.setdefault(s, fold(s))
+    n_sur = Counter((r["volume"], r["municipality"], key_of(r["surname"])) for r in persons())
+    munis = {m for _v, m, _s in n_sur if m}
     bfs = {}
     for r in csv.DictReader(io.StringIO(git_show(args.vs, commit, "data/ref/municipalities_1914.csv").decode())):
         # Bern und Zürich haben 1914 keine eigene BFS-Nummer in der Tabelle (leer); dann gilt die heutige, aber nur für
@@ -116,7 +152,7 @@ def main() -> None:
         code = r["bfs"] or (r["bfs_today"] if r["name"] == r["name_today"] else "")
         if r["name"] in munis and code:
             bfs.setdefault(code, r["name"])
-    vols = sorted({int(r["volume"]) for r in entries})
+    vols = sorted({int(v[:4]) for v, _m, _s in n_sur})
 
     # Personen je (Gemeinde, Familienname): [(Quelle, id, Vorname, Name, geb., gest., Jahre am Ort, qid, hls, gnd, Feld)]
     people = defaultdict(list)
@@ -160,11 +196,10 @@ def main() -> None:
                         "death": year(w["death"]), "from": None, "to": None, "hls": w["hls_id"], "qid": w["qid"],
                         "gnd": w["gnd"], "field": occ})
 
-    n_sur = Counter((e["volume"], e["municipality"], fold(e["surname"])) for e in entries)
     cand = defaultdict(list)  # (Person-Schlüssel, Band) → [(Punkte, Eintrag)]
-    for e in entries:
-        vol = int(e["volume"])
-        for p in people.get((e["municipality"], fold(e["surname"]).replace(" ", "")), []):
+    for e in persons():
+        vol = int(e["volume"][:4])
+        for p in people.get((e["municipality"], key_of(e["surname"]).replace(" ", "")), []):
             if p["birth"] and vol - p["birth"] < 18 or p["death"] and p["death"] < vol:
                 continue
             if p["from"] and not (p["from"] - 5 <= vol <= p["to"] + 5):
@@ -180,6 +215,7 @@ def main() -> None:
                 continue  # dieselbe Person aus HLS und Wikidata: ein Eintrag zählt nur einmal (HLS zuerst)
             p = {**p, "ntok": min(len(e["forename"].split()), len(p["given"].split()))}  # passende Vornamen
             cand[(key, vol)].append((fs, e, p))
+    ok, wrong = reviewed()
     out, stats = {}, Counter()
     for (key, vol), cs in cand.items():
         cs.sort(key=lambda c: -c[0])
@@ -187,8 +223,14 @@ def main() -> None:
         top = [c for c in cs if c[0] == best]
         per_sec = Counter(e["section"] for _fs, e, _p in top)
         for fs, e, p in top:
+            if e["entry_id"] in ok or {(e["entry_id"], p["qid"]), (e["entry_id"], p["hls"])} & wrong:
+                continue
+            if per_sec[e["section"]] > 3:
+                continue  # wer im selben Verzeichnis auf viele passt («Hans Müller»), ist nicht bestimmbar
             # dieselbe Person steht oft im Einwohnerverzeichnis und im Berufsregister: eindeutig je Verzeichnis genügt
             occ = " ".join((e["title"], e["occupation_raw"], e["heading"]))
+            if contradicts(occ, p["field"]):
+                continue
             fit = fits(occ, p["field"])
             rare = n_sur[(e["volume"], e["municipality"], fold(e["surname"]))] <= 3
             if fs >= 2 and per_sec[e["section"]] == 1 and (fit or rare):
@@ -209,6 +251,10 @@ def main() -> None:
                                   "life": f"{p['birth'] or ''}–{p['death'] or ''}", "hls_id": p["hls"], "qid": p["qid"],
                                   "gnd": p["gnd"], "field": p["field"][:80], "source": p["src"], "note": "",
                                   "ntok": p["ntok"]}
+    for eid, r in ok.items():
+        out[eid] = {"entry_id": eid, "tier": "geprüft", "label": r["label"], "life": f"{r['birth']}–{r['death']}",
+                    "hls_id": r["hls_id"], "qid": r["qid"], "gnd": r["gnd"], "field": r["wd_occupations"][:80],
+                    "source": "hls" if r["hls_id"] else "wikidata", "note": r["hls_check"]}
     for r in out.values():
         stats[r["tier"]] += 1
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -220,8 +266,8 @@ def main() -> None:
     (OUT.parent / "normdaten_source.txt").write_text(
         f"web/normdaten.csv aus thodel/vernetzte-schweiz @ {commit}\n(data/norm/hls_coverage.csv.gz, "
         "data/ref/wikidata_persons.csv.gz, data/ref/municipalities_1914.csv) mit scripts/82_normdaten.py; "
-        "ungeprüfte Kandidaten\n", encoding="utf-8")
-    print(f"{len(entries)} Personen-Einträge, {sum(len(v) for v in people.values())} Normdaten-Personen an "
+        "Stufe «geprüft» aus data/csv/10_authority_links.csv, sonst ungeprüfte Kandidaten\n", encoding="utf-8")
+    print(f"{sum(n_sur.values())} Personen-Einträge, {sum(len(v) for v in people.values())} Normdaten-Personen an "
           f"{len(munis)} Gemeinden → {len(out)} Einträge mit Kandidat: " + ", ".join(f"{k} {v}" for k, v in stats.items()))
 
 

@@ -89,8 +89,8 @@ Leer, wenn nichts dasteht oder der Eintrag ausserhalb der Stadt liegt (dann steh
 - `data/csv/04_berufe_<Band>.csv`: Berufsregister; der Beruf steht in `heading`.
 - `data/csv/03_sections.csv`: welche Seiten in welchen Teil gehen.
 - `data/csv/00_volumes.csv`: die Bände mit Prüfsumme des PDFs.
-- `data/csv/10_authority_links.csv`: leer. Normdaten (Wikidata, HLS, GND) verknüpft «Vernetzte
-  Schweiz» über die Personen, nicht dieses Repo.
+- `data/csv/32_hls_check.csv`: Urteile je Person des Historischen Lexikons (bestätigt, plausibel, falsch) mit Begründung;
+  daraus schreibt `scripts/83_geprueft.py` `data/csv/10_authority_links.csv` (HLS, Wikidata, GND je Eintrag).
 - `data/qwen/<Jahr>/`: die Lesung, wie sie vom Modell kam (`entries.csv`, je Seite `pages.csv`); `data/gemini/<Jahr>/` ebenso für 1905, 1906, 1908 und 1912;
   `data/gemini/luecken/<Jahr>.csv`: einzelne Seiten der qwen-Bände, die Gemini las.
 
@@ -310,7 +310,21 @@ leiten von der Startseite dorthin weiter.
   (`web/telefon.csv`, Commit in `telefon_source.txt`).
 - `scripts/81_baende.py`: dieselbe Person in den anderen Bänden (`web/baende.csv`, im Repo gepackt je Jahr
   als `web/baende/<Jahr>.csv.gz`; `90_seite.py` teilt und packt neu, wenn die .csv neuer ist).
-- `scripts/82_normdaten.py --vs …`: ungeprüfte Kandidaten aus HLS und Wikidata (`web/normdaten.csv`).
+- `scripts/83_geprueft.py --vs …`, danach `scripts/82_normdaten.py --vs …`: geprüfte Personen und ungeprüfte Kandidaten aus
+  HLS und Wikidata (`web/normdaten.csv`).
+
+### Normdaten, am HLS-Artikel geprüft (16.12.2026)
+
+1 562 Personen des Historischen Lexikons sind an 18 051 Einträgen verknüpft, davon 1 429 bestätigt und 133 nur plausibel; 6 185
+Einträge sind als Verwechslung ausgeschlossen (Vater, Sohn, Namensvetter).
+
+- **Gelesen:** 1 494 Personen, bei denen Ehefrau oder Beruf und voller Vorname zum Artikel passen. Die Urteile stammen vom Modell.
+  Eine Gegenprobe von 40 zufälligen Zuordnungen am Artikel ergab 38 stimmige und 2 fragliche.
+- **Nach Regel, nicht einzeln gelesen:** 659 Personen (7 549 Einträge, Begründung «Regel: …»). Die im Artikel genannte Ehefrau, der volle
+  Vorname und der Beruf stimmen überein; dazu kommen Einträge derselben Person an derselben Adresse. An den gelesenen Berner Urteilen gemessen
+  trifft die Regel 159 von 160 Gruppen, die Adresse 112 von 116. In Zürich an 38 Beispielen durchgesehen, eines davon fraglich.
+- **Offen:** 23 Einträge, die zu zwei Personen passen (z. B. die Anwälte Heinrich Honegger, Vater und Sohn, Münsterhof 13). Nicht gelesen sind
+  Personen, für die nur der Name oder eine Initiale mit passendem Beruf spricht. Nichts davon ist am Seitenbild geprüft.
 - `scripts/91_merge_flags.py <flags.csv>`: Flags aus der Seite nach `data/review/flags.csv`.
 
 ## Seitenbilder
