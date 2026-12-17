@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1925,1,1925-einwohner-055-062,Ammann,Susanna,,Rütistr,30,Kreis 7,,55,1,
+1925,2,1925-einwohner-076-031,Bär,Alfred H,Handlgr.,Bederstr,105,Kreis 2,,76,1,
+1925,3,1925-berufe-914-083,Staepel,Willy,,Feldeggstr,12,Kreis 8,,914,1,
+1925,4,1925-einwohner-769-019,Stettler,Werner,Ingenieur,Freiestr,80,Kreis 7,,769,1,
+1925,5,1925-einwohner-777-065,Streit,Friedrich,Viehwärter,Butzenstr,133,Kreis 2,,777,1,
+1925,6,1925-berufe-1114-101,Reich,E,,Marktgasse,1,Kreis 1,1,1114,1,
+1925,7,1925-einwohner-410-026,Kägi,Johann B,Schlosser,Sihlfeldstrasse,45,Kreis 3,,410,1,
+1925,8,1925-einwohner-409-006,Käch,Fridolin,Möbel- und Bauschreiner,Predigerplatz,30,Kreis 1,,409,1,
+1925,9,1925-einwohner-840-090,Weber,Ferdinand A,Handlanger,Inselweg,8,Kreis 6,,840,1,
+1925,10,1925-berufe-1105-020,Alpina Versicherungs-Aktiengesellschaft Zürich,,,Lintheschergasse,8,Kreis 1,1,1105,0,"Firma: gedruckt «Versicherungs-Aktien-Gesellschaft», gelesen «Versicherungs-Aktiengesellschaft»"
+1925,11,1925-einwohner-547-018,Miedinger,Alphonse,Schriftsetzer,Neugasse,35,Kreis 5,,547,1,
+1925,12,1925-einwohner-883-042,von Wurstenberger,Franz,Maschineningenieur,Vogelsangstr,50,Kreis 6,1,883,0,"Allianzname «(von Rodt)» gedruckt und in der Zeile gelesen, fehlt im Feld alliance_name"
+1925,13,1925-einwohner-427-107,Kern,Ferdinand,Briefträger,Forchstr,405,Kreis 8,,427,1,
+1925,14,1925-einwohner-612-023,Pfluger,Maria,,Sonnenquai,16,Kreis 1,,612,1,
+1925,15,1925-einwohner-903-050,Zwahlen,August,Bureauangest.,Hallwilstrasse,58,Kreis 4,,903,0,"Allianzname: gedruckt «Würgler», gelesen «Würzler»"
+1925,16,1925-einwohner-316-090,Haematogen Hommel,,Aktiengesellschaft,Josephstrasse,20,Kreis 5,1,316,0,"nur Feldzuteilung: «Aktiengesellschaft» gehört zum Firmennamen (fett gedruckt), steht im Berufsfeld; Zeichen stimmen"
+1925,17,1925-einwohner-775-027,Stoz,Maria,Seidenweberin,Kalchbühlstr,23,Kreis 2,,775,1,
+1925,18,1925-einwohner-562-006,Müller,Emma,Glätterin,Apollostr,18,Kreis 7,,562,0,nur Feldzuteilung: Zivilstand «Wwe. (Ruef)» statt «Wwe.»; Allianzname steht zusätzlich richtig im eigenen Feld; Zeichen stimmen
+1925,19,1925-einwohner-509-087,Mandeltort,Menachem J,Uhrmacher u. Kolporteur,Bäckerstr,100,Kreis 4,,509,1,
+1925,20,1925-einwohner-664-034,Salamander Schuhgesellschaft,,,Bahnhofstr,72,Kreis 1,1,664,1,

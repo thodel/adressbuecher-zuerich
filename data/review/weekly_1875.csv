@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1875,1,1875-einwohner-057-064,Frick,Regula,Taglöhnerin,Hintendorf,14,Wiedikon,,57,0,"Strasse: gedruckt «Hinterdorf», gelesen «Hintendorf»"
+1875,2,1875-einwohner-081-046,Herter,Ignaz,Klaviermacher,Klus,117,Hirslanden,,81,1,
+1875,3,1875-einwohner-087-035,Honegger,Albert,Schneider,Kämbelg,4,Zürich,,87,1,
+1875,4,1875-einwohner-107-062,Krauer,Emilie,Schneiderin,Friedensg,3,Zürich,,107,1,
+1875,5,1875-einwohner-052-040,Feuerstein,Bernhard,Schneider,Storchengasse,19,Zürich,,52,1,
+1875,6,1875-berufe-258-013,Wolfensperger,Jacob,,Spitalhof,17,Zürich,,258,1,
+1875,7,1875-einwohner-194-021,Trost,Joh. Jacob,Klavierfabrikant,z. Riedtli,19,Enge,,194,1,
+1875,8,1875-einwohner-122-021,Meidel,Ferdinand,Schlosser,Sonnenzeit,37,Wiedikon,,122,1,
+1875,9,1875-einwohner-034-072,Bruppacher,Casp,Landwirth,Vorderb,35,Fluntern,,34,1,
+1875,10,1875-einwohner-182-067,Stegger,Eduard,Schneidermeister,Oberer Wolfbach,54,Hottingen,,182,0,"Familienname: gedruckt «Steeger», gelesen «Stegger»"
+1875,11,1875-einwohner-081-027,Hermann,Felix,Steinhauer,Wildbachstr,88,Riesbach,,81,1,
+1875,12,1875-einwohner-108-011,Kreis,Eduard,Kaufmann,Brandschenkestr,9,Zürich,,108,1,
+1875,13,1875-einwohner-076-047,Hardmeyer,Friedr,Commission in Seidenwaaren und Hauptagent der Gothaer Lebensversicherungsbank,Langgasse,217,Hirslanden,,76,1,"Zeigehand vor «Siehe Inserat» im text als ☎ gelesen, phone_flag richtig leer"
+1875,14,1875-berufe-252-072,Gutmann,Josef,,Niederdorfstr,15,Zürich,,252,1,
+1875,15,1875-einwohner-024-003,Bindschädler,Arnold,Kondukteur,Langgasse,6a,Aussersihl,,24,1,
+1875,16,1875-einwohner-105-020,Kölla,Sophie,Tapeziererin,Kreuzstrasse,20,Riesbach,,105,1,
+1875,17,1875-einwohner-129-014,Meyer,Luise,Kostgeberin,Weinberg,8,Unterstrass,,129,1,
+1875,18,1875-einwohner-094-043,Jamkywicz,Maria,Partikular,Kreuzplatz,4a,Hirslanden,,94,0,"Familienname: gedruckt «Jamkywiez», gelesen «Jamkywicz»; Zivilstand: gedruckt «geb. Schüne», gelesen «geb. Schünc»"
+1875,19,1875-einwohner-070-062,Guldener,Jb,Schriftsetzer,Kappelerg.,16,Riesbach,,70,1,
+1875,20,1875-einwohner-099-015,Keller,Carl Ludwig,Commis der Kreditanstalt,Hirschengraben,8,Zürich,,99,1,

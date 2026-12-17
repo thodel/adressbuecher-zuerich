@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1859,1,1859-einwohner-174-012,Lüthi,Jakob,Kesselschmid,Weggengasse,164 k,Kleine Stadt,,174,1,
+1859,2,1859-berufe-374-006,Blunschi,Hs. Georg,,äusserer Rain,362 k,Kleine Stadt,,374,0,"Familienname: gedruckt «Blunschli», gelesen «Blunschi»"
+1859,3,1859-einwohner-192-024,Devi,Henriette,,Neustadt hint. Gasse,120 g,Grosse Stadt,,192,0,"Familienname: gedruckt «Oeri» (Haupteintrag «Oeri, Hans»), gelesen «Devi»"
+1859,4,1859-einwohner-112-011,Egli,Eduard,,Kaminfegergässchen,355 k,Kleine Stadt,,112,1,
+1859,5,1859-einwohner-085-006,Baumann,Hans Jakob,Feilträger,Rüngengasse,527 g,Grosse Stadt,,85,0,"Strasse: gedruckt «Köngengasse», gelesen «Rüngengasse»"
+1859,6,1859-einwohner-170-002,Landolt,Kaspar,Speisewirth,unt. Badergss,541,Grosse Stadt,,170,0,"Vorname: gedruckt «Kasp.», gelesen «Kaspar» (Abkürzung aufgelöst); Stadtteilzeichen «g» fehlt im Feld Hausnummer, steckt in district"
+1859,7,1859-berufe-343-003,Keller,Heinrich,,Storchengasse,149 g,Grosse Stadt,,343,1,
+1859,8,1859-einwohner-201-015,Rahn,Katharina,,Schlüsselgasse,154,Kleine Stadt,,201,0,"Zivilstand: gedruckt «Wittwe … geb. Maag», im Feld nur «Wittwe» (text richtig, «geb. Maag» in keinem Feld); Lesung der Zeile sonst richtig"
+1859,9,1859-einwohner-120-007,Tiez,Ferd,Steinhauer,a. Postgasse,210 B g,Grosse Stadt,,120,0,"Familienname: gedruckt «Fietz», gelesen «Tiez»"
+1859,10,1859-berufe-333-021,Bauer,Henriette,,in Gaffen,95 k,Kleine Stadt,,333,0,"Strasse: gedruckt «in Gassen», gelesen «in Gaffen» (langes s als f)"
+1859,11,1859-berufe-309-019,Reimer,Gottfr. Friedr,Kaminfeger,grosse Brunngasse,426 g,Grosse Stadt,,309,1,
+1859,12,1859-einwohner-147-014,Hirzeler,E,Modewaarenhandlung,Münsterhof,115 k,Kleine Stadt,,147,1,"† vor der Zeile im text als ☎ gelesen, phone_flag richtig leer"
+1859,13,1859-berufe-324-022,Bachmann,Jakob,Lohnwaschereien,Auersihl,,,,324,0,"Allianzname «Bachmann» erfunden (nichts gedruckt); Ort: gedruckt «In Außersihl», gelesen «Auersihl», district leer"
+1859,14,1859-einwohner-243-015,Waldbvogel,Joh,Bäcker,Neumarkt,297a g,Grosse Stadt,,243,0,"Familienname: gedruckt «Waldvogel», gelesen «Waldbvogel»"
+1859,15,1859-einwohner-181-012,Meyer,Joh,Abwart d. Bank,Petershofstatt,171a k,Kleine Stadt,,181,1,
+1859,16,1859-einwohner-186-020,Müller,Joh,Zimmermann,Niederdorf,630,,,186,0,"Stadtteil: gedruckt «630 g», «g» fehlt in Hausnummer, district leer (text richtig)"
+1859,17,1859-berufe-265-004,Meyer,Heinrich Eduard,Kantonsfürsprecher,untere Zäune,375,Grosse Stadt,,265,1,"Stadtteilzeichen «g» fehlt im Feld Hausnummer, steckt in district"
+1859,18,1859-einwohner-207-012,Rüegg,Frh,Metzger,Neumarkt,311 g,Grosse Stadt,,207,0,"Vorname: gedruckt «Hrch.», gelesen «Frh»"
+1859,19,1859-einwohner-180-025,Meyer,Remigius,Gärtner,Thalacker,27,Kleine Stadt,,180,1,"Stadtteilzeichen «k» fehlt im Feld Hausnummer, steckt in district"
+1859,20,1859-einwohner-172-010,Lindinner,Sus,Zettlerin,ob. Kirchgff,186 g,Grosse Stadt,,172,0,"Strasse: gedruckt «ob. Kirchgss.», gelesen «ob. Kirchgff» (langes s als f)"

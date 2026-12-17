@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1922,1,1922-berufe-779-117,Scheller,A,,Minervastrasse,126,Kreis 7,,779,1,
+1922,2,1922-berufe-862-037,Bindschädler,Elisa,,Beckenhofstr,38,,,862,0,"Strasse: gedruckt «6 n. Beckenhofstr.», im Feld fehlt «n.»; Kreis 6 fehlt"
+1922,3,1922-berufe-783-061,Haug,,,Rennweg,7,Kreis 1,,783,0,"Telefonzeichen (Blitz) gedruckt, phone_flag fehlt; Rubrik «Drogerien.» fehlt; Firmenzusatz «& Co.» fehlt im Namensfeld"
+1922,4,1922-einwohner-143-006,Ducret,Emil Henri,Maler,Erlachstr,41,Kreis 3,,143,1,
+1922,5,1922-einwohner-285-080,Hotz und Hoz.,Joh,Milchhändler,Hegarstrasse,19,Kreis 7,,285,1,"Familienname so im Buch als Sammeltitel «Hotz und Hoz.» gedruckt, Einzelname nicht entscheidbar"
+1922,6,1922-einwohner-528-068,Schar,Rob,Wirt z. Tannenbaum,Englischviertelstrasse,2,Kreis 7,1,528,0,"Familienname: gedruckt «Schär», gelesen «Schar»"
+1922,7,1922-einwohner-127-045,Corti,Gius,Metzger,Steinstrasse,35,Kreis 3,,127,1,
+1922,8,1922-berufe-871-058,Bleier,,,Stampfenbachstr,57,Kreis 6,1,871,1,
+1922,9,1922-einwohner-111-102,Buess,Friedrich Arthur,Buchhalter,Hallwylstr,63,Kreis 4,,111,1,
+1922,10,1922-einwohner-616-021,Strub,Otto,Elektriker,Gräbligasse,11,Kreis 1,,616,1,
+1922,11,1922-berufe-939-026,"Bamberger, Leroi & Co.",A.-G,Fabrik sanitärer Wasserleitungs-Artikel u. Gasapparate,Stauffacherquai,42 u. 44,Kreis 4,,939,0,"Telefonzeichen (Blitz) gedruckt, phone_flag fehlt; Firmenteil «A.-G.» steht im Vornamenfeld"
+1922,12,1922-einwohner-478-001,Pfersching,Sophie Dor,Part.,Birmensdorferstrasse,108,Kreis 3,,478,1,
+1922,13,1922-einwohner-485-082,Prohaska,Aug. Karl,"Arzt, Privatdozent",Zurichbergstrasse,17,Kreis 7,1,485,1,"Strasse: im Bild «Zurichbergstrasse» ohne sichtbare Umlautpunkte (schwacher Druck), Lesung folgt dem Bild"
+1922,14,1922-berufe-798-095,Wicki,Theod,,Lurey,19,Kreis 8,,798,1,
+1922,15,1922-einwohner-142-083,Dubs,Rob,dipl. Maschinen-Ingenieur,Weinbergstrasse,137,Kreis 6,,142,1,
+1922,16,1922-einwohner-397-040,Manzinali,Gins,Commis,Bäckerstr,143,Kreis 4,,397,0,"Vorname: gedruckt «Gius.», gelesen «Gins.»"
+1922,17,1922-einwohner-351-052,Kreis,Alfr. Osk,Standabnehmer E. W. Z.,Steinstrasse,68,Kreis 3,,351,1,
+1922,18,1922-einwohner-428-078,Mittring,Heinr,Schuhmacherstr.,Höschg,103,Kreis 8,1,428,0,"Beruf: gedruckt «Schuhmachermstr.», gelesen «Schuhmacherstr.»"
+1922,19,1922-einwohner-521-052,Säger,Anna,Part.,a. Beckenhofstrasse,12,Kreis 6,,521,1,
+1922,20,1922-einwohner-359-023,Kunz,Hedwig,Part.,Zollikerstrasse,10,Kreis 8,,359,1,

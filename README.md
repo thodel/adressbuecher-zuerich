@@ -226,7 +226,14 @@ Modell den des Haupteintrags weitertrug (1918: 843 Zeilen); Firmen mit «&» wer
 Wintsch»; «— & Schermuly» war der Vorname); der Zeilentrennstrich im Beruf fällt weg («Schilder-malerei»).
 - **1901–1904, 1907, 1909–1911, 1913, 1915–1919 und 1920–1945:** dasselbe Modell, gelesen auf tei.dh.unibe.ch; die Seitenbilder kamen direkt von der ZB (IIIF, rund
   860 px breit, also 150 dpi), dann 2× vergrössert wie die anderen Bände.
-- Keine Nachkorrektur und noch keine Stichprobe von Hand. 1940 hat Claude 20 zufällige Einträge (Seed 1940) mit
+- **Stichproben für die Bände, die noch keine hatten (17.12.2026):** je 20 Einträge (Seed = Jahr, `data/review/weekly_<Jahr>.csv`), von Claude am
+  Seitenbild geprüft, in allen Feldern richtig: **1859 8, 1867 9** (Fraktur, mit qwen gelesen: K als R, langes s als f, «Außersihl» verlesen; 1867 bleibt die
+  vorangestellte Hausnummer oft im Strassenfeld), 1875 17, **1885 14** («Hi.» als «H.» oder «III», «mstr.» als «instr.»), 1900 17, **1914 15**, **1920 14**,
+  **1922 14**, **1925 15** (fehlender Blitz im Berufsregister, Rubrik aus dem falschen Kolumnentitel), 1930 16, 1935 19. Fett: unter der Schwelle von 80 %.
+  Alle diese Bände wurden übernommen, bevor es Stichprobe und Abgleich mit den Nachbarbänden gab.
+- **Ausgefallene Seiten (Zählung vom 17.12.2026):** Im Wochenlauf 1877–1899 und 1921–1932 fehlen 315 Seiten, deren Lesung abbrach, rund 29 400 Einträge
+  (am meisten 1928 47, 1926 43, 1927 30, 1921 und 1923 je 27 Seiten), dazu je Band 1920 und 1940 einzelne. Die Bände 1901–1920 sind am 4.12.2026 mit Gemini ergänzt worden, diese noch nicht.
+- 1940 hat Claude 20 zufällige Einträge (Seed 1940) mit
   dem Seitenbild verglichen: 18 in allen Feldern richtig (einmal Telefon übersehen und der Kreis der Geschäfts- an
   der Privatadresse, einmal «Amstüz» für «Amstuz»); im Feld `text` stand viermal ☎ für den Kreis. 1945 ebenso
   (Seed 1945): 18 von 20 richtig («Hönicg» für «Hönig»; einmal der Vorname als Familienname, seither behoben). Die 20 nachgelesenen Seiten von 1945 (siehe unten) hatten eine eigene Stichprobe, je ein Eintrag pro Seite: 16 von 20 richtig (zweimal das Telefonzeichen übersehen, «Dienstmann-Büro» für «Dienstmänner-Büro», «Hörwieg» und «Bankkommiss.» für «Hörwick» und «Bankcommis»; einmal der Firmenkopf «Hauser, E.» als Familienname, seither behoben).

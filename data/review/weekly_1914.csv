@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1914,1,1914-berufe-670-004,Speckert,J,Frauenarzt,Bahnhofstr,5,Kreis 1,1,670,1,
+1914,2,1914-einwohner-167-115,Fischer,Sophie,Part.,Florastrasse,48,Kreis 8,,167,1,
+1914,3,1914-einwohner-256-075,Hirzel,Marie,Part.,Jenatschstrasse,6,Kreis 2,,256,1,
+1914,4,1914-einwohner-500-069,Schmid,Karol,Spezeriehandlung,Hohlstrasse,47,Kreis 4,,500,0,"Beruf: gedruckt «Spezereihandlung», gelesen «Spezeriehandlung»"
+1914,5,1914-einwohner-147-032,Egli,Walter,Heizer,Zschokkestrasse,38,Kreis 6,,147,1,
+1914,6,1914-einwohner-607-059,Weber,Wwe,Musikdirektor Gustav's,Nägelistrasse,5,Kreis 7,,607,0,Vorname: «Wwe» steht im Vornamenfeld (und richtig im Zivilstand); gedruckt kein Vorname. Zeile richtig gelesen
+1914,7,1914-einwohner-194-043,Gemperlé u. Gämperle,,,,,,,194,0,"Kein Eintrag: Sammelzeile für die Namensgruppe «Gemperlé u. Gämperle.», Wortlaut richtig gelesen, aber als Eintrag ohne Person geführt"
+1914,8,1914-einwohner-463-064,Rohr,Elise,Part.,Hegibachstrasse,105,Kreis 7,,463,1,
+1914,9,1914-einwohner-490-017,Schenkel,Frieda Emma,Pr.-Lehrerin,Albisriederstr,25,Kreis 3,,490,1,
+1914,10,1914-berufe-695-023,Merkur“,,"Schweizer Chocoladen- & Colonialhaus, Kaffee-Spezialgeschäft",Bahnhofstrasse,90,Kreis 1,1,695,0,"Name: gedruckt «„Merkur“», Feld «Merkur“» ohne öffnendes Anführungszeichen; Zeile richtig gelesen, übrige Felder richtig"
+1914,11,1914-einwohner-551-042,Stehli,Rob,Seidenfabrikt.,Seefeldquai,43,Kreis 8,1,551,1,
+1914,12,1914-berufe-700-043,Vonrufs,H,,Bahnhofstr,64,Kreis 1,,700,0,"Rubrik fehlt: gedruckt «Damenkleiderfournituren.», heading leer; übrige Felder richtig"
+1914,13,1914-einwohner-227-074,Hafner,Marg,Part.,Turnerstrasse,28,Kreis 6,,227,1,
+1914,14,1914-einwohner-486-029,Schätti,Kath,Part.,Dolderstr,23,Kreis 7,,486,1,
+1914,15,1914-einwohner-256-079,Hirzel,Otto Felix,stud. ing.,Feldeggstrasse,77,Kreis 8,,256,1,
+1914,16,1914-einwohner-200-097,Glättli,Elisab,,Weststrasse,95,Kreis 3,,200,1,
+1914,17,1914-einwohner-276-025,Humbel,Ad,Kanzlist,Flössergasse,7,Kreis 1,,276,1,
+1914,18,1914-einwohner-546-007,Stahel,Adolf,Postpacker,Waltersbachstrasse,6,Kreis 6,,546,1,
+1914,19,1914-einwohner-081-057,Bisig,Marianne,Part.,Dufourstr,131,Kreis 8,,81,1,
+1914,20,1914-einwohner-410-087,Müller,Karl,Standabnehmer,Ackerstr,53,Kreis 5,,410,1,

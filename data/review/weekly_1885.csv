@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1885,1,1885-einwohner-221-077,Reinhardt,Phil,Kaufm.,Stockerstr,32,Enge,1,221,0,"Familienname: gedruckt «Reinhart», gelesen «Reinhardt»"
+1885,2,1885-berufe-415-009,Fehr,Jac,,Friedenstr,78,Oberstrass,,415,1,
+1885,3,1885-berufe-341-040,Wetzel,Theod,,Löwenstr,59,Zürich,,341,1,
+1885,4,1885-einwohner-184-091,Meier,Emil,Verwaltungsgeh.,Irrenanstalt,,Riesbach,,184,1,
+1885,5,1885-einwohner-156-046,Gustav Böttcher. Rudolf Leuthold.,,,,,,,156,0,"Kein Eintrag: kleingedruckte Zusatzzeile mit zwei Namen unter «— Carl, Eisenwaarenhdlg» (Knosp); Wortlaut richtig gelesen, aber als eigener Eintrag mit beiden Namen im Familiennamen geführt"
+1885,6,1885-berufe-375-061,Bäumlin,J,,Langstr,187,Aussersihl,1,375,1,
+1885,7,1885-einwohner-288-010,Vogel,Rud,Schuhmacherinstr.,Graue Gasse,3,Zürich,,288,0,"Beruf: gedruckt «Schuhmachermstr.», gelesen «Schuhmacherinstr.»"
+1885,8,1885-berufe-404-025,Northern Assurance Co.,,Feuer-Versicherung,Selnaustr,44,Zürich,,404,?,"Unsicher: Beruf «Feuer-Versicherung» steht nicht in der Zeile, sondern ist die Rubrik; gedruckt ist «Hauptagentur» (fehlt in den Feldern). Übrige Felder richtig"
+1885,9,1885-einwohner-292-006,Walder,Joh,Schuster,Wildbachstr,21,Riesbach,,292,1,
+1885,10,1885-einwohner-131-021,Holder,Joh. David,Landwirth,Kanoneng,17,Aussersihl,,131,1,
+1885,11,1885-berufe-376-062,Maag & Bantli,,,Eidmattstr,4,,,376,0,"Gemeinde: gedruckt «Hi.» (Hirslanden), gelesen «H.», district leer"
+1885,12,1885-einwohner-151-029,Keller,E,Generalagentur der „La France“ in Paris,Maneggstr,7,Zürich,,151,1,
+1885,13,1885-einwohner-136-019,Huber,Heinr,Taglöhner,äuss. Forchstr,46,,,136,0,"Gemeinde: gedruckt «46 Hi.» (Hirslanden), gelesen «46 III», district leer"
+1885,14,1885-einwohner-299-045,Weidmann,Ulr,Taglöhner,Wildbachstr,22,Riesbach,,299,1,
+1885,15,1885-berufe-347-064,Staub,Casp,,Neumarkt,20,Zürich,,347,1,
+1885,16,1885-einwohner-213-090,Peterhans,Alb,Wirth,Niederdorfstr,9,Zürich,,213,1,
+1885,17,1885-einwohner-284-027,Tschudi,Heinr,Kaufm.,Usteristr,7,Zürich,,284,1,
+1885,18,1885-einwohner-149-079,Keller,Hans Jac,Metzgerei u. Bratwursterei,Universitätstr,44,Oberstrass,,149,1,
+1885,19,1885-einwohner-114-078,Haiser,Carl,Part.,Universitätsstr,55,Oberstrass,1,114,1,"Hausname «z. Seldwyl» richtig gelesen, aber in keinem Feld"
+1885,20,1885-einwohner-140-016,Hürlimann,Erh,Hafner,Fennerg,5,Riesbach,,140,1,

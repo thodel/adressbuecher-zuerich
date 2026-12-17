@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1920,1,1920-einwohner-466-015,Ott,Louise,Part.,Brauerstrasse,52,Kreis 4,,466,1,
+1920,2,1920-einwohner-140-078,Derix,Anna Wilh,chemische Produktenhandlung,Birnensdorferstrasse,91,Kreis 3,,140,0,"Strasse: gedruckt «Birmensdorferstrasse», gelesen «Birnensdorferstrasse»"
+1920,3,1920-einwohner-272-012,Hess,Walter Rud,Professor der Physiologie a. d. Universität,Susenbergstrasse,198,Kreis 7,1,272,1,
+1920,4,1920-einwohner-225-096,Grand Guillaume,Georges,Reisender,Kinkelstr,8,Kreis 6,,225,0,"Strasse: gedruckt «Kinkelstrasse» ausgeschrieben, gelesen «Kinkelstr.»"
+1920,5,1920-einwohner-297-031,Huelin,Paul,Commis,Bergheimstrasse,15,Kreis 7,1,297,1,
+1920,6,1920-einwohner-481-034,Plojoux,Henriette,,Scherrstrasse,7,Kreis 6,,481,0,"Zivilstand: gedruckt «geb. Ducret», gelesen «geb. Ducrot»; zudem Beruf «Part.» im Zivilstandsfeld statt im Berufsfeld"
+1920,7,1920-einwohner-507-096,Roth,Alice Emma,Part.,Plattenstrasse,34,Kreis 7,,507,1,
+1920,8,1920-einwohner-086-048,Blickenstorfer,Berta,Part.,Peterhofstatt,12,Kreis 1,,86,1,
+1920,9,1920-einwohner-335-096,Kionka,Konstant,Part.,Grüngasse,11,Kreis 4,,335,1,
+1920,10,1920-berufe-895-141,Perkhofer,Jos,,Cementg,19,Kreis 5,,895,1,
+1920,11,1920-einwohner-052-102,Bader,Joh. Eug,Kaufmann,Fliederstrasse,21,Kreis 6,,52,1,
+1920,12,1920-berufe-809-060,Einkaufsgenossenschaft d. Schreinermeister und verwandte Berufe von Zürich und Umgebung (E.G.),,,Hardstr,,Kreis 4,1,809,0,"Rubrik: Eintrag steht unter «Holzhandlung en gros.» (Spalte 2 unten), gelesen «Holzschnitt.» (Kolumnentitel der Seite)"
+1920,13,1920-berufe-784-101,Nötzlin,Hans U,,Seefeldstr,104,Kreis 8,,784,0,"Familienname: gedruckt «Nœtzlin», gelesen «Nötzlin»"
+1920,14,1920-einwohner-660-100,Weber,Jak,Schulabwart,Kerngasse,45,Kreis 4,,660,1,
+1920,15,1920-einwohner-342-050,Knöpflí,Elisab,Part.,Hottingerstrasse,67,Kreis 7,,342,0,"Familienname: gedruckt «Knöpfli», gelesen «Knöpflí» (i mit Akut)"
+1920,16,1920-einwohner-597-087,Steger,Ant,Ausläufer,Fröhlichstrasse,39,Kreis 8,,597,1,
+1920,17,1920-einwohner-148-023,Dreifus,S,,Florhofgasse,1,Kreis 1,,148,1,
+1920,18,1920-einwohner-600-029,Steinemann,Friedr. Jak,Schreiner,Stationstr,19,Kreis 3,,600,1,
+1920,19,1920-einwohner-706-096,Zumsteg,Leo Albin,Mechaniker,Zwinglistrasse,11,Kreis 4,,706,1,
+1920,20,1920-einwohner-326-047,Kellenberger,Heinr,Schriftsetzer,Ankerstr,53,Kreis 4,,326,1,

@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1930,1,1930-einwohner-862-032,Seiler & Co.,,Export nach und Import von Bolivia u. anderen südamerikanischen Staaten,Werdmühleplatz,2,Kreis 1,1,862,1,
+1930,2,1930-einwohner-1062-066,Züst,Adolf,Maler,Röschi bachstr,68,Kreis 6,,1062,0,"Strasse: gedruckt «Röschibachstr.», gelesen «Röschi bachstr» (Leerzeichen im Wort)"
+1930,3,1930-einwohner-324-070,Gfeller,Friedrich,Postcommis,Münchhaldenstrasse,10,Kreis 8,,324,1,
+1930,4,1930-einwohner-1026-049,Wintsch,Frida,Damenschneiderin,Klosbachstr,44,Kreis 7,,1026,1,
+1930,5,1930-einwohner-689-026,Nisple,Adolf,Werkzeugschlosser,Josefstr,36,Kreis 5,,689,1,
+1930,6,1930-einwohner-966-059,Vögeli,Jakob,Werkführer,Haldenstrasse,157,Kreis 3,,966,0,"Allianzname: gedruckt «Germann», gelesen «German»"
+1930,7,1930-berufe-1105-006,Schmid & Co.,,,Gessnerallee,15,Kreis 1,1,1105,1,
+1930,8,1930-einwohner-636-003,Messmer,Klara,Bureaulistin,Seegartenstr,10,Kreis 8,,636,1,
+1930,9,1930-einwohner-993-027,Weber,Theophil,Mechaniker,Lägernstrasse,35,Kreis 6,,993,1,
+1930,10,1930-einwohner-363-080,Gut,Marie,Konfektionsnäherin,Hohlstr,47,Kreis 4,,363,1,
+1930,11,1930-einwohner-689-081,Noli,Eugen St,Bautechniker,Neugasse,66,Kreis 5,,689,0,"Allianzname: gedruckt «Oberhänsli», gelesen «Oberhänslí» (i mit Akut)"
+1930,12,1930-einwohner-773-038,Rüegg,Rosina,,Bäckerstr,20,Kreis 4,,773,1,
+1930,13,1930-berufe-1262-043,Schurter,Ida,,Poststrasse,12,Kreis 1,,1262,0,"Rubrik: Eintrag steht unter «Stickereien» (Spalte 2 unten), gelesen «Storren- und Marquisenfabrikation» (Kolumnentitel der Seite)"
+1930,14,1930-einwohner-377-089,Hagner,Emil,Telegraphenausläufer,Ottostrasse,7,Kreis 5,,377,1,
+1930,15,1930-einwohner-868-054,Sigel,Hermann H,Kondukteur St.St.B.,Pfirsichstr,4,Kreis 6,,868,1,
+1930,16,1930-einwohner-485-054,Kälin,Emilie,Pens.,Gotthardstr,50,Kreis 2,,485,1,
+1930,17,1930-einwohner-164-094,Bruhin,Alois,Metzger,Maierisliweg,17,Kreis 3,,164,1,
+1930,18,1930-einwohner-381-007,Hämmig,Julius,Schreibmaschinenreparateur,Stolzestr,28,Kreis 6,,381,1,
+1930,19,1930-einwohner-885-006,Stachenmann,Emil B. E,Commis,Pfalzgasse,3,Kreis 1,,885,1,
+1930,20,1930-einwohner-844-024,Schulthess,Emil,Gärtner,Butzenstr,133,Kreis 2,,844,1,
