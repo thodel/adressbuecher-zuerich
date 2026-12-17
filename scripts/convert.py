@@ -256,6 +256,10 @@ SECTIONS = {
     # («Abfälle») bis S. 1421 = 247 («Zwiebeln u. Knoblauch»); S. 1422–1424 Inserate, ab S. 1425 das Häuserverzeichnis.
     # Nicht gelesen: S. 1408–1421 (Wirtschaften ab «Freihof» bis Schluss; der Wochenlauf las S. 1177–1407).
     "1932": [("einwohner", 37, 1166), ("berufe", 1177, 1421)],
+    # 1933 nicht übernommen (17.12.2026): Stichprobe 15/20 (data/review/weekly_1933.csv). Am Bild geprüft: S. 33 = 1 («Abbadati») bis
+    # S. 1202 = 1170 («Zysset»); Berufe S. 1213 = 3 («Abdichtungen») bis S. 1456 = 246 («Zwiebeln u. Knoblauch»), keine Lücke.
+    # Nicht gelesen: S. 1443–1456 (Wirtschaften ab «neue Halde» bis Schluss; der Wochenlauf las S. 1213–1442). Kreis 1–8 wie 1932.
+    # "1933": [("einwohner", 33, 1202), ("berufe", 1213, 1456)],
     "1935": [("einwohner", 35, 1190), ("berufe", 1191, 1439)],  # S. 34: Inserat «La Suisse»; ab S. 1440 Inserate, Titel, Häuserverzeichnis
     # S. 28: Inserat «La Suisse», S. 29: Erläuterungen; S. 1314–1318: Inserate und Titel des Branchenregisters;
     # ab S. 1535 das Häuserverzeichnis (III. Abteilung)

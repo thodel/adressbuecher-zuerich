@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1933,1,1933-berufe-1216-009,Propaganda-Verlags-Aktiengesellschaft Provag,,,Limmatquai,34,Kreis 1,,1216,1,
+1933,2,1933-berufe-1219-124,Oberst,Joh,,Seestr,45,Kreis 2,,1219,0,Telefonzeichen vor «Oberst» nicht gelesen (im Bildausschnitt fehlt es auch bei den Nachbareinträgen)
+1933,3,1933-berufe-1236-047,Lee,Gottl,,Steinbockgasse,7,Kreis 1,,1236,1,
+1933,4,1933-berufe-1333-037,Nägeli,Emilie,,Scheuchzerstrasse,18,Kreis 6,,1333,0,«Nägeli» statt «Nägelin»
+1933,5,1933-berufe-1341-063,Neue Zürcher Kredit-Genossenschaft,,,Lintheschergasse,10,Kreis 1,,1341,0,Rubrik «Liegenschafter-Verwaltung» statt «Liegenschaften-Verwaltung»; Zeichen vor dem Namen nicht gelesen
+1933,6,1933-einwohner-093-017,Baumann,Gustav Ch,Feinmechan.,Josefstrasse,189,Kreis 5,,93,1,
+1933,7,1933-einwohner-1079-088,Veit,Wilhelm,Bauschlosser,Hardstrasse,1,Kreis 4,,1079,1,
+1933,8,1933-einwohner-144-031,Bölken,Carl,Part.,Toblerstr,58,Kreis 7,1,144,1,
+1933,9,1933-einwohner-212-016,Chimowicz,Lazar,Herrenkonfektion,Hornergasse,7,Kreis 1,,212,1,
+1933,10,1933-einwohner-289-057,Fenner,Konrad,Stadtbauamtsarb.,Müllerstr,25,Kreis 4,,289,1,
+1933,11,1933-einwohner-301-054,Flory,Hans,Postbureaudienner,Pflanzschulstrasse,71,Kreis 4,,301,0,«Postbureaudienner» statt «Postbureaudiener»
+1933,12,1933-einwohner-340-040,Gaschen,Natalie E,Hilfsarbeiterin,Zwinglistr,3,Kreis 4,,340,1,
+1933,13,1933-einwohner-365-083,Gloor,Edwin,Bankkorrespondent,Zypressenstr,115,Kreis 4,1,365,1,
+1933,14,1933-einwohner-592-003,Kracht,Otto R,Redakteur,Weineggstr,60,Kreis 8,,592,0,Telefonzeichen vor «— Otto R.» nicht gelesen
+1933,15,1933-einwohner-598-074,Kriemler,Jakob J,Mechaniker,Nordstrasse,247,Kreis 6,1,598,1,
+1933,16,1933-einwohner-653-028,Loore Aktiengesellschaft,,Verwaltung von Vermögenswerten,Theaterstr,20,Kreis 1,,653,1,
+1933,17,1933-einwohner-780-025,Oelhafen,Max Ch,Elektriker,Markusstr,19,Kreis 6,,780,1,
+1933,18,1933-einwohner-849-027,Rohr,Peter,Architekt,Ostbühlstrasse,96,Kreis 2,1,849,1,
+1933,19,1933-einwohner-899-099,Schenkel,Frida,Sekretärin,Flaschengasse,4,Kreis 8,,899,1,
+1933,20,1933-einwohner-922-059,Schmid,Samuel,Sekretär S.B.B.,Hardstrasse,327,Kreis 5,,922,1,
