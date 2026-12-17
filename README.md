@@ -322,14 +322,18 @@ leiten von der Startseite dorthin weiter.
 
 ### Normdaten, am HLS-Artikel geprüft (16.12.2026)
 
-1 562 Personen des Historischen Lexikons sind an 18 051 Einträgen verknüpft, davon 1 429 bestätigt und 133 nur plausibel; 6 185
+1 560 Personen des Historischen Lexikons sind an 18 026 Einträgen verknüpft, davon 1 427 bestätigt und 133 nur plausibel; 6 210
 Einträge sind als Verwechslung ausgeschlossen (Vater, Sohn, Namensvetter).
 
 - **Gelesen:** 1 494 Personen, bei denen Ehefrau oder Beruf und voller Vorname zum Artikel passen. Die Urteile stammen vom Modell.
   Eine Gegenprobe von 40 zufälligen Zuordnungen am Artikel ergab 38 stimmige und 2 fragliche.
-- **Nach Regel, nicht einzeln gelesen:** 659 Personen (7 549 Einträge, Begründung «Regel: …»). Die im Artikel genannte Ehefrau, der volle
+- **Nach Regel, nicht einzeln gelesen:** 656 Personen (7 520 Einträge, Begründung «Regel: …»). Die im Artikel genannte Ehefrau, der volle
   Vorname und der Beruf stimmen überein; dazu kommen Einträge derselben Person an derselben Adresse. An den gelesenen Berner Urteilen gemessen
   trifft die Regel 159 von 160 Gruppen, die Adresse 112 von 116. In Zürich an 38 Beispielen durchgesehen, eines davon fraglich.
+- **Berichtigt am 17.12.2026:** Die Regel hatte bei vier Personen einen anderen Namen im Artikel für die Ehefrau gehalten (Hans Müller, Bierbrauer:
+  die gekaufte «Brauerei Weber»; Jakob Heusser: die «Spinnerei Huber»; Jean Weber: die Firma «Kölliker, Weber & Co.»; Jakob Huber: Oberst Hans Frick).
+  25 Einträge sind jetzt ausgeschlossen. Alle 790 Paare aus Person und Ehefrauen-Name (gelesen oder nach Regel) wurden danach mit einem Skript gegen die Heiratsangabe
+  im Artikel gehalten und die 13 auffälligen gelesen.
 - **Offen:** 23 Einträge, die zu zwei Personen passen (z. B. die Anwälte Heinrich Honegger, Vater und Sohn, Münsterhof 13). Nicht gelesen sind
   Personen, für die nur der Name oder eine Initiale mit passendem Beruf spricht. Nichts davon ist am Seitenbild geprüft.
 - `scripts/91_merge_flags.py <flags.csv>`: Flags aus der Seite nach `data/review/flags.csv`.
