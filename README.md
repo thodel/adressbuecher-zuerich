@@ -317,6 +317,10 @@ leiten von der Startseite dorthin weiter.
   (`web/telefon.csv`, Commit in `telefon_source.txt`).
 - `scripts/81_baende.py`: dieselbe Person in den anderen Bänden (`web/baende.csv`, im Repo gepackt je Jahr
   als `web/baende/<Jahr>.csv.gz`; `90_seite.py` teilt und packt neu, wenn die .csv neuer ist).
+  Seit 17.12.2026 prüft `scripts/baende_netz.py` jeden Verweis: Zwei verschiedene Allianznamen schliessen sich aus, die Einträge müssen
+  gegenseitig aufeinander verweisen und sich in den übrigen Bänden einig sein, und je schwächer der Beleg und je häufiger der Name, desto
+  weniger Jahre darf er überbrücken. Vorher waren geschätzt 14 % der Verweise ohne gleichen Allianznamen falsch, jetzt rund 5 %; gemessen
+  an Einträgen mit Allianznamen (`81_baende.py --blind`), 97 % der richtigen bleiben. Braucht numpy und rund 15 GB Speicher.
 - `scripts/83_geprueft.py --vs …`, danach `scripts/82_normdaten.py --vs …`: geprüfte Personen und ungeprüfte Kandidaten aus
   HLS und Wikidata (`web/normdaten.csv`).
 

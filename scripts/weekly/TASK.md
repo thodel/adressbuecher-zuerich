@@ -53,7 +53,7 @@ den Wochenlauf fort, den `README.md` beschreibt. Zeiten in MEZ. Nie einen Schlü
         und `iiif_pages.csv`; Lizenz CC0);
       - `00_volumes.csv` um den Band ergänzen (ohne PDF-Prüfsumme, Quelle IIIF);
       - README-Tabelle ergänzen;
-      - dann die Skripte wie bei 1925: `10_geo.py`, `80_telefon.py`, `81_baende.py`,
+      - dann die Skripte wie bei 1925: `10_geo.py`, `80_telefon.py`, `81_baende.py` (mit `baende_netz.py`, braucht numpy),
         `82_normdaten.py`, `90_seite.py`, `92_karte.py`.
    7. Commit `Zürich <Jahr> (…): Einwohner n, Berufsregister m` mit Pfaden, sauberer Klon, Push.
    8. In `scripts/weekly/ingested.csv` eintragen (Jahr, Datum, Commit, Einträge, Stichprobe).
