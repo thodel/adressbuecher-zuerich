@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1934,1,1934-berufe-1319-013,Burkhard,K,Reparaturen,Badenerstr,47,Kreis 4,1,1319,1,«(Reparaturen)» steht als Zusatz im Druck; Rubrik richtig
+1934,2,1934-berufe-1341-180,Merkosz,Jos,,Linthescherg,10,Kreis 1,,1341,0,«Merkosz» statt «Merksz»; Beruf leer statt Rubrik «Schneidermeister»
+1934,3,1934-berufe-1353-040,Bergmann,G,Spenglermeister,Irchelstr,34,Kreis 6,1,1353,1,
+1934,4,1934-einwohner-103-002,Beerli,August,Commis,Im Bergdörfli,12,Kreis 2,,103,1,
+1934,5,1934-einwohner-1035-036,Unternehmer,Max,Chemigraph,Butzenstr,33,Kreis 2,,1035,0,Familienname «Unternehmer» statt «Unternährer» (Modell)
+1934,6,1934-einwohner-1151-037,Zundel,Ruth E,Bürolistin,Wotanstr,18,Kreis 7,,1151,1,"Kreis ⑦ als ☎ gelesen, berichtigt"
+1934,7,1934-einwohner-184-055,Buchmüller,Louis W,Magazinier,Rousseaustr,93,Kreis 10,,184,0,«Magazinier» statt «Magaziner»
+1934,8,1934-einwohner-217-104,David,Karl,Komponist,Samariterstr,28,Kreis 7,1,217,1,
+1934,9,1934-einwohner-301-059,Frei,Julius,Velohändler,Weststr,152,Kreis 3,1,301,1,
+1934,10,1934-einwohner-388-091,Gutknecht,Rosa,Pfarrhelferin,Münstergasse,1,Kreis 1,1,388,1,Kreis 1 nicht eingekreist gedruckt
+1934,11,1934-einwohner-444-007,Heusser,Max,kfm. Angestellter,Gloriastr,32,Kreis 7,,444,1,
+1934,12,1934-einwohner-464-110,Honegger,Helena K,,a. Beckenhofstr,16,Kreis 6,,464,1,
+1934,13,1934-einwohner-490-036,Hürzeler,Anna S,Spetterin,Elisabethenstr,8,Kreis 4,,490,1,
+1934,14,1934-einwohner-560-041,Köhli,Selina B,Blumengeschäft,Stationstr,18,Kreis 3,1,560,0,Familienname «Köhli» statt «Kohler» (Kopf «Kohler» richtig gelesen)
+1934,15,1934-einwohner-589-015,Künzli,August,Streckenarbeiter S.B.B.,Herrligstr,26,Kreis 9,,589,0,Allianzname «Stempelman» statt «Stempelmann»
+1934,16,1934-einwohner-607-082,Lehmann,Hans,Schneider,Gemsenstr,7,Kreis 6,,607,1,
+1934,17,1934-einwohner-719-046,Müller,Ludwig,Knüpfermeister,Steinstr,68,Kreis 3,,719,1,
+1934,18,1934-einwohner-800-094,Reinle,Karl,Reisender,Berninastr,37,Kreis 11,,800,1,
+1934,19,1934-einwohner-812-084,Ringer,Emil,Nieter,Sihlfeldstr,20,Kreis 3,,812,1,
+1934,20,1934-einwohner-859-070,Schärner,Marta,Damenschneiderin,Löwenstr,64,Kreis 1,,859,0,Familienname «Schärner» statt «Schärrer»

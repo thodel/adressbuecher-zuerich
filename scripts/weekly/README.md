@@ -127,6 +127,15 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   beendet (S. 37, 380, 385, 407, 489, 758, 974, 975, 1021, 1046, 1196, 1213, 1258, 1274, 1325, 1339, 1359, 1421). 2 168 Seiten, zop-292.
   Auf zwölf Berufsseiten haben weniger als 10 % der Einträge ein Telefonzeichen (1932: neun); auf S. 1219 und 1341 fehlt es am Bild
   zu Unrecht. Vorschlag: wie 1894 und 1921 die Regel «woerter» (`word_fix`) und eine frische Stichprobe von 80 Einträgen.
+- **1934** nicht übernommen (18.12.2026, Stichprobe 14/20, `data/review/weekly_1934.csv`): dreimal ein falscher Familienname in
+  den Strich-Zeilen («Unternehmer» statt «Unternährer», «Köhli» statt «Kohler», «Schärner» statt «Schärrer»), dazu «Merkosz» statt
+  «Merksz», «Magazinier» statt «Magaziner», Allianzname «Stempelman» statt «Stempelmann». Auf tei brach `collect.py` beim
+  Zusammenfassen ab (`IndexError` bei leerem Vornamen nach dem Komma, Zeile 125), der Wochenlauf meldet darum «gelesen, 0 Einträge»
+  und auf dem Share fehlt `entries.csv`; mit einer lokal berichtigten Kopie gesammelt: 149 848 Einträge, 13 Seiten nicht sauber
+  beendet (S. 39, 209, 214, 304, 326, 382, 465, 557, 615, 853, 1011, 1031, 1369). Geprüft mit dem Abgleich gegen 1931, 1932, 1935
+  und 1940, ohne Rubriknamen (Rubriken 659, Strassen 280, Gebiet 152; sonst 130 614 Einwohner, 18 629 im Berufsregister).
+  Einwohner S. 37–1156 (stimmt); das Berufsregister reicht von S. 1165 (Spaltenseite 3) bis S. 1401 (239), der Wochenlauf las nur
+  bis S. 1386: S. 1387–1401 (Wirtschaften ab «Einkehr» bis Schluss) nicht gelesen. 1 942 Seiten, zop-293. Kreise 1–11, eingekreist.
 - **1921** übernommen am 15.12.2026: neue Stichprobe 71/80 (`data/review/weekly_1921_2.csv`; erste am 12.12.2026 15/20), mit `word_fix`
   wie 1894. Seitenbereiche stimmen (Einwohner S. 27–714, Berufe S. 723–956). Liegt ein neuer Band knapp unter 80 %, lohnt sich vor einer
   Neulesung eine grössere Stichprobe: 20 Einträge streuen um ±18 Prozentpunkte.

@@ -80,7 +80,7 @@ OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "188
 Z_KREIS_VOLS = ("1894",)
 Z_KREIS = rf"(?:{FLOOR}\s*)?Z\s?(I{{1,3}}|IV|V)(?![a-zIV])"
 KREIS = {"1895": r"I{1,3}|IV|V", "1896": r"I{1,3}|IV|V", "1897": r"I{1,3}|IV|V", "1898": r"I{1,3}|IV|V", "1899": r"I{1,3}|IV|V", "1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1921": r"[1-8]", "1922": r"[1-8]", "1923": r"[1-8]", "1924": r"[1-8]", "1925": r"[1-8]", "1926": r"[1-8]", "1927": r"[1-8]", "1928": r"[1-8]", "1929": r"[1-8]", "1930": r"[1-8]", "1931": r"[1-8]", "1932": r"[1-8]",
-         "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
+         "1934": r"1[01]|[1-9]", "1935": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
 # Kreis vor der Strasse, je nach Band (für clean_street): bis 1930 wie bisher, ab 1935 auch 9–11
 KREIS_LEAD_OLD = r"[1-8]|I{1,3}|IV|V"
@@ -260,6 +260,10 @@ SECTIONS = {
     # S. 1202 = 1170 («Zysset»); Berufe S. 1213 = 3 («Abdichtungen») bis S. 1456 = 246 («Zwiebeln u. Knoblauch»), keine Lücke.
     # Nicht gelesen: S. 1443–1456 (Wirtschaften ab «neue Halde» bis Schluss; der Wochenlauf las S. 1213–1442). Kreis 1–8 wie 1932.
     # "1933": [("einwohner", 33, 1202), ("berufe", 1213, 1456)],
+    # 1934 nicht übernommen (18.12.2026): Stichprobe 14/20 (data/review/weekly_1934.csv). Am Bild geprüft: S. 37 = 1 («Abati») bis
+    # S. 1156 = 1120 («Zysset»), keine Lücke; Berufe S. 1165 = 3 («Abdichtungen») bis S. 1401 = 239 («Zuschneideschule»).
+    # Nicht gelesen: S. 1387–1401 (Wirtschaften ab «Einkehr» bis Schluss; der Wochenlauf las S. 1165–1386). Kreis 1–11 (eingekreist).
+    # "1934": [("einwohner", 37, 1156), ("berufe", 1165, 1401)],
     "1935": [("einwohner", 35, 1190), ("berufe", 1191, 1439)],  # S. 34: Inserat «La Suisse»; ab S. 1440 Inserate, Titel, Häuserverzeichnis
     # S. 28: Inserat «La Suisse», S. 29: Erläuterungen; S. 1314–1318: Inserate und Titel des Branchenregisters;
     # ab S. 1535 das Häuserverzeichnis (III. Abteilung)
