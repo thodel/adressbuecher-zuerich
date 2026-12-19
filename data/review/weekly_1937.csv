@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1937,1,1937-berufe-1338-043,Dreyfus,,,Grossmünsterplatz,2,Kreis 1,1,1338,1,"Rubrik «Kunsthändler. (Verbandsmitglieder.)»; ohne Kreis gedruckt, Kreis 1 aus der Strasse"
+1937,2,1937-einwohner-128-033,Blaser,Ali A,Gärtnermeister,Glattalstr,50,Kreis 11,1,128,1,
+1937,3,1937-einwohner-715-099,Michel,Johann,Parquetgeschäft,Scheuchzerstr,164,Kreis 6,1,715,1,
+1937,4,1937-einwohner-971-072,Senn,Otto,Monteur,Burstwiesenstr,40,Kreis 3,,971,1,
+1937,5,1937-einwohner-640-079,Lienhart,Eugen,Rechtsanwalt,Rebbergstr,33,Kreis 10,,640,0,"«☎» vor «— Eugen» nicht gelesen (phone_flag leer); Wohnadresse (zweite Adresse) als Adresse, Geschäft 4 Badenerstr. 75 nur im Text"
+1937,6,1937-einwohner-1143-046,Werner,Cäcilie,,Hammerstr,84,Kreis 7,,1143,1,
+1937,7,1937-einwohner-1005-070,Staub,Gertrud,Büroangestellte,Badenerstr,332,Kreis 4,1,1005,1,«gesch. Feller» im Zivilstand
+1937,8,1937-einwohner-616-103,Lanfranconi,Dorina,Zuschneiderin,Letzigrabenstr,152,Kreis 9,,616,1,
+1937,9,1937-einwohner-828-092,Reimann,Jakob,Sattler,Martastr,102,Kreis 4,,828,1,
+1937,10,1937-einwohner-980-068,Simeon,Luci P,Bankangest.,Im Sydefädeli,16,Kreis 10,1,980,1,
+1937,11,1937-einwohner-352-089,Germi,Seline,Blusenmacherin,Zwinglistr,40,Kreis 4,,352,1,
+1937,12,1937-berufe-1282-039,Andres,J,Nachf.: Metallwarenfabrik A.-G.,Froschaug,9,Kreis 1,1,1282,0,"Inserat: «Nachf.: Metallwarenfabrik A.-G.» als Beruf, die Angabe «Drahtgeflechte, Zäune aus Anticorodal …» nur im Text; Rubrik «Drahtgewebe und Drahtgeflechte»"
+1937,13,1937-berufe-1238-048,Sommacal,Anton,,Kalkbreitestr,134,Kreis 3,1,1238,1,Rubrik «Automobile.»
+1937,14,1937-berufe-1425-040,Krankenpflege Zürich,,,Sihlstr,55,Kreis 1,1,1425,1,Rubrik «Kranken-Versicherung»
+1937,15,1937-einwohner-071-018,Baer,Berta,Kunstgewerbe-Zeichnerin,Witikonestr,28,Kreis 7,1,71,0,«Witikonestr» statt «Witikonerstr.»
+1937,16,1937-einwohner-1083-053,Valpiano,Ambrogia,Wirtin,Neufrankengasse,13,Kreis 4,,1083,1,
+1937,17,1937-einwohner-749-093,Mumprecht,Walter,Weinimport en gros,Hadlaubstr,86,Kreis 6,1,749,1,«vorm. Henri Sulzberger» steht nur im Text
+1937,18,1937-einwohner-934-035,Schneller,Berta,Versicherungs-Angestellte,Seestr,309,Kreis 2,,934,1,
+1937,19,1937-einwohner-734-025,Müller,Armin A,Kutscher,Augustinergasse,24,Kreis 1,,734,1,
+1937,20,1937-einwohner-501-107,Hunziker,Anna,Spetterin,Stettbachstr,4,Kreis 11,,501,0,Allianzname «Moore» statt «Moor»

@@ -124,6 +124,11 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   bis S. 1432 (246), der Wochenlauf las nur S. 1189–1415: S. 1416–1432 (Wirtschaften ab «Bodega zur Treu» bis Schluss) nicht
   gelesen. 15 Seiten nicht sauber beendet (S. 33, 308, 347, 359, 372, 596, 610, 747, 761, 921, 1027, 1245, 1351, 1369, 1371).
   2 012 Seiten, zop-295. 1933 und 1934 bleiben offen (Entscheid Tobias).
+- **1937** übernommen am 19.12.2026 (Stichprobe 16/20, genau an der Schwelle; Abgleich gegen 1935, 1936 und 1940, ohne Rubriknamen;
+  1936 sieht 1937 nicht). Einwohner S. 29–1210 (stimmt); das Berufsregister reicht von S. 1217 (Spaltenseite 3) bis S. 1455 (240),
+  der Wochenlauf las nur S. 1217–1438: S. 1439–1455 (Wirtschaften ab «Cafe Bristol» bis Schluss) nicht gelesen. 15 Seiten nicht
+  sauber beendet (S. 29, 69, 106, 257, 305, 341, 535, 558, 562, 1275, 1277, 1321, 1327, 1362, 1393); S. 29 ist die erste Seite der
+  Einwohner («Abati» bis «Abegg»). 2 041 Seiten, zop-296.
 - **1933** nicht übernommen (17.12.2026, Stichprobe 15/20, `data/review/weekly_1933.csv`): zweimal fehlt das Telefonzeichen, dazu
   «Nägeli» statt «Nägelin», die Rubrik «Liegenschafter-Verwaltung» statt «Liegenschaften-Verwaltung», «Postbureaudienner». Geprüft mit
   dem Abgleich gegen 1931, 1932 und 1935, ohne Rubriknamen (Rubriken 523, Strassen 556, Gebiet 168; sonst 107 004 Einwohner, 18 172 im
