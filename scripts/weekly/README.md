@@ -119,6 +119,11 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   10 Seiten nicht sauber beendet. Offen für `convert.py`, in mehreren Bänden gleich: Kopfzeilen am Spaltenanfang («Favre.») als
   eigene Einträge ohne Adresse (nach Muster gezählt 1929: 234, 1930: 301, 1931: 408, 1932: 435) und «Genossenschaft Neugut» nur als «Neugut»
   (1931 und 1932 je 104).
+- **1936** übernommen am 19.12.2026 (Stichprobe 17/20; Abgleich gegen 1932, 1935 und 1940, ohne Rubriknamen; 1932 sieht 1936
+  nicht, 1935 steht nicht in `NACHBARN`). Einwohner S. 33–1182 (stimmt); das Berufsregister reicht von S. 1189 (Spaltenseite 3)
+  bis S. 1432 (246), der Wochenlauf las nur S. 1189–1415: S. 1416–1432 (Wirtschaften ab «Bodega zur Treu» bis Schluss) nicht
+  gelesen. 15 Seiten nicht sauber beendet (S. 33, 308, 347, 359, 372, 596, 610, 747, 761, 921, 1027, 1245, 1351, 1369, 1371).
+  2 012 Seiten, zop-295. 1933 und 1934 bleiben offen (Entscheid Tobias).
 - **1933** nicht übernommen (17.12.2026, Stichprobe 15/20, `data/review/weekly_1933.csv`): zweimal fehlt das Telefonzeichen, dazu
   «Nägeli» statt «Nägelin», die Rubrik «Liegenschafter-Verwaltung» statt «Liegenschaften-Verwaltung», «Postbureaudienner». Geprüft mit
   dem Abgleich gegen 1931, 1932 und 1935, ohne Rubriknamen (Rubriken 523, Strassen 556, Gebiet 168; sonst 107 004 Einwohner, 18 172 im

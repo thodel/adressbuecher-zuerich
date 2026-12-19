@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1936,1,1936-einwohner-641-043,Lutz,Eduard A,"Moderne Handarbeiten, Gobelins",Minervastr,128,Kreis 7,1,641,1,Wohnadresse (zweite Adresse); Geschäft 1 Waaggasse 7
+1936,2,1936-einwohner-965-094,Spinner,Rosalie,Part.,Schindlerstr,7,Kreis 6,,965,1,
+1936,3,1936-berufe-1237-011,Mico,A.-G,,Tödistr,21,Kreis 2,1,1237,0,"Firma «Mico A.-G., vorm. Henry Michel & Co.»: «A.-G» steht im Vornamenfeld, «vorm. Henry Michel & Co.» fehlt in den Feldern; Rubrik «Bureau-Maschinen»"
+1936,4,1936-berufe-1244-037,Gack,Ernst,,Badenerstr,686,Kreis 9,,1244,1,Rubrik «Coiffeurs u. Coiffeuses»
+1936,5,1936-einwohner-332-093,Gasser,Joseph,Part.,Chorgasse,19,Kreis 1,,332,1,
+1936,6,1936-einwohner-602-095,Lang,Elisabetha,Krankenpflegerin,Kinkeistr,12,,,602,0,"Kreis ⑥ als ☎ gelesen und nicht aufgelöst (district leer, phone_flag leer richtig); Strasse «Kinkeistr» statt «Kinkelstr.»"
+1936,7,1936-einwohner-034-006,Abegglen,Johann,Kant.-Pol.-Soldat,Forchstr,194,Kreis 7,,34,1,"Kreis ⑦ als ☎ gelesen, aus der Strasse ergänzt"
+1936,8,1936-einwohner-1120-122,Widmer,Ernst J,Bauhandlanger,Zurlindenstr,293,Kreis 3,,1120,1,
+1936,9,1936-einwohner-1130-063,Willi,August,Magazinchef,Haldenstr,158,Kreis 3,,1130,1,
+1936,10,1936-einwohner-917-022,Schorta,Karl,Wagenführer St.St.Z.,Fennergasse,5,Kreis 8,,917,1,
+1936,11,1936-einwohner-509-117,Jakob,Max,Schriftsetzer,Karl Bürklistr,2,Kreis 4,,509,1,
+1936,12,1936-einwohner-155-064,Bosshart,Johann,Schlosser,Birchstr,22,Kreis 6,,155,1,
+1936,13,1936-einwohner-086-034,Bauer,Josef,kfm. Angestellter,Sackzelg,43,Kreis 9,,86,1,"Kreis ⑨ als ☎ gelesen, aus der Strasse ergänzt"
+1936,14,1936-einwohner-172-097,Brünisholz,Ernst,Hilfsarbeiter,Fritschistr,9,Kreis 3,,172,1,
+1936,15,1936-berufe-1291-079,Immobilien - Ceresio - Aktiengesellschaft,,,Fraumünsterstr,29,Kreis 1,,1291,0,Druck «Immobilien-Ceresio-Aktiengesellschaft» ohne Leerzeichen um die Bindestriche
+1936,16,1936-einwohner-324-088,Fürst,Ernst H,Rangiervorarbeiter S.B.B.,Lehenstr,5,Kreis 10,,324,1,
+1936,17,1936-einwohner-699-006,Minder,Ernst,Bauhandlanger,Breitensteinstr,67,Kreis 10,,699,1,
+1936,18,1936-einwohner-651-060,Mann,William,Ingenieur.,Hotzestr,30,Kreis 6,1,651,1,"Beruf mit Schlusspunkt «Ingenieur.» (Druck «Ingenieur,»); Kreis ⑥ aus der Strasse"
+1936,19,1936-einwohner-144-118,Bolliger,Willi R,Spediteur,Breitensteinstr,33,Kreis 11,,144,1,
+1936,20,1936-einwohner-710-017,Moser,Moritz,Postbürochef,Nordstr,87,Kreis 10,1,710,1,
