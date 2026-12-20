@@ -129,6 +129,15 @@ ab 1915 gehen nur ins Zürcher Repo; in `convert.py` brauchen sie `KREIS[<Jahr>]
   der Wochenlauf las nur S. 1217–1438: S. 1439–1455 (Wirtschaften ab «Cafe Bristol» bis Schluss) nicht gelesen. 15 Seiten nicht
   sauber beendet (S. 29, 69, 106, 257, 305, 341, 535, 558, 562, 1275, 1277, 1321, 1327, 1362, 1393); S. 29 ist die erste Seite der
   Einwohner («Abati» bis «Abegg»). 2 041 Seiten, zop-296.
+- **1938** nicht übernommen (20.12.2026, Stichprobe 14/20, `data/review/weekly_1938.csv`): zweimal ein falscher Familienname
+  («Rufi» statt «Rufli», Kopf mit fl-Ligatur; «Vöglin» statt «Vögelin» in einer Strich-Zeile), dazu «Holzmachist» statt
+  «Holzmaschinist», «Pfälterer» statt «Pflästerer», «Thalsia» statt «Thalysia» und ein nicht gelesenes ☎ im Berufsregister.
+  Geprüft mit dem Abgleich gegen 1936, 1937 und 1940, ohne Rubriknamen (Rubriken 619, Strassen 313, Gebiet 76; sonst 148 621
+  Einwohner, 19 809 im Berufsregister; 23 599 Kreise als ☎ gelesen, 920 aus der Strasse). Einwohner S. 29–1242 (stimmt); das
+  Berufsregister reicht von S. 1249 (Spaltenseite 3) bis S. 1486 (240), der Wochenlauf las nur bis S. 1469: S. 1470–1486
+  (Wirtschaften bis Schluss) nicht gelesen. 8 Seiten nicht sauber beendet (S. 371, 391, 450, 610, 674, 1305, 1310, 1431).
+  2 080 Seiten, zop-297. Kreise 1–11, eingekreist. Wie bei 1933 und 1934 wäre die Regel «woerter» mit einer frischen
+  Stichprobe von 80 Einträgen der nächste Schritt (Entscheid Tobias).
 - **1933** nicht übernommen (17.12.2026, Stichprobe 15/20, `data/review/weekly_1933.csv`): zweimal fehlt das Telefonzeichen, dazu
   «Nägeli» statt «Nägelin», die Rubrik «Liegenschafter-Verwaltung» statt «Liegenschaften-Verwaltung», «Postbureaudienner». Geprüft mit
   dem Abgleich gegen 1931, 1932 und 1935, ohne Rubriknamen (Rubriken 523, Strassen 556, Gebiet 168; sonst 107 004 Einwohner, 18 172 im

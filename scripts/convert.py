@@ -80,7 +80,7 @@ OLD_VOLS = ("1875", "1877", "1878", "1879", "1880", "1881", "1882", "1883", "188
 Z_KREIS_VOLS = ("1894",)
 Z_KREIS = rf"(?:{FLOOR}\s*)?Z\s?(I{{1,3}}|IV|V)(?![a-zIV])"
 KREIS = {"1895": r"I{1,3}|IV|V", "1896": r"I{1,3}|IV|V", "1897": r"I{1,3}|IV|V", "1898": r"I{1,3}|IV|V", "1899": r"I{1,3}|IV|V", "1900": r"I{1,3}|IV|V", "1901": r"I{1,3}|IV|V", "1902": r"I{1,3}|IV|V", "1903": r"I{1,3}|IV|V", "1904": r"I{1,3}|IV|V", "1905": r"I{1,3}|IV|V", "1906": r"I{1,3}|IV|V", "1907": r"I{1,3}|IV|V", "1908": r"I{1,3}|IV|V", "1909": r"I{1,3}|IV|V", "1910": r"I{1,3}|IV|V", "1911": r"I{1,3}|IV|V", "1912": r"I{1,3}|IV|V", "1913": r"I{1,3}|IV|V", "1914": r"[1-8]", "1915": r"[1-8]", "1916": r"[1-8]", "1917": r"[1-8]", "1918": r"[1-8]", "1919": r"[1-8]", "1920": r"[1-8]", "1921": r"[1-8]", "1922": r"[1-8]", "1923": r"[1-8]", "1924": r"[1-8]", "1925": r"[1-8]", "1926": r"[1-8]", "1927": r"[1-8]", "1928": r"[1-8]", "1929": r"[1-8]", "1930": r"[1-8]", "1931": r"[1-8]", "1932": r"[1-8]",
-         "1934": r"1[01]|[1-9]", "1935": r"1[01]|[1-9]", "1936": r"1[01]|[1-9]", "1937": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
+         "1934": r"1[01]|[1-9]", "1935": r"1[01]|[1-9]", "1936": r"1[01]|[1-9]", "1937": r"1[01]|[1-9]", "1938": r"1[01]|[1-9]", "1940": r"1[01]|[1-9]",
          "1945": r"1[01]|[1-9]"}  # Kreise 1–8 bis 1933; mit der Eingemeindung 1934 Kreise 1–11
 # Kreis vor der Strasse, je nach Band (für clean_street): bis 1930 wie bisher, ab 1935 auch 9–11
 KREIS_LEAD_OLD = r"[1-8]|I{1,3}|IV|V"
@@ -273,6 +273,11 @@ SECTIONS = {
     # S. 1217 = 3 («Abfälle») bis S. 1455 = 240 («Zuschneideschule»); S. 1456 Titel der III. Abteilung. Kreis 1–11 (eingekreist).
     # Nicht gelesen: S. 1439–1455 (Wirtschaften ab «Cafe Bristol» bis Schluss; der Wochenlauf las S. 1217–1438).
     "1937": [("einwohner", 29, 1210), ("berufe", 1217, 1455)],
+    # 1938 nicht übernommen (20.12.2026): Stichprobe 14/20 (data/review/weekly_1938.csv). Am Bild geprüft: S. 29 = 1 («Abati») bis
+    # S. 1242 = 1214 («Zysset»); S. 1243–1248 Inserate und Titel; Berufe S. 1249 = 3 («Abfälle») bis S. 1486 = 240
+    # («Zuschneideschule»). Nicht gelesen: S. 1470–1486 (Wirtschaften nach «Schupp, Marie» bis Schluss; der Wochenlauf las
+    # S. 1249–1469). Kreis 1–11 (eingekreist).
+    # "1938": [("einwohner", 29, 1242), ("berufe", 1249, 1486)],
     # S. 28: Inserat «La Suisse», S. 29: Erläuterungen; S. 1314–1318: Inserate und Titel des Branchenregisters;
     # ab S. 1535 das Häuserverzeichnis (III. Abteilung)
     "1940": [("einwohner", 30, 1313), ("berufe", 1319, 1532)],

@@ -1,0 +1,21 @@
+seed,n,entry_id,surname,forename,occupation_raw,street_raw,building_no,district,phone_flag,iiif_page,all_fields_correct,note
+1938,1,1938-einwohner-894-041,Rufi,Friedrich,Schreinervorarbeiter,Schächenstr,5,Kreis 9,,894,0,Familienname «Rufi» statt «Rufli» (Kopf «Rufli» mit fl-Ligatur verlesen)
+1938,2,1938-berufe-1425-011,Vogel,Rud,Schmiedemeister,Seebacherstr,19,Kreis 11,1,1425,1,Rubrik «Schmiedemeister»
+1938,3,1938-einwohner-411-095,Gut,Martin,Telgr.-Ausläufer,Haldenbachstr,26,Kreis 6,,411,1,
+1938,4,1938-berufe-1282-117,Baumwollwaren A.-G.,,,Löwenstr,20,Kreis 1,,1282,0,☎ vor «Baumwollwaren A.-G.» nicht gelesen; Rubrik «Baumwollgewebe» richtig
+1938,5,1938-einwohner-1082-025,Tanner,Edwin,Chauffeur,Malzstr,16,Kreis 3,,1082,1,
+1938,6,1938-einwohner-372-061,Gleich,August,Restaurant „Thalsia“,Holbeinstr,25,Kreis 8,1,372,0,«Restaurant „Thalsia“» statt «„Thalysia“»
+1938,7,1938-einwohner-684-090,Mahrer,Adelheid,,Zweierstr,169,Kreis 3,,684,1,
+1938,8,1938-einwohner-853-083,Reichinger,Kreszentia,Köchin,Obmannamtsgasse,25,Kreis 1,1,853,1,
+1938,9,1938-einwohner-1216-120,Zangger,Gertrud,,Hallwylstr,74,Kreis 4,,1216,1,
+1938,10,1938-einwohner-977-082,Schumacher,Albert,Automechaniker,Im Sydefädeli,27,Kreis 10,,977,1,
+1938,11,1938-einwohner-1000-039,Senn,Karl O,Holzmachist,Nordstr,218,Kreis 10,,1000,0,«Holzmachist» statt «Holzmaschinist»
+1938,12,1938-einwohner-1192-077,Winkler,Albert,Pfälterer,Am Wasser,147,Kreis 10,,1192,0,«Pfälterer» statt «Pflästerer»
+1938,13,1938-einwohner-899-067,Rütter,Hermine J,Reisende,Idastr,1,Kreis 3,,899,1,
+1938,14,1938-einwohner-483-071,Hoffmann,Anna,Verkäuferin,Friesenbergstr,13,Kreis 3,,483,1,
+1938,15,1938-einwohner-886-022,Ruch,August,kfm. Angestellter,Kinkelstr,49,Kreis 6,,886,1,
+1938,16,1938-einwohner-1070-118,Stutz,Johannes,Vertreter,Manessestr,109,Kreis 3,1,1070,1,"Kreis ③ als ☎ gelesen, Kreis 3 aus der Strasse; ☎ vor der Zeile richtig"
+1938,17,1938-einwohner-517-093,Hunziker,Gertrud E,Damenschneiderin,Wibichstr,88,Kreis 10,,517,1,
+1938,18,1938-einwohner-1124-013,Vöglin,Hermann,Reisender,Badenerstr,29,Kreis 4,,1124,0,Familienname «Vöglin» statt «Vögelin» (Strich-Zeile)
+1938,19,1938-einwohner-626-028,Künzi,Fritz G,Gipser,Oerlikonerstr,8,Kreis 6,,626,1,"Kreis ⑥ als ☎ gelesen, Kreis 6 aus der Strasse"
+1938,20,1938-einwohner-194-018,Bumbacher,Kaspar,Pensionsinhaber,Zürichbergstr,16,Kreis 7,1,194,1,
